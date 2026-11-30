@@ -1,0 +1,8 @@
+{
+  "files": 20,
+  "checkpoints": 569,
+  "independent_scalar_roots": 6,
+  "baseline_stream_groups": 4,
+  "maximum_true_selected_risk": null,
+  "scope": "Nominal physical certificate and ledger replay only; no claim about actual deployment law"
+}

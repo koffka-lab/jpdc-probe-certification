@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "scope": "Post-confirmation algebra and oracle diagnostics, not new independent contracts or a priority proof",
+  "files": 1800,
+  "algebra_cases": 10000,
+  "kkt_cases": 500,
+  "max_ceiling_identity_error": 2.7755575615628914e-16,
+  "max_all_probe_variance_regret": 0.0,
+  "shared_parameters": {
+    "regime": "shared_shocks",
+    "missing": 0.5804562003491138,
+    "risk_reactive": 0.04713840208264809,
+    "risk_wait2": 0.3875249194331107,
+    "wait_reactive": 2.7413686010473413,
+    "wait_wait2": 1.5804562003491138
+  },
+  "known_baseline_zero_probe_threshold": 0.1079501977434857,
+  "true_target_boundary": 0.30219057651876796,
+  "strict_factor_upper": 15.333446462844392,
+  "summary": [
+    {
+      "target": 0.15,
+      "method": "balanced",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.15,
+      "method": "direct_empirical",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.15,
+      "method": "direct_plausible",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.15,
+      "method": "direct_target",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.15,
+      "method": "probe",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.2,
+      "method": "balanced",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.2,
+      "method": "direct_empirical",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.2,
+      "method": "direct_plausible",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.2,
+      "method": "direct_target",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.2,
+      "method": "probe",
+      "contracts": 120,
+      "success": 120,
+      "initial_baseline_floor": 0,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.25,
+      "method": "balanced",
+      "contracts": 120,
+      "success": 1,
+      "initial_baseline_floor": 27,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.25,
+      "method": "direct_empirical",
+      "contracts": 120,
+      "success": 0,
+      "initial_baseline_floor": 27,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.25,
+      "method": "direct_plausible",
+      "contracts": 120,
+      "success": 1,
+      "initial_baseline_floor": 27,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.25,
+      "method": "direct_target",
+      "contracts": 120,
+      "success": 0,
+      "initial_baseline_floor": 27,
+      "final_baseline_floor": 0
+    },
+    {
+      "target": 0.25,
+      "method": "probe",
+      "contracts": 120,
+      "success": 8,
+      "initial_baseline_floor": 27,
+      "final_baseline_floor": 15
+    }
+  ]
+}

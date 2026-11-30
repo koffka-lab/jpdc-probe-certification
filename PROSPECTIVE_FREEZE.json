@@ -1,0 +1,9 @@
+{
+  "frozen_utc": "2026-11-30T20:11:42.422790+00:00",
+  "sha256": {
+    "PROSPECTIVE_PROTOCOL.md": "bf4077e17efe158a05f08d38df244108b3737aff1ac32415bd4684fa122dfc4f",
+    "code/prospective.py": "742e39b082d655df5f1208ee988efe8b21e05cda2e918c28bf779830d5db6d12",
+    "code/prospective_validate.py": "ffb0a9ce93ebf9884eb536e651da1f85c8f90ce2aba26013dc3db10113f36162"
+  },
+  "confirmation_started": false
+}

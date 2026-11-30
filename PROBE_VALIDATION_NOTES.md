@@ -1,0 +1,5 @@
+# Validation implementation notes
+
+The initial ledger validator completed the end-to-end files but incorrectly expected post-baseline direct-test counters to accumulate for every matched-target method. Those counters intentionally remain zero for methods without the extra direct-risk test. The validator was corrected to apply this provenance check only to direct_target and frozen-direct methods. No controller, acquired evidence, stopping decision or frozen protocol changed. NPZ arrays are loaded once per file to avoid repeated decompression during replay. The full corrected validation is rerun; its final JSON is the authoritative validation output.
+
+The strict separation proposition was narrowed during proof review to its stated coarse Bernoulli observation experiment, with known baseline risk, deterministic action costs and no additional parameter-informative observations. It is not a lower bound for richer history logs. The implemented controllers and empirical contrasts are unchanged.

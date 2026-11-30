@@ -1,0 +1,16 @@
+target,method,contracts,success,initial_baseline_floor,final_baseline_floor
+0.15,balanced,120,120,0,0
+0.15,direct_empirical,120,120,0,0
+0.15,direct_plausible,120,120,0,0
+0.15,direct_target,120,120,0,0
+0.15,probe,120,120,0,0
+0.2,balanced,120,120,0,0
+0.2,direct_empirical,120,120,0,0
+0.2,direct_plausible,120,120,0,0
+0.2,direct_target,120,120,0,0
+0.2,probe,120,120,0,0
+0.25,balanced,120,1,27,0
+0.25,direct_empirical,120,0,27,0
+0.25,direct_plausible,120,1,27,0
+0.25,direct_target,120,0,27,0
+0.25,probe,120,8,27,15

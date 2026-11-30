@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14",
+  "kernel": "6.18.57",
+  "machine": "x86_64",
+  "logical_cpus": 9,
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "tcp_available_congestion_control": "reno bbr",
+  "tcp_congestion_control": "bbr"
+}

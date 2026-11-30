@@ -1,0 +1,22 @@
+[
+  {
+    "regime": "independent_groups",
+    "absolute_differences": {
+      "missing": 1.1102230246251565e-16,
+      "risk_reactive": 1.1102230246251565e-16,
+      "risk_wait2": 7.216449660063518e-16,
+      "wait_reactive": 0.0,
+      "wait_wait2": 2.220446049250313e-16
+    }
+  },
+  {
+    "regime": "shared_shocks",
+    "absolute_differences": {
+      "missing": 6.661338147750939e-16,
+      "risk_reactive": 6.938893903907228e-18,
+      "risk_wait2": 1.6653345369377348e-16,
+      "wait_reactive": 2.220446049250313e-15,
+      "wait_wait2": 6.661338147750939e-16
+    }
+  }
+]

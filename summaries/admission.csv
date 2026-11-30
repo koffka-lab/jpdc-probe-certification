@@ -1,0 +1,7 @@
+split,case,n,admitted,lower
+confirmation_cold,independent,60,60,0.923308809392457
+confirmation_cold,mixed,60,60,0.923308809392457
+confirmation_cold,shared,60,60,0.923308809392457
+confirmation_reuse,independent,60,60,0.923308809392457
+confirmation_reuse,mixed,60,60,0.923308809392457
+confirmation_reuse,shared,60,60,0.923308809392457

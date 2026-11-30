@@ -1,0 +1,7 @@
+{
+  "frozen_utc": "2026-11-30T21:24:46.268545+00:00",
+  "sha256": {
+    "code/probe_tcp.py": "bd4693c3e84987cefda42500bb73bfb7571fab2f18189f7b6ba7dd11f5c74bb5"
+  },
+  "protocol": "Four fresh seeds8000-8003; shared/shared; 6000 standing reactive records; design, plausible direct and reactive at60000; matched .20 probe and plausible direct at120000; two-ms unit,32768 padding; 120 deployment rounds, sticky1 for even seeds/5 for odd. Nominal diagnostics, no powered superiority test."
+}

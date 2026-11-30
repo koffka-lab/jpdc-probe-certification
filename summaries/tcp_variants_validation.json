@@ -1,0 +1,10 @@
+{
+  "configurations": 32,
+  "rounds": 19200,
+  "verified_connected_endpoints": 576,
+  "cumulative_retransmissions": 106,
+  "max_endpoint_retransmissions": 4,
+  "raw_round_accounting": "passed",
+  "variant_checks": "passed",
+  "scope": "Descriptive single-host factorial; no shaped network bottleneck"
+}

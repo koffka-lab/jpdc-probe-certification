@@ -1,0 +1,7 @@
+# Current verification boundary
+
+The new verification is results/acquisition/verification.json, status PASS. It independently recounts 12,960 acquisition/session rows, checks raw simulated audit records, and replays 160 physical endpoints. New physical records contain 144,000 unique acquisition rounds and 13,440 admitted training rounds. Additional controlled stress contains 42,000 rounds; model-transfer diagnostics contain 20,000. Simulator transfer diagnostics contain 720,000 rounds, and 126 power cells are checked against Monte Carlo and binomial inversion.
+
+Raw-count checks verify confidence allocation, planning-selected indices, rejection thinning, fallback charges, failed-attempt costs, selected-policy evaluation, receipt outcomes, serialized bytes and physical endpoint predictions. The prior 1,119-model and 441,000-round supporting replay remains recorded in results/revision/verification.json and VALIDATION_V5.md. No independent full retraining is claimed for analysis mode.
+
+Final package verification additionally checks source/PDF agreement, successful LaTeX compilation, document rendering, fresh-directory table reproduction and archive hashes. Those checks establish computational/reporting consistency; they do not prove physical independence, transfer under unknown load, general optimal-design novelty, or publication suitability. See the final completion record for the actual completed document and archive checks.

@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-11-30T21:42:03.552078+00:00",
+  "seeds": [
+    8200,
+    8201,
+    8202,
+    8203
+  ],
+  "variants": [
+    "reno",
+    "bbr"
+  ],
+  "payloads": [
+    32768,
+    524288
+  ],
+  "requested_socket_buffers": [
+    0,
+    65536
+  ],
+  "policies": [
+    "reactive",
+    "target20",
+    "probe"
+  ],
+  "rounds_per_policy": 200,
+  "unit": 0.002,
+  "regime": "shared_shocks",
+  "model": "fixed HAR feature model",
+  "design": "2x2x2 transport factorial; matched seed blocks; randomized configuration and policy order; descriptive single-host sensitivity, no WAN or equivalence claim",
+  "code_sha256": "97748a41480a8375867f7a51bbabce5dd240b8e82ae1b9bca810001796081d03"
+}
