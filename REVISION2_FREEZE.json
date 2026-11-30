@@ -1,0 +1,24 @@
+{
+  "frozen_at_utc": "2026-11-30T23:21:34.254946+00:00",
+  "sha256": {
+    "code/acquisition_v2.py": "ae967479cd7dfe5f454de310425beb0d401c91b79eb0eb903aab9efe01a48735",
+    "code/acquisition_v2_physical.py": "76b27c5dcadf607d6086b9c7f77704537ec4f4612cf05d4764d297f18b691018",
+    "code/audit_design.py": "5ba7bd8c31a946a55fd428ccada06b33452146ae19dcafef6ff485b6c826c208",
+    "code/audit_target.py": "8a24e278d046f74f18844befa1dbe1e68ba7fdb515fe672abea041e89114ceee",
+    "code/revision_tcp.py": "ed6e593fd22ac3f66bcc5dda0896a967521fdbffb825e2112187911790b9ee54",
+    "code/revision_core.py": "cc54a57c9aea1f01e02350be8931d94522ed91a79b23287e2fbd7e889592b0b6",
+    "REVISION2_PROTOCOL.md": "c6069d0453f85ac84e3c0236a6b0516bbdecba6df635d9322672c7ce5ab42921"
+  },
+  "python": "3.12.14",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}
