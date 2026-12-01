@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-01T06:48:10.592238+00:00",
+  "sha256": {
+    "live_tcp.py": "116e078415dbeb49561d520601f9cbce7a4d6645eacfd5a036d6ec242dc7b05e",
+    "run_live.py": "c698e55538697a479e9d3292595d7cf371106739a4c82b6fb655cc45883569a0",
+    "PROTOCOL.md": "0185d779340473547fa951dde96a0fe6fea3ca8a36bab828bb6159e69ecea42c",
+    "../optimized_completion/pure_controller.py": "959a1d40bcdbefeb761623fbfa3d0fd9e7343e4d25d075aa4d4e0f8fe8fd7cee",
+    "../optimized_completion/pooled_fast.py": "a918ec5a4595a15b723627bc66fb04d4515850180ef94a78a86446375dd429fa",
+    "../optimized_completion/bounds_core.py": "67bb7470c49707d32eb6c38151a5decbcad463875039f8ac1a2f001c61bcf5fb",
+    "../optimized_completion/frozen_base.py": "4b0c8d016a2a748a0e8f976ad90b1c9b7e03ae5bd347299011e53d22560a757e",
+    "../optimized_completion/design.py": "9783b069491ccbd98a350cd310019f5daae6ade2a8d08dba73fc8cefc91793a2",
+    "../optimized_completion/stream.py": "ded14b61e810cd8ea56e24d6eadf18191dc12aebd266926699984e5641d17ac8"
+  },
+  "repair": "Convert NumPy protocol integers to JSON native types and save incremental checkpoints. Initial transport run failed before any optional workflow completed; no decisions or settings changed."
+}

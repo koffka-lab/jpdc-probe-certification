@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/0bfe9bc00c99/physical_setting/run_live.py", line 41, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/0bfe9bc00c99/physical_setting/run_live.py", line 29, in main
+    stream=LiveStream(net,baseline);tick=time.perf_counter();r=run(env,m,stream);wall=time.perf_counter()-tick
+                                                               ^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/0bfe9bc00c99/optimized_completion/pure_controller.py", line 47, in run
+    count=active.astype(int)*per;t=time.perf_counter();u,_=v.choose(s,a,cost,w,count,active);n1=np.rint(count*u).astype(int);dn=np.stack([count-n1,n1],-1);plan_cpu+=time.perf_counter()-t;acquire(dn)
+                                                                                                                                                                                           ^^^^^^^^^^^
+  File "/workspace/scratch/0bfe9bc00c99/optimized_completion/pure_controller.py", line 19, in acquire
+    for c,i in np.argwhere(dn>0):dj[c,i],dk[c,i]=stream.get(c,i,int(s.n[c,i]),int(dn[c,i]))
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/0bfe9bc00c99/physical_setting/live_tcp.py", line 85, in get
+    out=self.net.get(c,i,start,n);self.calls.append(dict(self.net.records[-1],reused_baseline=False));return out
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/0bfe9bc00c99/physical_setting/live_tcp.py", line 65, in get
+    sendj(s,dict(cmd='get',i=i,start=start,n=n));meta=recvj(s)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/0bfe9bc00c99/physical_setting/live_tcp.py", line 26, in sendj
+    b=json.dumps(x).encode();s.sendall(struct.pack('!I',len(b))+b)
+      ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

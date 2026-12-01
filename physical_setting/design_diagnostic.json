@@ -1,0 +1,506 @@
+[
+  {
+    "C": 2,
+    "index": 0,
+    "cell": "control_192",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 74.18881987700297,
+        "cpu": 0.002008718001889065,
+        "base": 80020.5764187588
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 74.18881987700297,
+        "cpu": 0.0019940560014219955,
+        "base": 80020.5764187588
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 74.18881987700297,
+        "cpu": 0.0030782009998802096,
+        "base": 80020.5764187588
+      }
+    }
+  },
+  {
+    "C": 2,
+    "index": 2,
+    "cell": "baseline_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "budget",
+        "optional": 380.95447697865893,
+        "cpu": 0.0085781930029043,
+        "base": 18583.593853251197
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "budget",
+        "optional": 380.95447697865893,
+        "cpu": 0.010223796001810115,
+        "base": 18583.593853251197
+      },
+      "joint": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 363.7923396879014,
+        "cpu": 0.011443582006904762,
+        "base": 18583.593853251197
+      }
+    }
+  },
+  {
+    "C": 2,
+    "index": 3,
+    "cell": "baseline_shift_1536",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 432.2117710154562,
+        "cpu": 0.003524703992297873,
+        "base": 73346.44651565663
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 432.2117710154562,
+        "cpu": 0.004174584995780606,
+        "base": 73346.44651565663
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 432.2117710154562,
+        "cpu": 0.006644327993853949,
+        "base": 73346.44651565663
+      }
+    }
+  },
+  {
+    "C": 2,
+    "index": 4,
+    "cell": "mixture_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "budget",
+        "optional": 370.7899499343912,
+        "cpu": 0.01403278399084229,
+        "base": 73905.45818528705
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 338.29567969593336,
+        "cpu": 0.010174429997277912,
+        "base": 73905.45818528705
+      },
+      "joint": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 293.79219577460026,
+        "cpu": 0.01286990298103774,
+        "base": 73905.45818528705
+      }
+    }
+  },
+  {
+    "C": 2,
+    "index": 5,
+    "cell": "mixture_shift_1536",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 2578.838379319881,
+        "cpu": 0.01892428799328627,
+        "base": 36418.91251797286
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 2578.838379319881,
+        "cpu": 0.024210298986872658,
+        "base": 36418.91251797286
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 2578.838379319881,
+        "cpu": 0.04380837800272275,
+        "base": 36418.91251797286
+      }
+    }
+  },
+  {
+    "C": 2,
+    "index": 6,
+    "cell": "adverse_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "budget",
+        "optional": 370.1086368508113,
+        "cpu": 0.014869566024572123,
+        "base": 74168.33938794727
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 181.09401174078812,
+        "cpu": 0.004218171008687932,
+        "base": 74168.33938794727
+      },
+      "joint": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 181.09401174078812,
+        "cpu": 0.007504033004806843,
+        "base": 74168.33938794727
+      }
+    }
+  },
+  {
+    "C": 8,
+    "index": 0,
+    "cell": "control_192",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 615.9744449010468,
+        "cpu": 0.0025452679983573034,
+        "base": 298139.5400041169
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 615.9744449010468,
+        "cpu": 0.0030330230001709424,
+        "base": 298139.5400041169
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 615.9744449010468,
+        "cpu": 0.005257035998511128,
+        "base": 298139.5400041169
+      }
+    }
+  },
+  {
+    "C": 8,
+    "index": 2,
+    "cell": "baseline_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "budget",
+        "optional": 1514.957074122256,
+        "cpu": 0.008032531986827962,
+        "base": 76930.21962906697
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "budget",
+        "optional": 1514.957074122256,
+        "cpu": 0.009267610999813769,
+        "base": 76930.21962906697
+      },
+      "joint": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 1256.4463782819803,
+        "cpu": 0.009123876006924547,
+        "base": 76930.21962906697
+      }
+    }
+  },
+  {
+    "C": 8,
+    "index": 3,
+    "cell": "baseline_shift_1536",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 3268.6533422150533,
+        "cpu": 0.009285427986469585,
+        "base": 290987.4290058506
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 3268.6533422150533,
+        "cpu": 0.01120996900863247,
+        "base": 290987.4290058506
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 3268.6533422150533,
+        "cpu": 0.02275545700103976,
+        "base": 290987.4290058506
+      }
+    }
+  },
+  {
+    "C": 8,
+    "index": 4,
+    "cell": "mixture_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "budget",
+        "optional": 1491.9390867348993,
+        "cpu": 0.015226544004690368,
+        "base": 306883.38253506774
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 1369.9015082723927,
+        "cpu": 0.01234346201090375,
+        "base": 306883.38253506774
+      },
+      "joint": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 1224.7310610949644,
+        "cpu": 0.018183366999437567,
+        "base": 306883.38253506774
+      }
+    }
+  },
+  {
+    "C": 8,
+    "index": 5,
+    "cell": "mixture_shift_1536",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 6404.204116380366,
+        "cpu": 0.01707709499169141,
+        "base": 158023.90968510817
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 6404.204116380366,
+        "cpu": 0.022573389011085965,
+        "base": 158023.90968510817
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 6404.204116380366,
+        "cpu": 0.046315698004036676,
+        "base": 158023.90968510817
+      }
+    }
+  },
+  {
+    "C": 8,
+    "index": 6,
+    "cell": "adverse_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "target_excluded",
+        "optional": 580.4917589496472,
+        "cpu": 0.0024757730061537586,
+        "base": 299210.1886158325
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "target_excluded",
+        "optional": 580.4917589496472,
+        "cpu": 0.0034913950075861067,
+        "base": 299210.1886158325
+      },
+      "joint": {
+        "success": false,
+        "reason": "target_excluded",
+        "optional": 580.4917589496472,
+        "cpu": 0.005355544009944424,
+        "base": 299210.1886158325
+      }
+    }
+  },
+  {
+    "C": 32,
+    "index": 0,
+    "cell": "control_192",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 3182.5598195046186,
+        "cpu": 0.0038174850051291287,
+        "base": 1183269.075970001
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 3182.5598195046186,
+        "cpu": 0.004958493998856284,
+        "base": 1183269.075970001
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 3182.5598195046186,
+        "cpu": 0.01171294500818476,
+        "base": 1183269.075970001
+      }
+    }
+  },
+  {
+    "C": 32,
+    "index": 2,
+    "cell": "baseline_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "budget",
+        "optional": 6064.594137454929,
+        "cpu": 0.008462315003271215,
+        "base": 307369.74178741063
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "budget",
+        "optional": 6064.594137454929,
+        "cpu": 0.01175410899304552,
+        "base": 307369.74178741063
+      },
+      "joint": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 5064.701439387398,
+        "cpu": 0.013140408009348903,
+        "base": 307369.74178741063
+      }
+    }
+  },
+  {
+    "C": 32,
+    "index": 3,
+    "cell": "baseline_shift_1536",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 10693.57566702622,
+        "cpu": 0.011162964983668644,
+        "base": 1185073.095354508
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 10693.57566702622,
+        "cpu": 0.01563306400203146,
+        "base": 1185073.095354508
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 10693.57566702622,
+        "cpu": 0.039745688991388306,
+        "base": 1185073.095354508
+      }
+    }
+  },
+  {
+    "C": 32,
+    "index": 4,
+    "cell": "mixture_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "budget",
+        "optional": 5946.788405405823,
+        "cpu": 0.016313039988745004,
+        "base": 1214343.0620034782
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 4954.727707930142,
+        "cpu": 0.010230680025415495,
+        "base": 1214343.0620034782
+      },
+      "joint": {
+        "success": false,
+        "reason": "structural_stop",
+        "optional": 4621.402279878501,
+        "cpu": 0.02246821600419935,
+        "base": 1214343.0620034782
+      }
+    }
+  },
+  {
+    "C": 32,
+    "index": 5,
+    "cell": "mixture_shift_1536",
+    "runs": {
+      "guard256": {
+        "success": true,
+        "reason": "certified",
+        "optional": 27686.782039812766,
+        "cpu": 0.02216501801740378,
+        "base": 611117.4245227849
+      },
+      "priced_marginal_pure": {
+        "success": true,
+        "reason": "certified",
+        "optional": 27686.782039812766,
+        "cpu": 0.030834449993562885,
+        "base": 611117.4245227849
+      },
+      "joint": {
+        "success": true,
+        "reason": "certified",
+        "optional": 27686.782039812766,
+        "cpu": 0.07957646600698354,
+        "base": 611117.4245227849
+      }
+    }
+  },
+  {
+    "C": 32,
+    "index": 6,
+    "cell": "adverse_shift_192",
+    "runs": {
+      "guard256": {
+        "success": false,
+        "reason": "target_excluded",
+        "optional": 2312.6211980895605,
+        "cpu": 0.0028097660033381544,
+        "base": 1229595.3392042303
+      },
+      "priced_marginal_pure": {
+        "success": false,
+        "reason": "target_excluded",
+        "optional": 2312.6211980895605,
+        "cpu": 0.00349809299223125,
+        "base": 1229595.3392042303
+      },
+      "joint": {
+        "success": false,
+        "reason": "target_excluded",
+        "optional": 2312.6211980895605,
+        "cpu": 0.007373315005679615,
+        "base": 1229595.3392042303
+      }
+    }
+  }
+]
