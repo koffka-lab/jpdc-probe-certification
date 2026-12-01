@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "complete_jobs": true,
+  "requested_records": 35840,
+  "recorded_deployment_records": 35840,
+  "transport_errors": 0,
+  "frozen_sources_unchanged": true,
+  "randomized_workflow_order_verified": true,
+  "record_size_reconciliation": true,
+  "all_frozen_criteria_pass": true
+}

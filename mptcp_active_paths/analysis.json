@@ -1,0 +1,163 @@
+{
+  "integrity": "PASS",
+  "blocks": 40,
+  "contracts": 40,
+  "workflows": 280,
+  "acquisition_workflows": 240,
+  "calls": 5464,
+  "episodes": 160332,
+  "confidence_states": 2594,
+  "structural_stops": 47,
+  "cancellations": 27506,
+  "stale_records_rejected": 39,
+  "transport_errors": [],
+  "criteria": {
+    "constrained_acquisition": true,
+    "constrained_complete_job": true,
+    "matched_replacement_requirement": true,
+    "secondary_acquisition_traffic": true,
+    "target_transmission": true,
+    "active_paths": true
+  },
+  "all_criteria_pass": true,
+  "success": [
+    {
+      "paths": 4,
+      "method": "guard256",
+      "n": 40,
+      "successes": 40,
+      "simultaneous_lower": 0.9027057706387532
+    },
+    {
+      "paths": 4,
+      "method": "joint",
+      "n": 40,
+      "successes": 40,
+      "simultaneous_lower": 0.9027057706387532
+    },
+    {
+      "paths": 4,
+      "method": "priced_marginal_pure",
+      "n": 40,
+      "successes": 40,
+      "simultaneous_lower": 0.9027057706387532
+    }
+  ],
+  "policy": [
+    {
+      "paths": 4,
+      "method": "guard256",
+      "all_returned_target": true,
+      "payload_difference_per_record": -39460.8,
+      "lo": -44394.60050621313,
+      "hi": -34526.999493786876,
+      "payload_saving_pct": 12.029587429488409,
+      "wire_difference_per_record": -42331.439453125,
+      "wire_lo": -47629.11851350108,
+      "wire_hi": -37033.76039274892,
+      "wire_saving_pct": 12.016501494123766,
+      "time_difference_per_record": -0.004424438950391923,
+      "time_lo": -0.006525352070478075,
+      "time_hi": -0.002323525830305772,
+      "failures": 0.068359375,
+      "reactive_failures": 0.00078125
+    },
+    {
+      "paths": 4,
+      "method": "priced_marginal_pure",
+      "all_returned_target": true,
+      "payload_difference_per_record": -39005.6,
+      "lo": -43619.79038824226,
+      "hi": -34391.409611757736,
+      "payload_saving_pct": 11.890820141498748,
+      "wire_difference_per_record": -41868.787109375,
+      "wire_lo": -46816.565779943136,
+      "wire_hi": -36921.008438806864,
+      "wire_saving_pct": 11.885169730976708,
+      "time_difference_per_record": -0.004397579099610177,
+      "time_lo": -0.006664038135537552,
+      "time_hi": -0.0021311200636828028,
+      "failures": 0.0685546875,
+      "reactive_failures": 0.00078125
+    },
+    {
+      "paths": 4,
+      "method": "joint",
+      "all_returned_target": true,
+      "payload_difference_per_record": -38640.8,
+      "lo": -43151.51762470543,
+      "hi": -34130.08237529457,
+      "payload_saving_pct": 11.77961120771438,
+      "wire_difference_per_record": -41465.96171875,
+      "wire_lo": -46297.972134914235,
+      "wire_hi": -36633.95130258576,
+      "wire_saving_pct": 11.770820869448473,
+      "time_difference_per_record": -0.004252570523046973,
+      "time_lo": -0.006439643810105113,
+      "time_hi": -0.0020654972359888325,
+      "failures": 0.067578125,
+      "reactive_failures": 0.00078125
+    }
+  ],
+  "immediate": [
+    {
+      "paths": 4,
+      "quota": 96,
+      "method": "guard256",
+      "job_difference": 1.9651228914242893,
+      "lo": 1.613994918673244,
+      "hi": 2.3162508641753345
+    },
+    {
+      "paths": 4,
+      "quota": 6144,
+      "method": "guard256",
+      "job_difference": 33.70874806894953,
+      "lo": 30.6700494128541,
+      "hi": 36.74744672504496
+    },
+    {
+      "paths": 4,
+      "quota": 96,
+      "method": "priced_marginal_pure",
+      "job_difference": 2.1030675639744003,
+      "lo": 1.7244006690761413,
+      "hi": 2.4817344588726593
+    },
+    {
+      "paths": 4,
+      "quota": 6144,
+      "method": "priced_marginal_pure",
+      "job_difference": 33.69122517179894,
+      "lo": 30.368965807228072,
+      "hi": 37.01348453636981
+    },
+    {
+      "paths": 4,
+      "quota": 96,
+      "method": "joint",
+      "job_difference": 0.9828941316993223,
+      "lo": 0.565751036538989,
+      "hi": 1.4000372268596557
+    },
+    {
+      "paths": 4,
+      "quota": 6144,
+      "method": "joint",
+      "job_difference": 33.851998368900055,
+      "lo": 30.469427812950478,
+      "hi": 37.23456892484963
+    }
+  ],
+  "path_shares": [
+    {
+      "paths": 4,
+      "transmit_share": {
+        "p1": 0.2904583378384163,
+        "p2": 0.2654618848075031,
+        "p3": 0.23802710942628,
+        "p4": 0.2060526679278006
+      }
+    }
+  ]
+}
