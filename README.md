@@ -4,6 +4,12 @@ Koffka Khan, The University of the West Indies, St. Augustine. Reproducibility r
 
 This public supplement contains code, protocols and evidence. The manuscript and editorial documents are supplied separately. All unfavorable outcomes and development failures are retained.
 
+## Manuscript scope
+
+The final manuscript reports **9600 workflows for four methods**: immediate reactive, variance probe, plausible-direct variance and exact-target direct. It contains no MDP formulation or MDP comparisons. All outcomes for the four retained methods are included, including their failures. The original 24-contrast cost adjustment and 0.05/40 success allocation remain conservatively unchanged. The archive preserves the full 14400-workflow campaign and its auxiliary evaluations for transparency.
+
+Download `JPDC_Manuscript_Analysis_Update.zip` from the same release and extract it over the current-study archive. Run `python3 code/scalable_paper_analysis.py` from `JPDC_Supplement` to regenerate the manuscript's four-method summaries and figures. This is a reporting-scope change; no frozen controller or acquired observation was altered.
+
 ## Full acquisition through 2048 contexts
 
 The final source optimizer uses separable fractional programming with a scale-aware relative residual. It avoids enumerating 21**C combinations and gives O(Cm) work/storage per iteration; a universal constant iteration count is not claimed. A count-state MDP models acquisition, protected deployment and fallback. The implemented fitted-model rollout is an approximation, not an optimal MDP solver. Classical fractional programming and MDP experimental design are credited rather than claimed as new theory.
