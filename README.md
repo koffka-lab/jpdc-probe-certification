@@ -4,6 +4,14 @@ Koffka Khan, The University of the West Indies, St. Augustine. Reproducibility r
 
 This public supplement contains code, protocols and evidence. The manuscript and editorial documents are supplied separately. All unfavorable outcomes and development failures are retained.
 
+## Certificate completion and learned stopping extension
+
+The new [structural results](rl_revision/STRUCTURAL_RESULTS.md) derive an optimistic completion obstruction and a sharp cold-probe evidence floor for the chosen certificate. A [publicly frozen protocol](https://github.com/koffka-lab/jpdc-probe-certification/commit/59631751bc577f1298867a25435d68d6412d65eb) precedes 272 independent confirmation contracts. The final presentation reports seven workflows with the original conservative statistical allocations preserved.
+
+Download [RL_Study_Data.zip](rl_revision/RL_Study_Data.zip) and follow [the reproduction instructions](rl_revision/REPRODUCE.md). The archive contains all production training and confirmation records, learned weights, source, structural checks and analysis. [Development records](rl_revision/RL_Development_Archive.zip) remain separate. [Scope](rl_revision/REPORTING_SCOPE.md) and [novelty audit](rl_revision/NOVELTY_AUDIT.md) distinguish the supported result from broader claims.
+
+Screened fitted stopping improves mixed-environment total cost over equally protected variance probing after training charges, with 46 replacements versus 47. Its advantage over the tuned risk-threshold control is not established. Favorable and scale-transfer cases retain replacement success but add learning overhead. The new layer has simulator and live-controller checks, not a new physical deployment study.
+
 ## Technical correction after confirmation
 
 The [terminal-check revision](TERMINAL_CHECK_REVISION.md) documents the 300-batch acquisition limit, supplies the separately versioned v3 terminal-gate repair and verifies all 64 affected outcomes without changing the frozen observations or primary comparisons. Original timings remain frozen; diagnostic gate-evaluation timings are reported separately. The revision also clarifies horizon interpretation and the retained conservative multiplicity allocations. Apply the small code overlay described in that note to the original release archive.

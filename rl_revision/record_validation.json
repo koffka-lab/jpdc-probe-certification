@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "contracts": 272,
+  "acquired_observations": 196342314,
+  "checkpoints": 4733,
+  "checks": [
+    "count consistency",
+    "cost ledger",
+    "running confidence intersections",
+    "baseline admission",
+    "final risk and repayment",
+    "nominal budget cap"
+  ]
+}

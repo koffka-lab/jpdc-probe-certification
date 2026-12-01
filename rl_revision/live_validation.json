@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "contracts": 12,
+  "records": [
+    {
+      "seed": 800000,
+      "panel": "favorable",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.015914803992927773
+    },
+    {
+      "seed": 800001,
+      "panel": "favorable",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.022010196993505815
+    },
+    {
+      "seed": 800002,
+      "panel": "favorable",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.07126312499167398
+    },
+    {
+      "seed": 800003,
+      "panel": "favorable",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.01691096100694267
+    },
+    {
+      "seed": 810080,
+      "panel": "mixed",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.25011176196858287
+    },
+    {
+      "seed": 810081,
+      "panel": "mixed",
+      "success": false,
+      "nominal_matches_prefix": true,
+      "cpu": 0.1406738829718961
+    },
+    {
+      "seed": 810082,
+      "panel": "mixed",
+      "success": false,
+      "nominal_matches_prefix": true,
+      "cpu": 0.0021936740013188682
+    },
+    {
+      "seed": 810083,
+      "panel": "mixed",
+      "success": false,
+      "nominal_matches_prefix": true,
+      "cpu": 0.08548026599964942
+    },
+    {
+      "seed": 820240,
+      "panel": "scale",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.11726189900218742
+    },
+    {
+      "seed": 820241,
+      "panel": "scale",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.2995640159897448
+    },
+    {
+      "seed": 820242,
+      "panel": "scale",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.10293693300627638
+    },
+    {
+      "seed": 820243,
+      "panel": "scale",
+      "success": true,
+      "nominal_matches_prefix": true,
+      "cpu": 0.2744264650136756
+    }
+  ]
+}
