@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "PROTOCOL.md": "37e559d57ceecfb33a1f85c0e0f881f7921769b8ea2e128fafe42500404784f0",
+    "guest_acquire.py": "1c4895f23487f3d656cfe7a64a0f1586f4e2b4d20f70bc364df79786b4a55cac",
+    "controller.py": "2a09d54a0043fc879715e6cec1b37f521795457c2d511effd809b519c61a8bbd",
+    "transport.py": "d353367050f9d471441f8b5602406a7b0d974990ee81864f50542c58bae52451",
+    "study.py": "76523013afd6d9b1b6623b700de55019d205d493e2030268765ee5f66344881b",
+    "build.py": "484ce8c3e5c64571c4557da6bced2faa6b8056390444624baad79c230e82cbf8",
+    "start.py": "9056cb24f1586e30ee1d70de34bfc23eea8fad67ba20374c15600f2a6a49c785",
+    "../mptcp_revision/guest_agent.py": "41c7ada8b4ce2353d251edafc222daec67fd6d7288134b3dc332cd41eb090a2e",
+    "../optimized_completion/bounds_core.py": "67bb7470c49707d32eb6c38151a5decbcad463875039f8ac1a2f001c61bcf5fb",
+    "../optimized_completion/pooled_fast.py": "a918ec5a4595a15b723627bc66fb04d4515850180ef94a78a86446375dd429fa",
+    "../optimized_completion/frozen_base.py": "4b0c8d016a2a748a0e8f976ad90b1c9b7e03ae5bd347299011e53d22560a757e"
+  },
+  "blocks": 48,
+  "contracts": 96,
+  "acquisition_workflows": 576,
+  "immediate_workflows": 96,
+  "development_excluded": true
+}
