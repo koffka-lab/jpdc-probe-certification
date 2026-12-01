@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": 38,
+  "max_absolute_bound_error": 0.0,
+  "old_seconds": 0.9322975760005647,
+  "deduplicated_seconds": 0.45736685798328836,
+  "timing_scope": "Development-only implementation diagnostic on recorded states, not a confirmation endpoint. No cross-call cache."
+}

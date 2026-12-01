@@ -1,0 +1,18 @@
+{
+  "status": "FROZEN_BEFORE_PURE_1024_CONFIRMATION",
+  "contracts": 640,
+  "workflows": 3200,
+  "sha256": {
+    "pure_controller.py": "959a1d40bcdbefeb761623fbfa3d0fd9e7343e4d25d075aa4d4e0f8fe8fd7cee",
+    "pooled_fast.py": "a918ec5a4595a15b723627bc66fb04d4515850180ef94a78a86446375dd429fa",
+    "stream.py": "ded14b61e810cd8ea56e24d6eadf18191dc12aebd266926699984e5641d17ac8",
+    "bounds_core.py": "67bb7470c49707d32eb6c38151a5decbcad463875039f8ac1a2f001c61bcf5fb",
+    "frozen_base.py": "4b0c8d016a2a748a0e8f976ad90b1c9b7e03ae5bd347299011e53d22560a757e",
+    "design.py": "9783b069491ccbd98a350cd310019f5daae6ade2a8d08dba73fc8cefc91793a2",
+    "study_pure_1024.py": "09b3924d40db17c01cde21e1ab84b19a2061879f0da204192ffd6026fe9a5389",
+    "analyze_pure_1024.py": "c07647ce9b1c58d827a6913e912e520834803bbb94720ece41d08867417ef833",
+    "PURE_1024_PROTOCOL.md": "cd692ad455260457e3ff2d7d71923d52424e6ba51c7cc1f8e33cd749fc148fed",
+    "check_fast_bound.py": "c06a5d8410b222bdbc06334c1f805709375cff889c2bfc3e6bdf2962e136c740",
+    "fast_bound_validation.json": "fe4883afe64b2f9443219ba44b30b3abe595305f9d5273f5b87402206e1fca58"
+  }
+}

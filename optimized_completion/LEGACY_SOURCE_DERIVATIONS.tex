@@ -1,0 +1,149 @@
+\section{Shared evidence and prospective probe design}
+The redesign separates a deployment policy from an acquisition source. There are $C$ workload contexts, each with its own risk requirement ($C=2$ in the earlier studies), and two continuation rules: reactive reserves until time four, and no-reserve waiting until time two. Both close at the landmark when all strata are already represented. A policy chooses the shorter continuation with probability $a_c$ in context $c$. If $b_c,q_c$ denote the two action risks, its conditional risk is
+\begin{equation}\label{eq:contextrisk}
+ r_c(a_c)=(1-a_c)b_c+a_cq_c.
+\end{equation}
+Every context must satisfy $r_c\le\epsilon=.15$. This strengthens the earlier aggregate service requirement: a rare context cannot be sacrificed because it contributes little to mean failure. The earlier two-context confirmation uses equal deployment weights; the scaling study specifies weights separately. Their conditional outage laws are unknown to the controller.
+
+Let $p_c$ be the probability that the landmark lacks at least one required stratum. For missing-history tariffs $d_{0c}\ge d_{1c}$, expected costs are $1+p_c(d_{0c}-1)$ and $1+p_c(d_{1c}-1)$; deployment savings are $p_ca_c(d_{0c}-d_{1c})$. The earlier deadlines four and two give $2p_ca_c$; the scaling study allows context-specific tariffs. An audit executes one rule and records its actual failure. It does not impute the other rule's outcome, because reservations can affect outstanding packets. Every acquired history observes the missing-stratum indicator and can inform $p_c$, regardless of the chosen rule.
+
+\subsection{Confidence sequences supporting adaptive policies}
+For each of the $2C$ context/action risks and $C$ missing-history probabilities, maintain counts $(n,k)$. The Jeffreys beta-binomial mixture likelihood ratio at a proposed Bernoulli mean $x$ is
+\begin{equation}\label{eq:bbmixture}
+ M_{n,k}(x)={B(k+1/2,n-k+1/2)\over B(1/2,1/2)x^k(1-x)^{n-k}}.
+\end{equation}
+Invert $M_{n,k}(x)<1/\eta$ and intersect the intervals over all past checkpoints. The $3C$ cell sequences each receive $\eta=.04/(3C)$. Frozen-policy direct comparators may additionally spend $.01/C$ on each of $C$ post-freeze direct-risk sequences. Thus every workflow's total risk-and-gain error is at most $.05$; probe workflows without those additional tests retain the stricter $.04$ budget.
+
+\begin{theorem}[Uniform reuse across policies and stopping times]\label{thm:shared}
+Suppose each conditional context/action outcome law is stable, episodes are independent conditional on their prespecified context, and the action used to acquire an episode is chosen from previously observed data. With probability at least $1-.04$, the $3C$ running confidence intervals simultaneously contain their parameters at all times. On that event, every data-dependent policy satisfying
+\begin{equation}
+ (1-a_c)U_{b_c}+a_cU_{q_c}\le\epsilon\quad\text{for each }c
+\end{equation}
+has the required conditional risks, and its mean deadline saving is at least $\sum_c w_c(d_{0c}-d_{1c})L_{p_c}a_c$. This holds for a continuum of policies and arbitrary stopping, without allocating confidence separately to every candidate.
+\end{theorem}
+\begin{proof}
+At the true mean, \eqref{eq:bbmixture} is a mixture of Bernoulli likelihood-ratio nonnegative supermartingales (martingales for interior true means). Predictable action selection only determines when the corresponding cell receives its next observation. Non-selected cells do not change; selected cells have the same conditional mean. The maximal inequality therefore bounds each cell's ever-exclusion probability by $\eta$. A union bound gives simultaneous coverage, and running intersection preserves it. Conditional risk is the nonnegative linear combination in \eqref{eq:contextrisk}; nominal gain is linear in $p_c$. Substitution of simultaneous endpoints proves both statements for all mixtures and all times. The additional frozen direct-risk tests use fresh observations after their policy is fixed and a separate error allowance.
+\end{proof}
+This is a standard confidence-sequence construction \cite{howard} used as a shared certificate. The new workflow does not claim a new probability inequality. Its architectural consequence is important: planning and calibration no longer require independent copies of the same outcome information, and a source need not itself be a policy that could be deployed.
+
+\subsection{Admission, useful work and bounded expenditure}
+A standing reactive log can be reused only if its context/action laws remain applicable. All of its historical acquisition cost is retained in the ledger. In cold starts, reactive auditing continues until all conditional upper bounds pass, or the fixed baseline cap is reached. Every workflow uses the same baseline stream and rule. Optional acquisition cannot revoke an admission: if a proposed replacement cannot be certified economically, reactive remains available.
+
+The allocation rule is interchangeable with the protection layer. Earlier end-to-end experiments synthesize the mixture maximizing the protected savings bound and project one, three or ten batches ahead. The targeted procedure studied next fixes $a$ before optional acquisition, so all successful methods return exactly the same policy. It projects one batch of fifty episodes per context using the current empirical mean clipped to the confidence interval and square-root interval contraction. The score is the predicted reduction in $\sum_c[(1-a)U_{b_c}+aU_{q_c}-\epsilon]_+$ divided by expected batch cost. This forecast is a decision heuristic; only the exact confidence sequences authorize a replacement.
+
+A source is a vector of cheaper-action probabilities. The unrestricted source class is $[0,1]^C$. Plausible direct restricts each coordinate to the interval satisfying $(1-u_c)L_{b_c}+u_cL_{q_c}\le\epsilon$. This is a capability restriction, not weaker inference. Its implementation searches a finite lattice mapped to those feasible intervals; it does not optimize over every point in the continuum. Earlier searches used feasible vertices plus eligible grid points. The two-context confirmation gives both source classes 21 points per coordinate, with matched 5- and 41-point sensitivities. An unrestricted active auditor can reproduce the probe source class.
+
+The variance control uses the same source lattice and maximizes estimated reduction in the weighted cell variance per expected acquisition cost. Both it and the deficit-forecast rule use the same exact risk bounds, cost ledger, fallback and economic gate. Thus comparisons between them isolate allocation; comparisons with plausible direct isolate the available source class. A separate variance ablation removes the economic gates but retains risk protection and the optional cap. This tests the combined economic stopping-and-repayment layer while risk protection is unchanged; it does not identify either gate's separate effect.
+
+The earlier two-context studies cap optional nominal waiting at $B(L)=\min\{.2L,20000\}$; the scaling study uses $B(L)=.2L$. Here $L$ is the number of usable deployment rounds \emph{remaining after acquisition}, supplied by the operator. It is not elapsed calendar time or an empirically guaranteed evidence lifetime. A batch is launched only if its worst-case nominal cost fits. A replacement requires its simultaneous lower gain bound $g_L$ to satisfy $Lg_L\ge S+K$, where $S$ is all optional nominal waiting and $K$ is measured controller time converted at the declared two-millisecond unit. The final gate is recomputed including processing up to the return decision. Unmeasured subsequent overhead is additional. The gate controls acquisition plus \emph{conditional expected} deployment expenditure on the simultaneous confidence event, not the realized total of a random future run.
+
+\begin{quote}
+\textbf{Targeted acquisition procedure.} Inputs are a fixed target $a$, remaining horizon $L$, applicable baseline observations, action tariffs, context weights and a source class.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Process the common baseline log. If any context-specific baseline upper risk bound fails, return no policy and charge all acquisition. Otherwise retain reactive as fallback.
+\item Recompute shared risk bounds and protected gain. Return the target at its first passing risk-and-repayment gate. Exact-target direct may additionally use its separately protected direct-risk sequences.
+\item Stop with fallback if the worst-case next batch exceeds the allowance, an upper bound on remaining gain cannot repay expenditure, or a lower bound excludes the target.
+\item Score the permitted source lattice. The ceiling-aware variant applies the baseline repair rule below; acquire one batch and repeat. In the scaling implementation, allow at most 300 optional batches. After the last permitted batch, evaluate the ordinary risk-and-repayment gate once more; if it fails, return fallback with an iteration-limit reason.
+\item Record every acquired episode, failed target attempt and controller cost. Fallback admission and successful target replacement are separate outcomes.
+\end{enumerate}
+The optional layer cannot revoke baseline admission. This is a fallback property, not a guarantee of admitting the requested replacement.
+\end{quote}
+
+\begin{proposition}[Baseline preservation and expenditure bound]\label{prop:probebound}
+Under the assumptions of Theorem~\ref{thm:shared}, couple each workflow to the same baseline acquisition. Their admission events coincide. Let $A_0$ include all standing and newly acquired baseline expenditure, $S\le B(L)$ all optional waiting, and $d(a)$ the conditional expected deployment deadline averaged over workload weights. Conditional on common baseline admission and the simultaneous confidence event,
+\begin{equation}
+ A_0+S+Ld(a)-[A_0+Ld(0)]\le
+ \begin{cases}0,&\text{after a repayment-qualified replacement},\\B(L),&\text{after return to reactive}.\end{cases}
+\end{equation}
+The expression contains conditional expected deployment deadlines, not realized job durations. Measured-at-gate computation can be included by replacing $S$ with $S+K$; on fallback the bound is then $B(L)+K$. Unmeasured subsequent computation remains additional. Neither physical runtime nor the availability of the declared horizon is guaranteed.
+\end{proposition}
+\begin{proof}
+Only the common baseline rule decides admission. A launch occurs only if its maximum waiting fits the remaining allowance, hence $S\le B(L)$ on every path. On simultaneous coverage the lower gain bound does not exceed $d(0)-d(a)$. The repayment gate therefore implies $L[d(0)-d(a)]\ge S$. If the controller keeps reactive, its additional waiting is exactly $S$. Historical evidence is charged in both ledgers and cancels only in the paired difference, not in reported total expenditure.
+\end{proof}
+
+\section{Why a probe can beat direct certification}\label{sec:separation}
+A deployment contender often spends most rounds taking a well-understood expensive fallback. Directly auditing it repeats that expenditure. A probe can deliberately take the cheaper, uncertain action more often, even when that action's failure rate makes it inadmissible for deployment. The following restricted calculation identifies a strict information-per-cost advantage; it is not a general optimality theorem for the implemented controller.
+
+\begin{proposition}[Strict separation for a fixed replacement]\label{prop:separation}
+Consider a coarse Bernoulli observation experiment in one context with known baseline risk $b$, unknown probe risk $q$, and deterministic action costs $c_0,c_1>0$. The only parameter-dependent observation is the Bernoulli failure; any additional observation is ancillary. A fixed target policy uses the probe with probability $a\in(0,1)$. Let $q_*=[\epsilon-(1-a)b]/a$ and assume $0<q<q_*<1$. Any sequential direct audit that executes this target policy, observes which action was taken, certifies almost surely at a finite stopping time under $q$, and certifies with probability at most $\delta$ whenever $q\ge q_*$ must satisfy
+\begin{equation}
+ \E C_{\rm direct}\ge{[(1-a)c_0+ac_1]\log(1/\delta)\over a\,\operatorname{kl}(q,q_*)}.
+\end{equation}
+An all-probe one-sided likelihood-mixture test can achieve asymptotic expected cost
+$c_1\log(1/\delta)/\operatorname{kl}(q,q_*)$ as $\delta\downarrow0$. The direct-to-probe leading cost ratio is therefore at least
+\begin{equation}\label{eq:strictfactor}
+ 1+{(1-a)c_0\over ac_1}>1.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Compare the true $q$ with the boundary alternative $q_*$. Baseline outcomes have identical laws under both hypotheses and contribute no information. A directly audited episode contributes $a\operatorname{kl}(q,q_*)$ expected log likelihood and $\bar c=(1-a)c_0+ac_1$ expected cost. The event of finite certification has probability one under $q$ and at most $\delta$ under the alternative, so the binary data-processing inequality gives at least $\log(1/\delta)$ stopped-experiment relative entropy. The chain rule and predictable sampling yield the lower bound. With all-probe acquisition, every episode contributes the Bernoulli information. A mixture with positive density on alternatives below $q_*$ is a nonnegative supermartingale over the composite null and has asymptotic log growth $\operatorname{kl}(q,q_*)$ under $q$. Its first crossing of $1/\delta$ has the stated leading cost, subject to the usual finite-mean stopping regularity for interior Bernoulli parameters. Dividing the two expressions gives \eqref{eq:strictfactor}.
+\end{proof}
+The known-baseline assumption isolates the value of standing evidence. The proposition does not lower-bound an experiment with additional parameter-informative histories or costs; those can contain more information than the coarse binary observation. The implemented finite-sample procedure retains baseline uncertainty and does not claim to attain this bound. The proposition concerns auditing a fixed target; the adaptive plausible-direct comparator is more flexible and must be assessed empirically. If $q_*\ge1$, the known baseline alone already certifies the target and there is no such acquisition problem. If $q\ge q_*$, the target is not an interior certifiable alternative. These boundary cases must not be hidden by a Gaussian approximation.
+
+\subsection{Certificate ceilings and the range of the separation}
+The negative target study motivates a second, exact diagnostic. It distinguishes a policy's true feasibility from the capability of the particular shared-cell certificate.
+\begin{proposition}[Baseline uncertainty ceiling]\label{prop:ceiling}
+Consider one context and hold its baseline upper bound $u$ fixed. Suppose $b\le u<\epsilon<q$, and all subsequent probe upper bounds remain at least the true $q$. No amount of probe-only sampling can make the shared-cell risk gate pass for a target
+\begin{equation}
+ a> a_{\rm ceiling}(u):={\epsilon-u\over q-u}.
+\end{equation}
+The gap from the true feasible boundary $a_{\rm true}=(\epsilon-b)/(q-b)$ is
+\begin{equation}\label{eq:ceilinggap}
+ a_{\rm true}-a_{\rm ceiling}(u)
+ ={(u-b)(q-\epsilon)\over(q-b)(q-u)}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+The gate's left side is at least $(1-a)u+aq$. This exceeds $\epsilon$ exactly when $a>(\epsilon-u)/(q-u)$. Subtracting this boundary from $(\epsilon-b)/(q-b)$ gives \eqref{eq:ceilinggap}. The premise on probe upper bounds holds on simultaneous coverage. Additional baseline observations can lower $u$; the result does not prohibit that remedy.
+\end{proof}
+This ceiling is specific to the rectangular shared-cell certificate. A separate direct-risk test can bypass its conservatism. It is not an information-theoretic impossibility for all auditors, nor a claim that every acquisition failure is caused by baseline uncertainty. Historical-data benefits and allocation are established in augmentation logging and offline--online identification \cite{tucker,agrawal}; the proposition is a problem-specific diagnostic of this gate.
+
+\paragraph{A prospective baseline repair}
+At checkpoint $t$, define $F_{c,t}=(1-a)U_{b_c,t}+aL_{q_c,t}$. If $F_{c,t}>\epsilon$, holding the current baseline upper bound fixed cannot yield a passing rectangular certificate through probe-only sampling on the simultaneous coverage event: every future probe upper bound is at least $q_c\ge L_{q_c,t}$. The implemented repair therefore sets the next source probability to zero in that context and retains the scored choice in other contexts. It uses observed confidence endpoints, not simulator truth. This is a sufficient trigger for necessary baseline refinement; failure to trigger does not imply that the current allocation is efficient. Nor does triggering guarantee that a finite budget can resolve the target. The original oracle ceiling and this conservative observable trigger are deliberately evaluated separately.
+
+\paragraph{Evidence lifetime and expected break-even}
+For a qualified replacement with true mean saving $g\ge g_L>0$, expected incremental expenditure at an actual usable horizon $H$ is $S+K-Hg$. The conservative sufficient horizon is $(S+K)/g_L\le L$. If evidence expires earlier, the gate at $L$ no longer establishes repayment. The experiments evaluate $H/L\in\{.1,.25,.5,1\}$ with decisions held fixed; this is sensitivity analysis, not a validated adaptive expiry predictor. For execution measurements, replacing $g$ by measured wall-time savings produces an estimated break-even only. Its interval must retain nonpositive-denominator and unbounded outcomes.
+
+The strict ratio in Proposition~\ref{prop:separation} also has a finite applicability range. With $b<\epsilon<q<1$, put
+\begin{equation}
+ a_0={\epsilon-b\over1-b},\qquad a_*={\epsilon-b\over q-b}.
+\end{equation}
+For $a\le a_0$, a known baseline certifies risk even under the worst possible probe risk $q=1$; new probe evidence is unnecessary for risk alone. The interior separation applies only when $a_0<a<a_*$. For $a>a_*$ the target violates the risk requirement, while $a=a_*$ is the boundary excluded by the strict-separation assumption. Algebra then bounds the displayed separation factor $R(a)$, not every possible auditor's cost ratio:
+\begin{equation}
+ 1<R(a)=1+{(1-a)c_0\over ac_1}
+ <1+{(1-\epsilon)c_0\over(\epsilon-b)c_1}.
+\end{equation}
+Thus sending $a$ to zero cannot produce an arbitrarily large meaningful separation at fixed positive baseline slack. Before that limit, the acquisition problem disappears. These are elementary consequences of the model, useful for interpreting the experiments rather than claims of new general mathematical machinery.
+
+\subsection{Information geometry and the reuse threshold}
+A local Gaussian approximation makes the allocation tradeoff explicit. For fixed weights $w=(1-a,a)$, Bernoulli variances $v_i=q_i(1-q_i)$ and cell counts $n_i$, the variance of the risk estimate is
+\begin{equation}
+ \|w\|_{I^{-1}}^2=\sum_{i=0}^1{w_i^2v_i\over n_i},\qquad
+ I=\operatorname{diag}(n_i/v_i).
+\end{equation}
+This is a finite-dimensional Hilbert norm induced by inverse Fisher information. It is explanatory geometry, not a new Hilbert-space inference method. With no initial observations and cost budget $B$, minimizing this norm gives
+\begin{equation}
+ n_i\ \propto\ |w_i|\sqrt{v_i/c_i},\qquad
+ V_{\rm opt}={\bigl(\sum_i|w_i|\sqrt{v_ic_i}\bigr)^2\over B}.
+\end{equation}
+Direct target execution instead has leading variance
+$V_{\rm direct}=(\sum_iw_ic_i)(\sum_iw_iv_i)/B$.
+Cauchy--Schwarz gives $V_{\rm opt}\le V_{\rm direct}$, strictly unless the relevant $v_i/c_i$ ratios coincide. This is the established cost-weighted allocation principle \cite{cochran}, specialized to the certificate direction.
+
+Standing counts $m_i$ change the optimum. The convex problem minimizes $\sum_iw_i^2v_i/(m_i+n_i)$ subject to $\sum_i c_in_i\le B$, giving
+\begin{equation}\label{eq:waterfill}
+ n_i=\left[|w_i|\sqrt{v_i/(\lambda c_i)}-m_i\right]_+.
+\end{equation}
+For two cells, baseline receives no additional samples while
+\begin{equation}\label{eq:reuseboundary}
+ B\le c_1\left[{w_1\over w_0}m_0
+ \sqrt{v_1c_0\over v_0c_1}-m_1\right],
+\end{equation}
+when the bracket is positive. This follows from the KKT marginal-value inequalities. It predicts a regime in which repeated baseline execution is wasteful and pure probing is locally optimal. It also explains why a variance-allocation control may match the proposed source choices; the claim is not a uniquely superior allocation index.
+
+\subsection{Gaussian, tail and Pareto boundaries}
+The local approximation $\operatorname{kl}(q,q_*)\simeq(q_*-q)^2/[2q(1-q)]$ explains allocation near an interior boundary; it does not replace the finite-sample protection in \eqref{eq:bbmixture}. Boundary probabilities and targets already certifiable from baseline evidence lie outside that interpretation.
+
+Rare contexts impose an acquisition--value tradeoff. A conditional risk obligation does not weaken with deployment frequency $\omega$. Obtaining $n$ relevant observations can require about $n/\omega$ natural arrivals, whereas stratified validation requires experimental access to that context. If a replacement saves $\Delta$ only there, $n$ stratified observations costing $c$ each require $L\omega\Delta\ge nc$ for expected repayment. Buying natural arrivals at mean cost $\bar c$, with no incremental value from other arrivals, instead requires $L\ge n\bar c/(\omega^2\Delta)$. These are conditional accounting identities, not general sample-complexity results. The parameter panel grants stratified access and equal context tariffs and missing probabilities; its weight factor does not vary true mean saving.
+
+Acquisition cost, deployment cost and admission are separate Pareto coordinates. The fixed-target comparisons hold the returned policy constant, while the broader decision map retains unsuccessful attempts. Such retrospective comparisons do not validate selecting whichever method looks best after observing its audits.

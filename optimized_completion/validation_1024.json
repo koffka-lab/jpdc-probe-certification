@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "contracts": 640,
+  "workflows": 2560,
+  "acquired_states": 58026,
+  "shared_prefix_checks": 58026,
+  "regenerated_record_checks": 684,
+  "structural_stops_recomputed": 198,
+  "max_ledger_error": 0.0,
+  "states_with_any_truth_outside_confidence": 400,
+  "termination": {
+    "certified": 1255,
+    "budget": 377,
+    "structural_stop": 198,
+    "baseline_failed": 4,
+    "threshold_stop": 162,
+    "target_excluded": 564
+  },
+  "losses_vs_reference": [
+    {
+      "index": 402,
+      "method": "joint_tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 402,
+      "method": "priced_marginal",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 402,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 415,
+      "method": "priced_marginal",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 415,
+      "method": "joint_tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 415,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 428,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 428,
+      "method": "joint_tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 428,
+      "method": "priced_marginal",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 430,
+      "method": "priced_marginal",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 430,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 430,
+      "method": "joint_tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 431,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 431,
+      "method": "priced_marginal",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 431,
+      "method": "joint_tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 441,
+      "method": "joint_tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 441,
+      "method": "priced_marginal",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 441,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 450,
+      "method": "priced_marginal",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 450,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 450,
+      "method": "joint_tuned",
+      "cell": "mixture_shift_1536"
+    }
+  ]
+}
