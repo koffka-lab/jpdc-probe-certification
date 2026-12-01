@@ -1,0 +1,86 @@
+[
+  {
+    "block": 9000,
+    "method": "joint",
+    "quota": 96,
+    "records": 800,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9000,
+    "method": "joint",
+    "quota": 6144,
+    "records": 800,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9000,
+    "method": "immediate",
+    "quota": 0,
+    "records": 800,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9002,
+    "method": "joint",
+    "quota": 96,
+    "records": 1600,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9002,
+    "method": "joint",
+    "quota": 6144,
+    "records": 1600,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9002,
+    "method": "immediate",
+    "quota": 0,
+    "records": 1600,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9001,
+    "method": "joint",
+    "quota": 96,
+    "records": 4000,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9001,
+    "method": "joint",
+    "quota": 6144,
+    "records": 4000,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9001,
+    "method": "immediate",
+    "quota": 0,
+    "records": 4000,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9003,
+    "method": "joint",
+    "quota": 96,
+    "records": 8000,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9003,
+    "method": "joint",
+    "quota": 6144,
+    "records": 8000,
+    "persistent_qdisc_handles": true
+  },
+  {
+    "block": 9003,
+    "method": "immediate",
+    "quota": 0,
+    "records": 8000,
+    "persistent_qdisc_handles": true
+  }
+]

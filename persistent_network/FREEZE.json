@@ -1,0 +1,21 @@
+{
+  "protocol": "Persistent network, 12 fresh blocks, 84 workflows, 2 epochs",
+  "sha256": {
+    "study.py": "8af44a4a353c50bdfdb958678d8796d2c6d49bc820586a9709c16aba8f8a88d7",
+    "controller.py": "ddf06c1112cf1d24971b9c8f041914c71078df43be2c68ce05d5183e033d2b04",
+    "mission.py": "94ce979a1284463b03b6f509a734b4ae9eed389351c8d3ace09f85c42833e9f7",
+    "guest_acquire.py": "0673ba08c9222731eccc5f28b9ccd8b88cac07d473561e89d0b0ce9ca091ed69",
+    "transport.py": "a9defba7e32b5a6b19975bc39865c0d101398fa8c6e84deb5a75977139711eb7",
+    "build.py": "2ef2eaa2ae45c517c36c4833e8adac4ec8c35249a9ba962b5cfbe851f8f76030",
+    "start.py": "1002425510d92d2963bf2f704ed0a247aae2ffb7e971a09e33f19ce059b94b30",
+    "analyze.py": "10e366b65a2afd0d7166913413e8d8f89d1989addb3837e0aa6141ba23a738de",
+    "PROTOCOL.md": "9d41c59a490a3acd70678f9c93bea91eefc27961621b531e5184baf4d8d9ddbd",
+    "../optimized_completion/bounds_core.py": "457fcc61b2d4de3b526c3ec2ab8a7ca69a3e9009c2f3669b3e4dd2664498878b",
+    "../optimized_completion/frozen_base.py": "f94af0b3fa2a15f94113e53098b2de3247c24d717f8fc2d1f0c01b6ff89e2790",
+    "../optimized_completion/pooled_fast.py": "9c03a08e70a687a52fbf60172269dc8b20ee1d954cbe2c856da779e4e4b550cd",
+    "../optimized_completion/stream.py": "6e86d062aceffd1d98e2b1cee1b010e0ad47f817a4fad9507aba9dfe082093f8",
+    "../mptcp_revision/guest_agent.py": "2251caa1b3c8c003f9ce90ebbea9ebd7b10a0019d1ab26e0e10bc281c314618c",
+    "../mptcp_revision/build_guest.py": "1b582fe1a02e760d90fa2c381b08dee09a4781b94d2f22781466940a9e4df34d",
+    "../mptcp_revision/prepare_runtime.py": "51f97df47403160b85764a1f687fd1ada9e9ac12c867fb6e10f9b0100c92190c"
+  }
+}
