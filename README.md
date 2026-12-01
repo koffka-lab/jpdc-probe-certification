@@ -6,11 +6,13 @@ This public supplement contains code, protocols and acquired evidence. The manus
 
 ## Scalable search and MDP study
 
-The new source solver applies classical Dinkelbach fractional programming to the separable finite-grid acquisition score. It uses O(Cm) work and storage per iteration rather than materializing m**C sources. It is numerically checked against exhaustive finite products and benchmarked through 1024 contexts. This is not a new fractional-programming principle or a continuous-global-optimality result.
+The new source solver applies classical Dinkelbach fractional programming to the separable finite-grid acquisition score. It uses O(Cm) work and storage per iteration rather than materializing m**C sources. It is numerically checked against exhaustive finite products and benchmarked through 2048 contexts. This is not a new fractional-programming principle or a continuous-global-optimality result.
 
 The acquisition problem is formulated as a count-state MDP. The implemented fitted-model receding-horizon policy compares variance and deficit continuations with paired Monte Carlo rollouts. Frequentist confidence sequences and actual economic gates independently authorize replacements. No claim of an optimal MDP solution is made.
 
 The sources and protocol were [frozen publicly before confirmation](https://github.com/koffka-lab/jpdc-probe-certification/commit/7dee762b7c9df2916cdb70c1c04d9dc62cfa7cca). The campaign contains **5280 workflows** across 2, 8, 32 and 128 contexts, three horizons and three generating laws. All actual controller elapsed time, including search and rollout, is charged. Historical acquisition and failed investigation remain in total costs. Validation replays all workflows and 73800 checkpoints. The study uses synthetic observation laws and measured controller computation; it is not a 128-context physical distributed deployment.
+
+A separately frozen [author-requested timing extension](https://github.com/koffka-lab/jpdc-probe-certification/commit/d3ca1022089f97a7a3a22134b85c6b143e293aee) adds 2048 contexts after the original confirmation. Median score construction plus search is 2.717 ms across 30 states and four configurations; at most four fractional iterations are observed. This extends search timing, not full acquisition outcomes.
 
 ### Findings
 

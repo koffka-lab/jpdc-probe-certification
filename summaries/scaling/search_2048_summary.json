@@ -1,0 +1,15 @@
+{
+  "contexts": 2048,
+  "states": 30,
+  "timings": 120,
+  "median_seconds": 0.0027166850013599997,
+  "block_bootstrap95": [
+    0.00265971899898425,
+    0.0028109470003983
+  ],
+  "maximum_iterations": 4,
+  "maximum_gap": 9.347417566159932e-13,
+  "score_array_bytes": 1032192,
+  "freeze_commit": "d3ca1022089f97a7a3a22134b85c6b143e293aee",
+  "scope": "Post-confirmation user-requested extension; source-search timing only"
+}
