@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "workflows": 5280,
+  "checkpoints": 73800,
+  "baseline_admitted": 5280,
+  "replacements": 1639,
+  "mdp_calls": 1476,
+  "frozen_hashes": "PASS",
+  "true_risks_of_selected_targets": "all <= 0.15 in this experiment",
+  "timing": "All actual controller elapsed time charged; source and MDP times are subsets."
+}
