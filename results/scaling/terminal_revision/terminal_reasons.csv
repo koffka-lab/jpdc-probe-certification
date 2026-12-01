@@ -1,0 +1,17 @@
+method,reason,count
+direct_variance,cap,988
+direct_variance,certified_repaid,936
+direct_variance,economic_futility,117
+direct_variance,iteration_cap,17
+direct_variance,target_excluded,342
+probe_variance,cap,898
+probe_variance,certified_repaid,972
+probe_variance,economic_futility,101
+probe_variance,iteration_cap,37
+probe_variance,target_excluded,392
+reactive,immediate_reactive,2400
+target,cap,1311
+target,certified_repaid,718
+target,economic_futility,111
+target,iteration_cap,10
+target,target_excluded,250

@@ -4,6 +4,10 @@ Koffka Khan, The University of the West Indies, St. Augustine. Reproducibility r
 
 This public supplement contains code, protocols and evidence. The manuscript and editorial documents are supplied separately. All unfavorable outcomes and development failures are retained.
 
+## Technical correction after confirmation
+
+The [terminal-check revision](TERMINAL_CHECK_REVISION.md) documents the 300-batch acquisition limit, supplies the separately versioned v3 terminal-gate repair and verifies all 64 affected outcomes without changing the frozen observations or primary comparisons. Original timings remain frozen; diagnostic gate-evaluation timings are reported separately. The revision also clarifies horizon interpretation and the retained conservative multiplicity allocations. Apply the small code overlay described in that note to the original release archive.
+
 ## Manuscript scope
 
 The final manuscript reports **9600 workflows for four methods**: immediate reactive, variance probe, plausible-direct variance and exact-target direct. It contains no MDP formulation or MDP comparisons. All outcomes for the four retained methods are included, including their failures. The original 24-contrast cost adjustment and 0.05/40 success allocation remain conservatively unchanged. The archive preserves the full 14400-workflow campaign and its auxiliary evaluations for transparency.

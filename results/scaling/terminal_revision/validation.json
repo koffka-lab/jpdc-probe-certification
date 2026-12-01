@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "reported_workflows": 9600,
+  "affected_workflows": 64,
+  "affected_methods": {
+    "direct_variance": 17,
+    "probe_variance": 37,
+    "target": 10
+  },
+  "all_affected_environment": "heterogeneous",
+  "outcome_changes": 0,
+  "primary_comparisons_affected": 0,
+  "frozen_hashes": "PASS",
+  "recorded_timings": "Unchanged frozen measurements; terminal-check overhead separately measured after reconstruction.",
+  "terminal_overhead_seconds_sum": 0.015464857999177184,
+  "terminal_overhead_seconds_max": 0.002101297002809588,
+  "replacements": 2626
+}
