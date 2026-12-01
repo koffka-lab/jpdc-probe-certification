@@ -1,0 +1,9 @@
+{
+  "status": "frozen_before_corrected_confirmation",
+  "sha256": {
+    "code/scalable_acquisition_v2.py": "85d8c1f4b069221fc782174d854948f0196f4af14833109085dedf251097cd27",
+    "code/scalable_campaign_v2.py": "ddae03a7b46291ce8dc0346bf763f698773c132d400d214b33a18c3a229e2afb",
+    "code/scalable_search_checks_v2.py": "b2806c1f84661b5ea60441c80670ea86705d55469b87dbe54665ec1947f862ea",
+    "SCALING_V2_PROTOCOL.md": "ebedafab17bcd414015a4cd374483ae0274bd704b505b51ba0414c5fef483883"
+  }
+}
