@@ -1,0 +1,14 @@
+{
+  "design": "48 contracts,480 qualification snapshots,240 missions;3 excluded implementation pilots",
+  "sha256": {
+    "experiment.py": "f3049dd2399bdb356de79f7b917eb2659dfd3098647be94f71733d2aa667ba69",
+    "network.py": "f26a4c2b66a25dd99a3f89fa47cd27bf78d16150076f0fd2851e6ad1ece91079",
+    "acquisition.py": "78538f02df538dd96cfa07cb4e5d5a39dbef16efd178842464047a29bcfe12d3",
+    "analyze.py": "cc953b3f3909195f9c48369df083a675573f893b2908fb73f66ff0725563c9f6",
+    "PROTOCOL.md": "9f950a2233716e92cc5976a9e2995fe733247e885cdd9931e5722c446015e04b",
+    "check_model.py": "e80b1dcd16044594815ec3dbcb2300fffe0264a0cc306c6f2444cd6bc1f31884",
+    "primitives.py": "daa4a2ab204c6ed2eef1668afc31822b5560476e3cfa625889885222791d2e6b",
+    "bounds_core.py": "41cb10312e3ecba7cddb19399d56db2bf0e0e818a3edf93efb9d1e5e83e30b91",
+    "pooled_fast.py": "c494f7bb249487657864c03a9c53c866f41a97ddba9095dc10499327592fd3cd"
+  }
+}

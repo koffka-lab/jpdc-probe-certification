@@ -1,0 +1,1 @@
+{'status': 'PASS', 'analytic_risk_comparisons': 18, 'max_standardized_error': np.float64(1.6884223111464607), 'checks': ['K_subset_J', 'failure_cause_partition', 'saturated_queue', 'empty_queue', 'hard_outage', 'persistent_backlog', 'security_stage_switch']}
