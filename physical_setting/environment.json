@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "available_cpu_count": 9,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "kernel_tcp_default": "bbr",
+  "network_scope": "127.0.0.1 TCP, eight sender processes, application pacing",
+  "freeze_commit": "fd9cc10f25bdd4208eab77c9df14c85f824fde81"
+}

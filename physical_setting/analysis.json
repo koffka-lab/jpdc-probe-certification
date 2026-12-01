@@ -1,0 +1,216 @@
+{
+  "status": "PASS",
+  "independent_blocks": 12,
+  "workflows": 72,
+  "transfer_calls_verified": 7100,
+  "total_physical_payload_GiB": 30.16973876953125,
+  "success_lower_95": [
+    {
+      "quota": 192,
+      "method": "guard256",
+      "successes": 0,
+      "n": 12,
+      "lower": 0.0
+    },
+    {
+      "quota": 192,
+      "method": "joint",
+      "successes": 0,
+      "n": 12,
+      "lower": 0.0
+    },
+    {
+      "quota": 192,
+      "method": "priced_marginal_pure",
+      "successes": 0,
+      "n": 12,
+      "lower": 0.0
+    },
+    {
+      "quota": 1536,
+      "method": "guard256",
+      "successes": 11,
+      "n": 12,
+      "lower": 0.6613193315659674
+    },
+    {
+      "quota": 1536,
+      "method": "joint",
+      "successes": 11,
+      "n": 12,
+      "lower": 0.6613193315659674
+    },
+    {
+      "quota": 1536,
+      "method": "priced_marginal_pure",
+      "successes": 11,
+      "n": 12,
+      "lower": 0.6613193315659674
+    }
+  ],
+  "summary": [
+    {
+      "quota": 192,
+      "method": "guard256",
+      "n": 12,
+      "successes": 0,
+      "optional_seconds": 0.5450229938329963,
+      "optional_MiB": 46.296875,
+      "fresh_seconds": 16.175509509664455,
+      "baseline_seconds": 15.607446724915766,
+      "baseline_MiB": 1558.7083333333333,
+      "controller_seconds": 0.02061914274721251,
+      "worker_cpu": 0.04898538141666669
+    },
+    {
+      "quota": 192,
+      "method": "joint",
+      "n": 12,
+      "successes": 0,
+      "optional_seconds": 0.3709156737495505,
+      "optional_MiB": 32.911458333333336,
+      "fresh_seconds": 16.00140218958101,
+      "baseline_seconds": 15.607446724915766,
+      "baseline_MiB": 1558.7083333333333,
+      "controller_seconds": 0.018853975082796143,
+      "worker_cpu": 0.022104846583333334
+    },
+    {
+      "quota": 192,
+      "method": "priced_marginal_pure",
+      "n": 12,
+      "successes": 0,
+      "optional_seconds": 0.5010605769160369,
+      "optional_MiB": 42.872395833333336,
+      "fresh_seconds": 16.131547092747496,
+      "baseline_seconds": 15.607446724915766,
+      "baseline_MiB": 1558.7083333333333,
+      "controller_seconds": 0.02300690216604077,
+      "worker_cpu": 0.043652794416666696
+    },
+    {
+      "quota": 1536,
+      "method": "guard256",
+      "n": 12,
+      "successes": 11,
+      "optional_seconds": 3.1149620128332267,
+      "optional_MiB": 297.9791666666667,
+      "fresh_seconds": 18.745448528664685,
+      "baseline_seconds": 15.607446724915766,
+      "baseline_MiB": 1558.7083333333333,
+      "controller_seconds": 0.05078351666937427,
+      "worker_cpu": 0.13580228400000002
+    },
+    {
+      "quota": 1536,
+      "method": "joint",
+      "n": 12,
+      "successes": 11,
+      "optional_seconds": 3.1790824920014225,
+      "optional_MiB": 297.7369791666667,
+      "fresh_seconds": 18.80956900783288,
+      "baseline_seconds": 15.607446724915766,
+      "baseline_MiB": 1558.7083333333333,
+      "controller_seconds": 0.11918414999369513,
+      "worker_cpu": 0.12978494691666656
+    },
+    {
+      "quota": 1536,
+      "method": "priced_marginal_pure",
+      "n": 12,
+      "successes": 11,
+      "optional_seconds": 3.1280049127496263,
+      "optional_MiB": 297.9791666666667,
+      "fresh_seconds": 18.758491428581085,
+      "baseline_seconds": 15.607446724915766,
+      "baseline_MiB": 1558.7083333333333,
+      "controller_seconds": 0.06368212191894902,
+      "worker_cpu": 0.14446606050000002
+    }
+  ],
+  "contrasts": [
+    {
+      "quota": 192,
+      "comparator": "guard256",
+      "n": 12,
+      "lost": 0,
+      "gained": 0,
+      "optional_seconds_difference": -0.1741073200834459,
+      "optional_seconds_lo": -0.19407822352780493,
+      "optional_seconds_hi": -0.15413641663908687,
+      "optional_seconds_saving_percent": 31.94494948901093,
+      "optional_MiB_difference": -13.385416666666666,
+      "optional_MiB_lo": -14.903226678119752,
+      "optional_MiB_hi": -11.86760665521358,
+      "optional_MiB_saving_percent": 28.91213859826751,
+      "fresh_seconds_difference": -0.1741073200834459,
+      "fresh_seconds_lo": -0.19407822352780493,
+      "fresh_seconds_hi": -0.15413641663908687,
+      "fresh_seconds_saving_percent": 1.0763637459420883
+    },
+    {
+      "quota": 192,
+      "comparator": "priced_marginal_pure",
+      "n": 12,
+      "lost": 0,
+      "gained": 0,
+      "optional_seconds_difference": -0.1301449031664864,
+      "optional_seconds_lo": -0.1558281864784429,
+      "optional_seconds_hi": -0.10446161985452987,
+      "optional_seconds_saving_percent": 25.97388602542061,
+      "optional_MiB_difference": -9.9609375,
+      "optional_MiB_lo": -11.068254736622997,
+      "optional_MiB_hi": -8.853620263377003,
+      "optional_MiB_saving_percent": 23.233918483872927,
+      "fresh_seconds_difference": -0.1301449031664864,
+      "fresh_seconds_lo": -0.1558281864784429,
+      "fresh_seconds_hi": -0.10446161985452987,
+      "fresh_seconds_saving_percent": 0.8067726078486048
+    },
+    {
+      "quota": 1536,
+      "comparator": "guard256",
+      "n": 12,
+      "lost": 0,
+      "gained": 0,
+      "optional_seconds_difference": 0.06412047916819574,
+      "optional_seconds_lo": 0.028391773927791734,
+      "optional_seconds_hi": 0.09984918440859974,
+      "optional_seconds_saving_percent": -2.058467451738677,
+      "optional_MiB_difference": -0.2421875,
+      "optional_MiB_lo": -0.9641175416533806,
+      "optional_MiB_hi": 0.4797425416533806,
+      "optional_MiB_saving_percent": 0.08127665524715333,
+      "fresh_seconds_difference": 0.06412047916819574,
+      "fresh_seconds_lo": 0.028391773927791734,
+      "fresh_seconds_hi": 0.09984918440859974,
+      "fresh_seconds_saving_percent": -0.3420589220372472
+    },
+    {
+      "quota": 1536,
+      "comparator": "priced_marginal_pure",
+      "n": 12,
+      "lost": 0,
+      "gained": 0,
+      "optional_seconds_difference": 0.051077579251796124,
+      "optional_seconds_lo": 0.024107678452859785,
+      "optional_seconds_hi": 0.07804748005073246,
+      "optional_seconds_saving_percent": -1.6329123731106066,
+      "optional_MiB_difference": -0.2421875,
+      "optional_MiB_lo": -0.9641175416533806,
+      "optional_MiB_hi": 0.4797425416533806,
+      "optional_MiB_saving_percent": 0.08127665524715333,
+      "fresh_seconds_difference": 0.051077579251796124,
+      "fresh_seconds_lo": 0.024107678452859785,
+      "fresh_seconds_hi": 0.07804748005073246,
+      "fresh_seconds_saving_percent": -0.2722904421512906
+    }
+  ],
+  "limitations": [
+    "Single-host live TCP with application pacing",
+    "Injected receipt faults; no natural WAN validation",
+    "Nominal gate is not a wall-time repayment guarantee",
+    "Twelve blocks do not establish 90% replacement probability",
+    "Fresh baseline cost is charged; savings are conditional on evidence validity"
+  ]
+}
