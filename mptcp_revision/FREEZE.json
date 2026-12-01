@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "guest_agent.py": "41c7ada8b4ce2353d251edafc222daec67fd6d7288134b3dc332cd41eb090a2e",
+    "host_rpc.py": "81b1db2c42bd098c4615df14e4e45f5ce0ff7a929725a5b582bac826f49355e4",
+    "study.py": "a8500b6524c647c4a936c3ea2bc9d22db760f6d7785344fd74682ba6a06f6bfa",
+    "PROTOCOL.md": "191fe40f80bd060aff3cda6e519c7b9b0eeb49dc6d4ee18aac2bd5ada4f42b56",
+    "build_guest.py": "d38c74c29c0c426c64e8f138feb3b06f55a9cdfb38e506db88d1613914f13209",
+    "start_guest.py": "8921d8a82ee7e1ef3419c855fc238ee1cb62dc427973ac1fb46ef217cf6d1798"
+  },
+  "blocks": 8,
+  "transfers": 192,
+  "development_smoke_retained": true
+}

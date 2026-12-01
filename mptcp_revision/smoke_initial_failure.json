@@ -1,0 +1,342 @@
+[
+  {
+    "paths": 4,
+    "protocol": "mptcp",
+    "condition": "per_link",
+    "payload_bytes": 2097152,
+    "completed_bytes": 0,
+    "success": false,
+    "digests_verified": 0,
+    "connect_seconds": 0.03815574400000088,
+    "error": "RuntimeError('Only 1 of 4 subflows established')",
+    "transfer_seconds": 4.052424773,
+    "after_counters": {
+      "p1": {
+        "tx_bytes": 792,
+        "rx_bytes": 714,
+        "tx_packets": 10,
+        "rx_packets": 9,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p2": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p3": {
+        "tx_bytes": 516,
+        "rx_bytes": 586,
+        "tx_packets": 6,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p4": {
+        "tx_bytes": 516,
+        "rx_bytes": 516,
+        "tx_packets": 6,
+        "rx_packets": 6,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      }
+    },
+    "after_info": {
+      "flags": 2,
+      "fallback": false,
+      "subflows": 1,
+      "addresses": [
+        {
+          "local": "10.77.1.1",
+          "remote": "10.77.1.2"
+        }
+      ],
+      "info_hex": "00000003000300000200000068c0431444b3dda33a52b0e944b3dda33a52b0e9777c774f8e030c0b0003000000000000000000000000000000000000000000000000000000000000000000000000000001000000e80f0000e80f0000e80f0000"
+    },
+    "run_seconds": 4.765177478,
+    "rates_mbit": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8001: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 1373059915488235230\n Sent 830 bytes 11 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8003: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 12850208081457835348\n Sent 320 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8005: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 2517947493132113977\n Sent 336 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8007: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 707077840668844980\n Sent 320 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+    "kernel": "6.12.117+deb13-amd64"
+  },
+  {
+    "paths": 4,
+    "protocol": "mptcp",
+    "condition": "fail_primary",
+    "payload_bytes": 2097152,
+    "completed_bytes": 0,
+    "success": false,
+    "digests_verified": 0,
+    "connect_seconds": 0.011970288999998857,
+    "error": "RuntimeError('Only 1 of 4 subflows established')",
+    "transfer_seconds": 4.03126423,
+    "after_counters": {
+      "p1": {
+        "tx_bytes": 1260,
+        "rx_bytes": 1128,
+        "tx_packets": 16,
+        "rx_packets": 14,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p2": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p3": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p4": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      }
+    },
+    "after_info": {
+      "flags": 2,
+      "fallback": false,
+      "subflows": 1,
+      "addresses": [
+        {
+          "local": "10.77.1.1",
+          "remote": "10.77.1.2"
+        }
+      ],
+      "info_hex": "000000030003000002000000448d1e56e215ea5291e80604e215ea5291e80604017eabe166c0be5f0003000000000000000000000000000000000000000000000000000000000000000000000000000001000000cc0f0000cc0f0000cc0f0000"
+    },
+    "run_seconds": 4.684611924999999,
+    "rates_mbit": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8001: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 1373059915488235230\n Sent 1298 bytes 17 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8003: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 12850208081457835348\n Sent 320 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8005: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 2517947493132113977\n Sent 406 bytes 5 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8007: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 707077840668844980\n Sent 320 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+    "kernel": "6.12.117+deb13-amd64"
+  },
+  {
+    "paths": 8,
+    "protocol": "mptcp",
+    "condition": "per_link",
+    "payload_bytes": 2097152,
+    "completed_bytes": 0,
+    "success": false,
+    "digests_verified": 0,
+    "connect_seconds": 0.02203932200000125,
+    "error": "RuntimeError('Only 1 of 8 subflows established')",
+    "transfer_seconds": 4.024630659,
+    "after_counters": {
+      "p1": {
+        "tx_bytes": 792,
+        "rx_bytes": 714,
+        "tx_packets": 10,
+        "rx_packets": 9,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p2": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p3": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p4": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p5": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p6": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p7": {
+        "tx_bytes": 586,
+        "rx_bytes": 516,
+        "tx_packets": 7,
+        "rx_packets": 6,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p8": {
+        "tx_bytes": 516,
+        "rx_bytes": 586,
+        "tx_packets": 6,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      }
+    },
+    "after_info": {
+      "flags": 2,
+      "fallback": false,
+      "subflows": 1,
+      "addresses": [
+        {
+          "local": "10.77.1.1",
+          "remote": "10.77.1.2"
+        }
+      ],
+      "info_hex": "0000000700070000020000007ef03fdd8866392fa445b1898866392fa445b189a9da37dd983bf75a0007000000000000000000000000000000000000000000000000000000000000000000000000000001000000cc0f0000cc0f0000cc0f0000"
+    },
+    "run_seconds": 4.674396106000003,
+    "rates_mbit": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8009: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 8930712756322630465\n Sent 580 bytes 8 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 800b: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5582505576784894893\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 800d: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5864634658596566291\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 800f: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 6576116299025063765\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8011: dev p5 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 141228006716432922\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8013: dev p6 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5367794946362175108\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8015: dev p7 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 2165780770921506082\n Sent 320 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8017: dev p8 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 12465384726569044104\n Sent 250 bytes 3 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+    "kernel": "6.12.117+deb13-amd64"
+  },
+  {
+    "paths": 8,
+    "protocol": "mptcp",
+    "condition": "fail_primary",
+    "payload_bytes": 2097152,
+    "completed_bytes": 0,
+    "success": false,
+    "digests_verified": 0,
+    "connect_seconds": 0.011552779999998819,
+    "error": "RuntimeError('Only 1 of 8 subflows established')",
+    "transfer_seconds": 4.019175027999996,
+    "after_counters": {
+      "p1": {
+        "tx_bytes": 1260,
+        "rx_bytes": 1128,
+        "tx_packets": 16,
+        "rx_packets": 14,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p2": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p3": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p4": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p5": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p6": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p7": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      },
+      "p8": {
+        "tx_bytes": 586,
+        "rx_bytes": 586,
+        "tx_packets": 7,
+        "rx_packets": 7,
+        "tx_dropped": 0,
+        "rx_dropped": 0
+      }
+    },
+    "after_info": {
+      "flags": 2,
+      "fallback": false,
+      "subflows": 1,
+      "addresses": [
+        {
+          "local": "10.77.1.1",
+          "remote": "10.77.1.2"
+        }
+      ],
+      "info_hex": "000000070007000002000000bddd6d225f8709f4add5b12b5f8709f4add5b12b1da9c44175dfadd20007000000000000000000000000000000000000000000000000000000000000000000000000000001000000c80f0000c80f0000c80f0000"
+    },
+    "run_seconds": 4.722904766000003,
+    "rates_mbit": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8009: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 8930712756322630465\n Sent 1048 bytes 14 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 800b: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5582505576784894893\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 800d: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5864634658596566291\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 800f: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 6576116299025063765\n Sent 230 bytes 3 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8011: dev p5 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 141228006716432922\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8013: dev p6 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5367794946362175108\n Sent 160 bytes 2 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8015: dev p7 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 2165780770921506082\n Sent 320 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8017: dev p8 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 12465384726569044104\n Sent 320 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+    "kernel": "6.12.117+deb13-amd64"
+  }
+]
