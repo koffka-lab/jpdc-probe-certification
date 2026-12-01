@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "threshold_shift/study.py": "46635774fda57f3b0fd932b6d0e52118bd806f0f43b5684914fc33f15b3b4576",
+    "threshold_shift/analyze.py": "e1d9cf8210f7b5fa846e1fe02ef5549ed1398d7b1cde090278061f032f501b86",
+    "threshold_shift/PROTOCOL.md": "5b89668fe60b9cd66e6ac3abc32d36021de83dfc3b29c82dcdf3042dd2f73042",
+    "rl_revision/prototype.py": "7594f570694c52c99c81ed41eb7e2e9399efaa7640da819cd89f75d461b8f0df",
+    "algorithm_revision/JPDC_Submission_Package/author_reproducibility/code/scalable_acquisition_v3.py": "4b0c8d016a2a748a0e8f976ad90b1c9b7e03ae5bd347299011e53d22560a757e"
+  }
+}
