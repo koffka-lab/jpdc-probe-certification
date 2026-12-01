@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_BEFORE_1024_FOLLOWUP",
+  "contracts": 640,
+  "workflows": 2560,
+  "sha256": {
+    "study_1024.py": "f7f5d0ba021196427d85b393e897f6bf50e556f4553f8ac942a7a391e2305138",
+    "analyze_1024.py": "2cf3e6e8f127d0afff98f382e691188459542d5991735f965d33c2a82a544997",
+    "FOLLOWUP_1024_PROTOCOL.md": "0b1f33ab86c43613ccd2fb45590c6c4bb9522d04badb1a3cef5e1451d4d90356",
+    "controller.py": "a133ccef342b82d94d085593e92e86a0556de50ce2e1bc1a6a89ee999d315d04",
+    "stream.py": "ded14b61e810cd8ea56e24d6eadf18191dc12aebd266926699984e5641d17ac8",
+    "bounds_core.py": "67bb7470c49707d32eb6c38151a5decbcad463875039f8ac1a2f001c61bcf5fb",
+    "frozen_base.py": "4b0c8d016a2a748a0e8f976ad90b1c9b7e03ae5bd347299011e53d22560a757e",
+    "pooled.py": "58623c18c6c940569af8b7f96f49656c8b90dac7f484e132cd5803d262214651",
+    "design.py": "9783b069491ccbd98a350cd310019f5daae6ade2a8d08dba73fc8cefc91793a2"
+  }
+}
