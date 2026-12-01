@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "snapshot_workflows": 600,
+  "mission_workflows": 240,
+  "contracts": 60,
+  "mission_contracts": 24,
+  "reconstructed_acquisitions": 1302,
+  "regenerated_observations": 792724,
+  "max_energy_ledger_error": 8.762799552641809e-08,
+  "unsafe_true_risk_replacements": 0,
+  "model": "Simulation in illustrative normalized energy units; no battery-power measurements",
+  "error_allocation": "Eight adaptive epochs: risk .04/8 and continuation cost .005/8 each",
+  "criteria": "No universal superiority criterion. Report all paired effects, renewal and service outcomes."
+}

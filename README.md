@@ -115,3 +115,8 @@ Mathematical foundations include Dinkelbach (1967), doi:10.1287/mnsc.13.7.492; B
 ## Complete MPTCP records — 1 December 2026
 
 The complete active-path and paced-study archives are now publicly available. See [MPTCP_SUPPLEMENT.md](MPTCP_SUPPLEMENT.md) for downloads, checksums and reconstruction instructions. All unsuccessful outcomes and development pilots are retained.
+
+
+## Energy-aware routing application
+
+The [energy_routing](energy_routing/README.md) extension includes three battery tiers, heterogeneous relays, reserve-triggered path transitions and charged certificate renewal. Its frozen 60-contract evaluation contains 600 qualification workflows and 240 depletion missions. All raw records, unsuccessful outcomes and development pilots are in the linked archive. The application shows conditional qualification-energy savings and retains unfavorable service-lifetime results; energy units are simulated, not measured radio power.
