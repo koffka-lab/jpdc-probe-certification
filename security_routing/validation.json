@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "contracts": 48,
+  "mission_contracts": 24,
+  "snapshots": 480,
+  "missions": 240,
+  "reconstructed_acquisitions": 2400,
+  "regenerated_observations": 1448159,
+  "max_cost_ledger_error": 0.0,
+  "true_reset_risk_violating_replacements": 0,
+  "scope": "Independent reset-episode risk only; persistent queue/attack mission transfer is unproved"
+}
