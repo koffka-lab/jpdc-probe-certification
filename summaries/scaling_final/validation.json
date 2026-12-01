@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "workflows": 14400,
+  "checkpoints": 231794,
+  "admitted": 14400,
+  "success": 3652,
+  "mdpcalls": 3541,
+  "frozen_hashes": "PASS",
+  "true_risks_of_selected_targets": "all <= 0.15 in this experiment"
+}

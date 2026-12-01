@@ -19,5 +19,5 @@
   "benchmark_affinity": [
     0
   ],
-  "freeze_commit": "7dee762b7c9df2916cdb70c1c04d9dc62cfa7cca"
+  "final_freeze_commit": "bbe27693857dc9b8f4e95dc28e8760a112f0726b"
 }
