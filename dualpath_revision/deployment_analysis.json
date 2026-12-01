@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "blocks": 40,
+  "policy_runs": 160,
+  "rounds": 163840,
+  "validated_calls": 1920,
+  "summary": [
+    {
+      "mode": "renewal",
+      "policy": "reactive",
+      "backup_MiB_per_round": 0.020457744598388672,
+      "failure_rate": 0.024755859375,
+      "wall": 0.7328996191748957
+    },
+    {
+      "mode": "renewal",
+      "policy": "target",
+      "backup_MiB_per_round": 0.013454055786132813,
+      "failure_rate": 0.094482421875,
+      "wall": 0.5082526943497214
+    },
+    {
+      "mode": "routine",
+      "policy": "reactive",
+      "backup_MiB_per_round": 0.020375633239746095,
+      "failure_rate": 0.0240966796875,
+      "wall": 0.7274417469257969
+    },
+    {
+      "mode": "routine",
+      "policy": "target",
+      "backup_MiB_per_round": 0.013329792022705077,
+      "failure_rate": 0.090576171875,
+      "wall": 0.5068301557745144
+    }
+  ],
+  "contrasts": [
+    {
+      "mode": "routine",
+      "difference_MiB_per_round": -0.007045841217041016,
+      "lo": -0.007181874699530336,
+      "hi": -0.006909807734551696,
+      "saving_pct": 34.579741076694106,
+      "target_failure_rate": 0.090576171875,
+      "reactive_failure_rate": 0.0240966796875
+    },
+    {
+      "mode": "renewal",
+      "difference_MiB_per_round": -0.007003688812255859,
+      "lo": -0.007178071354908013,
+      "hi": -0.006829306269603705,
+      "saving_pct": 34.23490198820595,
+      "target_failure_rate": 0.094482421875,
+      "reactive_failure_rate": 0.024755859375
+    }
+  ],
+  "short_jobs": [
+    {
+      "mode": "renewal",
+      "quota": 192,
+      "method": "guard256",
+      "mean_job_difference": 2.4837890625,
+      "crossing_vs_immediate_rounds": null,
+      "crossing_lo": null,
+      "crossing_hi": null,
+      "repay_all_new_outlay_rounds": null
+    },
+    {
+      "mode": "renewal",
+      "quota": 192,
+      "method": "joint",
+      "mean_job_difference": 1.78193359375,
+      "crossing_vs_immediate_rounds": null,
+      "crossing_lo": null,
+      "crossing_hi": null,
+      "repay_all_new_outlay_rounds": null
+    },
+    {
+      "mode": "renewal",
+      "quota": 192,
+      "method": "priced_marginal_pure",
+      "mean_job_difference": 2.295703125,
+      "crossing_vs_immediate_rounds": null,
+      "crossing_lo": null,
+      "crossing_hi": null,
+      "repay_all_new_outlay_rounds": null
+    },
+    {
+      "mode": "renewal",
+      "quota": 3072,
+      "method": "guard256",
+      "mean_job_difference": 7.2318359375,
+      "crossing_vs_immediate_rounds": 2056.5752801644903,
+      "crossing_lo": 1865.016221815747,
+      "crossing_hi": 2256.635129715902,
+      "repay_all_new_outlay_rounds": 25362.750582115772
+    },
+    {
+      "mode": "renewal",
+      "quota": 3072,
+      "method": "joint",
+      "mean_job_difference": 7.2318359375,
+      "crossing_vs_immediate_rounds": 2056.5752801644903,
+      "crossing_lo": 1865.016221815747,
+      "crossing_hi": 2256.635129715902,
+      "repay_all_new_outlay_rounds": 25362.750582115772
+    },
+    {
+      "mode": "renewal",
+      "quota": 3072,
+      "method": "priced_marginal_pure",
+      "mean_job_difference": 7.2318359375,
+      "crossing_vs_immediate_rounds": 2056.5752801644903,
+      "crossing_lo": 1865.016221815747,
+      "crossing_hi": 2256.635129715902,
+      "repay_all_new_outlay_rounds": 25362.750582115772
+    },
+    {
+      "mode": "routine",
+      "quota": 192,
+      "method": "guard256",
+      "mean_job_difference": 2.4810546875,
+      "crossing_vs_immediate_rounds": null,
+      "crossing_lo": null,
+      "crossing_hi": null,
+      "repay_all_new_outlay_rounds": null
+    },
+    {
+      "mode": "routine",
+      "quota": 192,
+      "method": "joint",
+      "mean_job_difference": 1.79208984375,
+      "crossing_vs_immediate_rounds": null,
+      "crossing_lo": null,
+      "crossing_hi": null,
+      "repay_all_new_outlay_rounds": null
+    },
+    {
+      "mode": "routine",
+      "quota": 192,
+      "method": "priced_marginal_pure",
+      "mean_job_difference": 2.29853515625,
+      "crossing_vs_immediate_rounds": null,
+      "crossing_lo": null,
+      "crossing_hi": null,
+      "repay_all_new_outlay_rounds": null
+    },
+    {
+      "mode": "routine",
+      "quota": 3072,
+      "method": "guard256",
+      "mean_job_difference": 9.102734375,
+      "crossing_vs_immediate_rounds": 2315.930103815595,
+      "crossing_lo": 2023.8843512291903,
+      "crossing_hi": 2637.8772438286137,
+      "repay_all_new_outlay_rounds": 2315.930103815595
+    },
+    {
+      "mode": "routine",
+      "quota": 3072,
+      "method": "joint",
+      "mean_job_difference": 9.102734375,
+      "crossing_vs_immediate_rounds": 2315.930103815595,
+      "crossing_lo": 2023.8843512291903,
+      "crossing_hi": 2637.8772438286137,
+      "repay_all_new_outlay_rounds": 2315.930103815595
+    },
+    {
+      "mode": "routine",
+      "quota": 3072,
+      "method": "priced_marginal_pure",
+      "mean_job_difference": 9.102734375,
+      "crossing_vs_immediate_rounds": 2315.930103815595,
+      "crossing_lo": 2023.8843512291903,
+      "crossing_hi": 2637.8772438286137,
+      "repay_all_new_outlay_rounds": 2315.930103815595
+    }
+  ],
+  "crossing_definition": "Paired crossing uses mean optional acquisition divided by mean successful-replacement-weighted saving; common required renewal is charged to both strategies and cancels from their difference. Repay-all-new-outlay additionally includes renewal in the numerator. Both are conditional ratios of averages, not per-contract guarantees."
+}

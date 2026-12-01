@@ -2,6 +2,14 @@
 
 Koffka Khan, The University of the West Indies, St. Augustine. Current manuscript supplement, 1 December 2026. Earlier tagged releases remain available below.
 
+## New controlled dual-path execution
+
+The unchanged joint completion rule is now tested in **480 acquisition workflows across 40 fresh blocks**, with physically executed routine evidence and fully charged renewal. With compatible routine records, constrained backup payload falls **27.77% against guarded stopping and 22.03% against pure priced marginal**, with adjusted paired intervals below zero. All **80 larger-allowance reference replacements** are retained. All four frozen criteria pass.
+
+The advantage is conditional: no method replaces at the small allowance; at the larger allowance payload is identical and joint processing adds elapsed time. Fully charged renewal reduces constrained new-backup savings to **0.42% and 0.31%**. An independent 163,840-round diagnostic measures approximately **34% lower backup use by the target**, but immediate reactive remains cheaper for the executed short jobs. Two actual TCP relay paths share one host and use controlled application erasures; no field MPTCP, billing or production-reliability claim is made.
+
+Read the [complete operational results, boundaries and reproduction guide](dualpath_revision/README.md), [frozen acquisition protocol](dualpath_revision/PROTOCOL.md), [analysis](dualpath_revision/analysis.json), [renewal/cache checks](dualpath_revision/cache_validation.json), and [target-usefulness analysis](dualpath_revision/deployment_analysis.json). Every record is retained in [Dual_Path_Records.zip](dualpath_revision/Dual_Path_Records.zip), covered by [checksums](dualpath_revision/ARTIFACT_SHA256SUMS.txt). Frozen sources remain unchanged; the later observable-only cache wrapper is explicitly identified and reproduces all recorded renewal decisions.
+
 ## Final joint completion method
 
 The final **pure joint rule** removes empirical threshold stopping and tests the joint evidence requirement with pooled stochastic-cost protection. Its [public freeze](https://github.com/koffka-lab/jpdc-probe-certification/commit/ffe828c42b462527ff1d60081a288196751a1c20) precedes **640 fresh contracts and 3200 live workflows at 1024 contexts**. All five frozen criteria pass.
@@ -10,7 +18,7 @@ In the 160 prespecified constrained-feasible contracts, computation-inclusive ac
 
 Read the [complete results and mathematical audit](optimized_completion/RESULTS.md), [frozen protocol](optimized_completion/PURE_1024_PROTOCOL.md), [reproduction instructions](optimized_completion/REPRODUCE.md), and [verification](optimized_completion/pure_validation_1024.json). [Archive checksums](optimized_completion/ARTIFACT_SHA256SUMS.txt) cover every complete contract record. Record ZIP parts are independent ordinary archives; download all parts for the selected study. [Analysis_Tables.zip](optimized_completion/Analysis_Tables.zip) contains all analysis tables, including unsuccessful outcomes and the earlier source-capability reporting range.
 
-The paper's main context range ends at **1024**. Larger-context boundary outcomes remain archived. The preceding [hybrid follow-up](optimized_completion/HYBRID_1024_RESULTS.md) failed its success criterion and remains public; it motivated removing the heuristic before the final independent confirmation. No failed seed is removed or replaced. The new stopping layer is simulator-tested; earlier TCP studies support the underlying architecture without establishing physical transfer or a production reliability guarantee.
+The paper's main context range ends at **1024**. Larger-context boundary outcomes remain archived. The preceding [hybrid follow-up](optimized_completion/HYBRID_1024_RESULTS.md) failed its success criterion and remains public; it motivated removing the heuristic before the final independent confirmation. No failed seed is removed or replaced. The new stopping layer has the controlled dual-path execution evidence described above; neither this nor the earlier TCP studies establishes physical transfer to an unmeasured deployment or a production reliability guarantee.
 
 The manuscript and editorial submission files are supplied separately. The public supplement contains code, protocols, evidence and derivations.
 
@@ -91,4 +99,5 @@ For the older manuscript studies, also download the two base archives from [v1.0
 A valid risk certificate does not ensure target replacement, realized repayment or audit-to-deployment transfer. Future expected savings require a compatible law and enough remaining evidence lifetime. Experiments use generated conditional outcomes and measured controller time; they do not physically execute millions of deployment rounds. The original physical certificates remain nominal.
 
 Mathematical foundations include Dinkelbach (1967), doi:10.1287/mnsc.13.7.492; Blau et al. (ICML 2022), https://proceedings.mlr.press/v162/blau22a.html; and Cheng and Huan, arXiv:2509.21734v3. The contribution is implemented, evaluated certification acquisition and its limits, not a new general mathematical theory. Benchmark attribution remains in the earlier base archive's DATA_ATTRIBUTION.md. Original providers retain their rights. Contact: koffka.khan@sta.uwi.edu.
+
 

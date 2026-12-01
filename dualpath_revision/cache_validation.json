@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "epochs_replayed": 80,
+  "all_decisions_unchanged": true,
+  "unknown_law_drift_detected": false,
+  "renewal_payload_cap_bytes": 262144000,
+  "insufficient_renewal_allowance_defers": true,
+  "limitation": "Configuration/expiry checks are bookkeeping and do not prove law compatibility"
+}
