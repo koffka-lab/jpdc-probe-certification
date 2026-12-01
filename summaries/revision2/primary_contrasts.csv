@@ -1,0 +1,4 @@
+target,comparison,metric,n,mean,lower,upper,all_equal
+0.2,repair-direct,optional,60,-2225.9333333333334,-2712.461454540319,-1739.4052121263474,False
+0.2,repair-variance,optional,60,0.0,0.0,0.0,True
+0.25,repair-forecast,success,60,0.0,0.0,0.0,True

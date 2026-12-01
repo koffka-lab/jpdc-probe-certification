@@ -1,0 +1,18 @@
+{
+  "files": 72,
+  "checkpoints": 1958,
+  "scalar_roots": 6,
+  "baseline_groups": 24,
+  "verified_repair_batches": 0,
+  "simulator_excess_risk_selections": null,
+  "freeze_unchanged": true,
+  "status": "PASS",
+  "physical_nominal": true,
+  "physical_records": {
+    "completed_conditions": 24,
+    "baseline_rounds": 144000,
+    "deployment_rounds": 28800,
+    "raw_csv_npz_agreement": true,
+    "configuration_hashes": true
+  }
+}

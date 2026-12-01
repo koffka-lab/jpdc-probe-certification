@@ -1,0 +1,12 @@
+{
+  "files": 8460,
+  "checkpoints": 135537,
+  "scalar_roots": 504,
+  "baseline_groups": 1370,
+  "verified_repair_batches": 6884,
+  "simulator_excess_risk_selections": 0,
+  "freeze_unchanged": true,
+  "status": "PASS",
+  "physical_nominal": false,
+  "physical_records": {}
+}

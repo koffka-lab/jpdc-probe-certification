@@ -1,0 +1,7 @@
+{
+  "changed_fields_rejected": 10,
+  "nested_transport_fields_rejected": 2,
+  "expiry_boundary_passed": true,
+  "incomplete_config_rejected": true,
+  "scope": "Metadata and user-supplied expiry guard; no inference of stable outcome law"
+}

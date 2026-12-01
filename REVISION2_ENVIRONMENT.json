@@ -1,0 +1,16 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "physical_affinity": [
+    0,
+    1
+  ],
+  "frozen_commit": "006a514f4518040f1520c605b1d04659d6302817",
+  "interpretation": "Post-experiment environment record; source hashes and protocol were frozen earlier."
+}
