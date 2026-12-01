@@ -1,8 +1,20 @@
-# Structural stopping for certification acquisition in distributed participation
+# Cost-Aware Certificate Completion for Distributed Participation
 
-Koffka Khan, The University of the West Indies, St. Augustine. Reproducibility release **v1.2.0-jpdc**.
+Koffka Khan, The University of the West Indies, St. Augustine. Current manuscript supplement, 1 December 2026. Earlier tagged releases remain available below.
 
-This public supplement contains code, protocols and evidence. The manuscript and editorial documents are supplied separately. All unfavorable outcomes and development failures are retained.
+## Final joint completion method
+
+The final **pure joint rule** removes empirical threshold stopping and tests the joint evidence requirement with pooled stochastic-cost protection. Its [public freeze](https://github.com/koffka-lab/jpdc-probe-certification/commit/ffe828c42b462527ff1d60081a288196751a1c20) precedes **640 fresh contracts and 3200 live workflows at 1024 contexts**. All five frozen criteria pass.
+
+In the 160 prespecified constrained-feasible contracts, computation-inclusive acquisition falls by **33.94% against guard256** and **22.56% against an equally protected pure priced-marginal screen**. Adjusted paired intervals exclude zero. All **320 reference replacements** are retained, with a simultaneous success lower bound of 0.94670 in every supported cell. The full-portfolio acquisition reductions are 4.88% and 2.64%; expected lifecycle effects are only 0.029% and 0.016%. The tuned heuristic returns 316 replacements, and its full-portfolio cost intervals include zero; broad cost superiority to that diagnostic control is not claimed.
+
+Read the [complete results and mathematical audit](optimized_completion/RESULTS.md), [frozen protocol](optimized_completion/PURE_1024_PROTOCOL.md), [reproduction instructions](optimized_completion/REPRODUCE.md), and [verification](optimized_completion/pure_validation_1024.json). [Archive checksums](optimized_completion/ARTIFACT_SHA256SUMS.txt) cover every complete contract record. Record ZIP parts are independent ordinary archives; download all parts for the selected study. [Analysis_Tables.zip](optimized_completion/Analysis_Tables.zip) contains all analysis tables, including unsuccessful outcomes and the earlier source-capability reporting range.
+
+The paper's main context range ends at **1024**. Larger-context boundary outcomes remain archived. The preceding [hybrid follow-up](optimized_completion/HYBRID_1024_RESULTS.md) failed its success criterion and remains public; it motivated removing the heuristic before the final independent confirmation. No failed seed is removed or replaced. The new stopping layer is simulator-tested; earlier TCP studies support the underlying architecture without establishing physical transfer or a production reliability guarantee.
+
+The manuscript and editorial submission files are supplied separately. The public supplement contains code, protocols, evidence and derivations.
+
+## Earlier studies and releases
 
 ## Frozen threshold-shift confirmation
 
@@ -79,3 +91,4 @@ For the older manuscript studies, also download the two base archives from [v1.0
 A valid risk certificate does not ensure target replacement, realized repayment or audit-to-deployment transfer. Future expected savings require a compatible law and enough remaining evidence lifetime. Experiments use generated conditional outcomes and measured controller time; they do not physically execute millions of deployment rounds. The original physical certificates remain nominal.
 
 Mathematical foundations include Dinkelbach (1967), doi:10.1287/mnsc.13.7.492; Blau et al. (ICML 2022), https://proceedings.mlr.press/v162/blau22a.html; and Cheng and Huan, arXiv:2509.21734v3. The contribution is implemented, evaluated certification acquisition and its limits, not a new general mathematical theory. Benchmark attribution remains in the earlier base archive's DATA_ATTRIBUTION.md. Original providers retain their rights. Contact: koffka.khan@sta.uwi.edu.
+

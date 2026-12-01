@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "contracts": 640,
+  "workflows": 3200,
+  "acquired_states": 75394,
+  "distinct_prefix_states_reconstructed": 15648,
+  "shared_prefix_checks": 75394,
+  "regenerated_record_checks": 522,
+  "structural_stops_recomputed": 283,
+  "max_ledger_error": 0.0,
+  "states_with_any_truth_outside_confidence": 0,
+  "distinct_states_with_any_truth_outside_confidence": 0,
+  "termination": {
+    "certified": 1596,
+    "structural_stop": 283,
+    "budget": 531,
+    "baseline_failed": 5,
+    "threshold_stop": 55,
+    "target_excluded": 730
+  },
+  "losses_vs_reference": [
+    {
+      "index": 408,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 431,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 438,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    },
+    {
+      "index": 451,
+      "method": "tuned",
+      "cell": "mixture_shift_1536"
+    }
+  ]
+}

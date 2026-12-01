@@ -1,0 +1,9 @@
+{
+  "context_limit": 1024,
+  "workflows": 8400,
+  "admitted": 8400,
+  "replacements": 2466,
+  "selection": "Main reporting range narrowed after larger-context stopping diagnostics; full original campaign remains public. No outcomes within the stated range are removed.",
+  "original_sha256": "24811d29ccb1e7b1b4ca2b4783d27ac210e9df87af0ba4430199856d320deb44",
+  "protection": "Original 24-contrast adjustment and .05/40 success allocation retained."
+}

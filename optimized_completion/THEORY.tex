@@ -1,0 +1,84 @@
+\section{Joint completion with stochastic acquisition costs}\label{sec:joint}
+A sampling guard can repair an empirical threshold's cold-start behavior without resolving the completion problem. The marginal obstruction in Theorem~\ref{thm:completion} also relaxes each action separately: when bounding one action it treats the other as if its upper endpoint had already reached its current lower endpoint. Both favorable substitutions need not be attainable together. We now retain their joint constraint and price the receipts that future acquisition is likely to incur. The source allocator and the replacement certificate remain unchanged. For example, at $a=.2$, upper endpoints $(.13,.36)$ and lower endpoints $(.06,.03)$ give current upper risk $.176>.15$. Testing either upper endpoint with the other action's lower endpoint gives $.110$ or $.120$, both below $.15$. The two independent necessary requirements can therefore report no further observations even though the actual joint certificate still fails. This illustrative state explains the relaxation gap; it is not an additional experimental outcome.
+
+\subsection{A joint integer completion relaxation}
+Let $R=B-S$, and define the optimistic endpoint
+\[
+ \underline U_{ci}(m)=\max\{\ell_{ci},\min\{u_{ci},U_\eta(n_{ci}+m,k_{ci})\}\}.
+\]
+On the simultaneous confidence event, a future running upper endpoint after $m$ additional observations is no smaller. Thus every passing completion has counts in
+\begin{equation}\label{eq:jointfeasible}
+ \mathcal F_c=\{(m_0,m_1)\in\mathbb Z_+^2:
+ (1-a)\underline U_{c0}(m_0)+a\underline U_{c1}(m_1)\le\epsilon\}.
+\end{equation}
+This is an optimistic necessary condition. It ignores new failures and does not predict that any member of $\mathcal F_c$ will actually succeed. For positive prices $\gamma_{ci}$, let
+$V_c(\gamma)=\inf_{m\in\mathcal F_c}\sum_i\gamma_{ci}m_i$.
+The individual count requirements remain valid and can strengthen a numerical lower bound on $V_c$.
+
+The implementation partitions each integer axis from zero through $\lfloor R\rfloor$ into at most 64 logarithmically spaced intervals. In a box $[l_0,h_0]\times[l_1,h_1]$, evaluate the risk at $(h_0,h_1)$ and cost at $(l_0,l_1)$. Reject a box only if even that optimistic risk exceeds the target. The smallest retained lower cost is a lower bound for completions inside the partition. Completions outside it cost at least $(\lfloor R\rfloor+1)\min_i\gamma_{ci}$; taking the minimum with this value covers the unbounded domain. Finally, take the maximum with the priced marginal count bound, whose counts are saturated at $\lfloor R\rfloor+1$ in computation. Write the resulting lower bound as $\widehat V_c(\gamma)$.
+
+For each baseline interval, monotonicity identifies the first eligible cheap-action interval by binary search; later intervals cannot have lower linear cost. This avoids Cartesian enumeration. With $s$ intervals and $k$ price vectors, the frontier and price work is $O(Cs\log s+Csk)$, in addition to endpoint evaluations and $O(C\log(R+2))$ marginal inversion. Storage is $O(Csk)$. Fixed $s$ and $k$ therefore support many contexts, although approximation quality is not a global optimality guarantee and the marginal inversion still depends logarithmically on the resource range. Floating-point root and feasibility tolerances favor continuation; the implementation is checked against exhaustive small integer problems and independent root calculations, rather than presented as interval-arithmetic certification.
+
+\subsection{Pooling a lower bound on future expenditure}
+In the simulator's cost model, an observation from action $i$ in context $c$ costs
+$Y=1+(\kappa_{ci}-1)J$, where $J$ indicates the received history and $\kappa_{ci}\ge1$ is the known tariff. The probability $p_c$ is common to both actions. At the current checkpoint, let $p_c^L$ be its retained lower confidence bound. For $\lambda>0$, define
+\begin{equation}\label{eq:price}
+ \gamma_{ci}(\lambda)=1-\frac1\lambda
+ \log\{1-p_c^L+p_c^L e^{-\lambda(\kappa_{ci}-1)}\}.
+\end{equation}
+If $p_c\ge p_c^L$, then
+$\mathbb E[\exp\{\lambda(\gamma_{ci}(\lambda)-Y)\}\mid\text{past},c,i]\le1$.
+This relation holds when the next context and action are chosen adaptively. It pools acquisition expenditure across contexts; separate receipt bounds would pay a multiplicity penalty for each context and can be much weaker.
+
+Let $T=301$, $\delta=.005$, and let $\Lambda$ contain ten fixed values from $1/256$ through $2$, doubling successively. Put
+\begin{equation}\label{eq:jointcost}
+ H=\max\left\{D,\ \max_{\lambda\in\Lambda}
+ \left[\sum_c\widehat V_c(\gamma(\lambda))-
+ \frac{\log(T|\Lambda|/\delta)}{\lambda}\right]\right\}.
+\end{equation}
+Here $D$ is the marginal count obstruction and each observation costs at least one. Unlike the unpriced count bound, $H$ recognizes that a potentially sufficient record can still be too expensive to acquire.
+
+\begin{theorem}[Priced completion obstruction]\label{thm:pricedcompletion}
+Fix a nonanticipating continuation rule, the target, applicable outcome law and cost model. Except on the shared confidence failure event of probability at most $\alpha$, and an additional continuation-cost event of probability at most $\delta$, every successful continuation from any of at most $T$ checkpoints costs at least $H$ in additional nominal acquisition. Consequently it cannot meet the respective nominal budget or expected-repayment requirement if
+\[
+ H>R\qquad\hbox{or}\qquad S+K+H>Lg_U.
+\]
+The additional error allocation does not enlarge the replacement certificate's risk error $\alpha$.
+\end{theorem}
+\begin{proof}
+At a checkpoint with valid current history bounds, products of the conditional exponential factors above form a nonnegative supermartingale for the specified adaptive continuation. Ville's inequality, with allowance $\delta/(T|\Lambda|)$, gives simultaneously over all its future prefixes
+\[
+ \sum Y\ge \sum_{c,i}\gamma_{ci}(\lambda)m_{ci}
+ -\lambda^{-1}\log(T|\Lambda|/\delta).
+\]
+A union bound covers checkpoints and the finite price set. On shared confidence coverage, successful counts lie in every $\mathcal F_c$, so the linear cost is at least $\sum_c\widehat V_c$. Unit-minimum cost also supplies $D$. A future lower gain bound is no greater than the current upper bound on that same event. Substitution proves both exclusions.
+\end{proof}
+The theorem holds for any fixed nonanticipating continuation; it does not assert one event covering every counterfactual strategy simultaneously. Nor is $\delta$ an unconditional loss-of-replacement guarantee: the joint statement also requires the $\alpha=.04$ shared event. Additional controller processing is charged in $K$ and can itself consume a repayment margin. Preserving outcomes relative to a cheaper controller is therefore an empirical question, not a consequence of cost-free computation. The optional cap bounds nominal observations; it does not bound arbitrary physical runtime.
+
+The final primary workflow uses this screen without an empirical cutoff. Its pure priced-marginal control has the same stochastic prices and error allocation but substitutes independent action requirements for the joint frontier. Both retain the same variance allocation, certificate, fallback and terminal check. A preceding hybrid applied a development-tuned threshold before the joint calculation and therefore inherited its premature stopping. That hybrid and a separate guarded-threshold comparator remain in the evaluation. Removing the heuristic changes no replacement-risk requirement, allowance or repayment condition.
+
+\subsection{A strict gap in the marginal relaxation}
+The joint constraint can matter even before stochastic pricing. Consider one context, equal mixture weights, no prior observations, zero recorded failures and unit observation cost. Let
+\[
+ N_\eta(x)=\min\{n:U_\eta(n,0)\le x\},\quad
+ I_\eta=2N_\eta(2\epsilon),
+\]
+and let $J_\eta$ be the smallest $n_0+n_1$ for which
+$[U_\eta(n_0,0)+U_\eta(n_1,0)]/2\le\epsilon$.
+Thus $I_\eta$ is the independent-action lower bound and $J_\eta$ is the actual optimistic joint requirement.
+\begin{proposition}[Persistent joint--marginal gap]\label{prop:jointgap}
+For fixed $0<\epsilon<1/4$, as $\eta\downarrow0$,
+\[
+ \frac{J_\eta}{I_\eta}\longrightarrow
+ \frac{\log(1-2\epsilon)}{\log(1-\epsilon)}>2.
+\]
+At $\epsilon=.15$, the limit is approximately $2.194667$.
+\end{proposition}
+\begin{proof}
+Writing $z=\log(1/\eta)$, Stirling's formula for the zero-failure mixture gives
+$N_\eta(x)=z/[-\log(1-x)]+O(\log z)$, uniformly on compact subintervals of $(0,1)$. A joint optimum has total count $O(z)$ by the balanced construction, so its two attained endpoints stay bounded away from zero and are at most $2\epsilon$. On this range the function
+$f(x)=1/[-\log(1-x)]$ is decreasing and strictly convex, since
+$f''(x)=(2+\log(1-x))/\{(1-x)^2[-\log(1-x)]^3\}>0$.
+The constraint $x_0+x_1\le2\epsilon$ and Jensen's inequality give the asymptotically optimal balanced endpoints. Hence $J_\eta=2z/[-\log(1-\epsilon)]+O(\log z)$, while $I_\eta=2z/[-\log(1-2\epsilon)]+O(\log z)$. Division proves the result.
+\end{proof}
+A fixed sampling guard, or one of order $o(\log(1/\eta))$, does not remove this leading-order relaxation gap. This is a characterization of the specified certificate, not an impossibility theorem for every threshold or inference procedure. It explains why testing joint completion can add information after repairing a cold-start threshold. Established confidence sequences, convexity and relaxation principles supply the proof; no new general mathematical theory is claimed.

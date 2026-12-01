@@ -1,0 +1,106 @@
+{
+  "label": "Post-design conservative sensitivity, not a changed frozen criterion",
+  "confirmation_populations": [
+    "completion_confirmation",
+    "threshold_shift",
+    "optimized_completion primary",
+    "optimized_completion hybrid 1024",
+    "optimized_completion pure 1024"
+  ],
+  "cost_allocation": ".05/(22*5) per endpoint",
+  "success_allocation": ".05/(4*5)",
+  "contrasts": [
+    {
+      "stratum": "tight_feasible",
+      "comparator": "guard256",
+      "metric": "additional",
+      "mean": -64612.06633545928,
+      "lower": -67887.38593677765,
+      "upper": -61336.746734140914
+    },
+    {
+      "stratum": "tight_feasible",
+      "comparator": "guard256",
+      "metric": "total",
+      "mean": -64612.066335459705,
+      "lower": -67887.38593677811,
+      "upper": -61336.7467341413
+    },
+    {
+      "stratum": "tight_feasible",
+      "comparator": "priced_marginal_pure",
+      "metric": "additional",
+      "mean": -36634.91947009125,
+      "lower": -45460.11464301047,
+      "upper": -27809.724297172026
+    },
+    {
+      "stratum": "tight_feasible",
+      "comparator": "priced_marginal_pure",
+      "metric": "total",
+      "mean": -36634.91947009151,
+      "lower": -45460.11464301073,
+      "upper": -27809.724297172284
+    },
+    {
+      "stratum": "all",
+      "comparator": "guard256",
+      "metric": "additional",
+      "mean": -17447.609033422337,
+      "lower": -21507.813444823027,
+      "upper": -13387.404622021648
+    },
+    {
+      "stratum": "all",
+      "comparator": "guard256",
+      "metric": "total",
+      "mean": -17447.609033422214,
+      "lower": -21507.81344482295,
+      "upper": -13387.404622021475
+    },
+    {
+      "stratum": "all",
+      "comparator": "priced_marginal_pure",
+      "metric": "additional",
+      "mean": -9236.4924091997,
+      "lower": -12364.713802106824,
+      "upper": -6108.271016292577
+    },
+    {
+      "stratum": "all",
+      "comparator": "priced_marginal_pure",
+      "metric": "total",
+      "mean": -9236.492409200015,
+      "lower": -12364.713802107133,
+      "upper": -6108.271016292896
+    }
+  ],
+  "success": [
+    {
+      "cell": "control_192",
+      "n": 80,
+      "replacements": 80,
+      "lower": 0.9278424754944854
+    },
+    {
+      "cell": "control_1536",
+      "n": 80,
+      "replacements": 80,
+      "lower": 0.9278424754944854
+    },
+    {
+      "cell": "baseline_shift_1536",
+      "n": 80,
+      "replacements": 80,
+      "lower": 0.9278424754944854
+    },
+    {
+      "cell": "mixture_shift_1536",
+      "n": 80,
+      "replacements": 80,
+      "lower": 0.9278424754944854
+    }
+  ],
+  "all_displayed_cost_upper_negative": true,
+  "all_success_lower_above_90": true
+}
