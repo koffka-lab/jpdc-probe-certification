@@ -1,4 +1,4 @@
-# Reproduce the learned stopping extension
+# Reproduce structural and secondary learned stopping
 
 The existing manuscript and frozen campaigns remain available. This extension adds two certificate-specific structural results and a frozen simulator comparison of learned and simpler stopping rules. It does not restore the removed rollout formulation.
 
@@ -30,3 +30,7 @@ The completion theorem excludes future shared-cell certificates on the simultane
 ## Reporting scope
 
 The final report includes seven workflows and all 272 contracts. One ancillary comparator from the broader frozen design is not reported. All original raw records remain archived. The original 21-contrast and 24-cell statistical allocations remain conservatively unchanged.
+
+## Structural reporting overlay
+
+The manuscript now centers the no-training structural screen. See [the revision note](../structural_revision/REVISION.md) and [comparison script](../structural_revision/compare_structural.py) for the added paired summaries. Download the script into `structural_revision/` beside this directory and run it after `analyze.py`. This overlay leaves the frozen archive, policy, raw records and original analyses unchanged. New structural intervals are explicitly retrospective; the learned comparison and its limitations remain retained.

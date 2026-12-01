@@ -1,6 +1,6 @@
 # Novelty and performance audit
 
-The extension establishes a specific structural result and a measured improvement over continued variance acquisition. It does not justify claiming a 7--8/10 novelty level solely because reinforcement learning is used. The independent comparison against tuned risk-threshold stopping is inconclusive, and the learned method loses one mixed-panel replacement.
+The principal contribution is now the specific completion obstruction and its implemented structural screen. The larger learned-stopping saving is secondary evidence, not the defining advance. It does not justify claiming a 7--8/10 novelty level solely because reinforcement learning is used. The independent comparison against tuned risk-threshold stopping is inconclusive, and the learned method loses one mixed-panel replacement.
 
 ## What is derived here
 
@@ -24,4 +24,8 @@ The main screened learner reduces mixed-panel additional acquisition expenditure
 
 ## Recommendation
 
-Present the structural results and the conditional learned-stopping gain together with the risk-threshold comparison. Do not call this a generally superior RL algorithm or a new mathematical theory. The evidence is stronger than an untested RL substitution, but the requested highest novelty band remains unestablished.
+Lead with the structural rule and its assumptions, its no-training implementation, and the matched-outcome screen-versus-variance comparison. Present learned stopping as a secondary alternative, with the risk-threshold comparison retained. Do not call this a generally superior RL algorithm or a new mathematical theory. The evidence is stronger than an untested RL substitution, but the requested highest novelty band remains unestablished.
+
+## Structural emphasis and matched outcomes
+
+The screen retains exactly the same individual replacement outcomes as variance across all 272 contracts. Its mixed-panel mean acquisition saving is 5.5201%, with 47/160 replacements for both and a 0.04136% lifecycle effect. It adds overhead in favorable and scale strata. These findings are distinct from the learned method’s 59.0% saving. Three retrospective structural contrasts are documented in `structural_revision/REVISION.md`; their exploratory status is explicit. No new data or controller tuning accompanies this repositioning. The conditional structural guarantee is more defensible than a claim of generally superior RL, but its novelty remains problem-specific and no journal acceptance or numerical novelty score is guaranteed.

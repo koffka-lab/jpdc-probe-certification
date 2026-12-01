@@ -1,16 +1,18 @@
-# Scalable certification acquisition for distributed participation
+# Structural stopping for certification acquisition in distributed participation
 
 Koffka Khan, The University of the West Indies, St. Augustine. Reproducibility release **v1.2.0-jpdc**.
 
 This public supplement contains code, protocols and evidence. The manuscript and editorial documents are supplied separately. All unfavorable outcomes and development failures are retained.
 
-## Certificate completion and learned stopping extension
+## Principal contribution and structural comparison
 
-The new [structural results](rl_revision/STRUCTURAL_RESULTS.md) derive an optimistic completion obstruction and a sharp cold-probe evidence floor for the chosen certificate. A [publicly frozen protocol](https://github.com/koffka-lab/jpdc-probe-certification/commit/59631751bc577f1298867a25435d68d6412d65eb) precedes 272 independent confirmation contracts. The final presentation reports seven workflows with the original conservative statistical allocations preserved.
+The principal [structural results](rl_revision/STRUCTURAL_RESULTS.md) derive an optimistic completion obstruction and a sharp cold-probe evidence floor for the chosen certificate. A [publicly frozen protocol](https://github.com/koffka-lab/jpdc-probe-certification/commit/59631751bc577f1298867a25435d68d6412d65eb) precedes 272 independent confirmation contracts. The final presentation reports seven workflows with the original conservative statistical allocations preserved.
 
 Download [RL_Study_Data.zip](rl_revision/RL_Study_Data.zip) and follow [the reproduction instructions](rl_revision/REPRODUCE.md). The archive contains all production training and confirmation records, learned weights, source, structural checks and analysis. [Development records](rl_revision/RL_Development_Archive.zip) remain separate. [Scope](rl_revision/REPORTING_SCOPE.md) and [novelty audit](rl_revision/NOVELTY_AUDIT.md) distinguish the supported result from broader claims.
 
-Screened fitted stopping improves mixed-environment total cost over equally protected variance probing after training charges, with 46 replacements versus 47. Its advantage over the tuned risk-threshold control is not established. Favorable and scale-transfer cases retain replacement success but add learning overhead. The new layer has simulator and live-controller checks, not a new physical deployment study.
+The manuscript now centers the deterministic completion screen, which requires no training. It retains the same individual replacement outcomes as variance in all 272 contracts. In the mixed panel, mean additional acquisition falls by 5.5201% with 47/160 replacements for both, a 0.04136% lifecycle effect. Favorable and scale panels add processing overhead. The [structural revision note](structural_revision/REVISION.md), [comparison script](structural_revision/compare_structural.py) and [paired summaries](structural_revision/structural_comparison.csv) reproduce this result. The new three-contrast analysis is retrospective and exploratory; frozen decisions, observations, original comparisons and archives remain unchanged.
+
+Learned stopping remains a secondary alternative. Its larger mixed-panel saving comes with 46 replacements versus 47, and superiority over the tuned risk-threshold control is not established. Neither new stopping layer has a physical deployment experiment. The earlier 44.0% probe-versus-direct result is supporting evidence for experimental-source capability, not the incremental benefit of the screen.
 
 ## Technical correction after confirmation
 
@@ -24,17 +26,15 @@ Download `JPDC_Manuscript_Analysis_Update.zip` from the same release and extract
 
 ## Full acquisition through 2048 contexts
 
-The final source optimizer uses separable fractional programming with a scale-aware relative residual. It avoids enumerating 21**C combinations and gives O(Cm) work/storage per iteration; a universal constant iteration count is not claimed. A count-state MDP models acquisition, protected deployment and fallback. The implemented fitted-model rollout is an approximation, not an optimal MDP solver. Classical fractional programming and MDP experimental design are credited rather than claimed as new theory.
+The final source optimizer uses separable fractional programming with a scale-aware relative residual. It avoids enumerating 21**C combinations and gives O(Cm) work/storage per iteration; a universal constant iteration count is not claimed. Classical fractional programming is credited rather than claimed as new theory. Superseded experimental extensions remain in the archival campaign, outside the current manuscript.
 
-The [corrected controller and complete protocol were frozen publicly](https://github.com/koffka-lab/jpdc-probe-certification/commit/bbe27693857dc9b8f4e95dc28e8760a112f0726b) before the new outcomes. The **14400 workflows** cross 2, 8, 32, 128, 256, 512, 1024 and 2048 contexts, four remaining horizons, three generating laws and six equally protected methods. All online search, confidence processing and MDP time are charged, together with historical evidence and failed acquisition. Every batch is retained; redundant cumulative states are reconstructed from those counts.
+The [corrected controller and complete protocol were frozen publicly](https://github.com/koffka-lab/jpdc-probe-certification/commit/bbe27693857dc9b8f4e95dc28e8760a112f0726b) before the new outcomes. The **14400 workflows** cross 2, 8, 32, 128, 256, 512, 1024 and 2048 contexts, four remaining horizons, three generating laws and six equally protected methods. All online search, confidence processing and auxiliary-controller time are charged, together with historical evidence and failed acquisition. Every batch is retained; redundant cumulative states are reconstructed from those counts.
 
 The original horizons 6000, 120000 and 960000 have twenty paired blocks per cell. The common longer horizon 15360000 has eighty favorable blocks per dimension and twenty blocks in each other environment. Horizon and the optional cap 0.20 L change together. The long horizon is an explicit evidence-lifetime sensitivity, not an observed physical deployment or an assertion that such evidence remains valid in practice.
 
 ### Results at 2048 contexts
 
 At the favorable longest horizon, variance probe replaces on 80/80 and plausible-direct variance on 80/80. Additional acquisition including computation is 1,120,565.7 versus 1,999,416.9 normalized units. Complete expected savings against reactive for variance probe are 6.50%, including historical expenditure. Paired uncertainty and simultaneous replacement lower bounds are in the primary summaries. These figures must be read together with the shorter-horizon failures and the matched-success status; no universal dominance is claimed.
-
-Probe-MDP and direct-MDP replace on 0/80 and 0/80 in that setting. All stopping failures remain visible. The MDP is an evaluated extension, not a claim of generally superior allocation or stopping.
 
 Measured score construction plus search at 2048 contexts has median 3.131 ms across thirty states and both scores/source classes. The three explicit score/grid arrays occupy 1032192 bytes; this is not total process peak memory. There are 240 exhaustive finite-product checks, including score rescaling across 48 orders of magnitude, and twelve independent scalar confidence-root checks. Full replay validates 231794 checkpoints. Search timing and full acquisition both reach 2048 contexts; actual TCP execution remains the separate nine-worker, single-host study.
 
