@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "completion_confirmation/study.py": "dd07b2cf0d4df19072c8fbcdee9c519f53b5ec2cc0f8d33bf1cbc6f1996dd35c",
+    "completion_confirmation/analyze.py": "ef2ff14c88280105225edf003ab568a5c4edc564907b079b257a8c2660232687",
+    "completion_confirmation/PROTOCOL.md": "05f2dacf42cffad827a40e351f3b73e5795b9eaa0a8f87359f07a88d4347ed4d",
+    "rl_revision/prototype.py": "7594f570694c52c99c81ed41eb7e2e9399efaa7640da819cd89f75d461b8f0df",
+    "algorithm_revision/JPDC_Submission_Package/author_reproducibility/code/scalable_acquisition_v3.py": "4b0c8d016a2a748a0e8f976ad90b1c9b7e03ae5bd347299011e53d22560a757e"
+  }
+}
