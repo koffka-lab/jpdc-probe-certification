@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-01T07:15:19.892581+00:00",
+  "sha256": {
+    "deployment.py": "111677c26d12fdd7038f4379a2cad53c5d3783bbc6740ddb0fcfd22ffe06dc7e",
+    "DEPLOYMENT_PROTOCOL.md": "6571629ab883d1442f5c97a46ef7b3798b4ad8a2912914201f97a3d12c8388b8",
+    "transport.py": "7f9f8f556279e7c589134ac6d071d78f05acf3e76eed14fa5240c8ecd40d29ec",
+    "study.py": "6e961c799d916232040a30b2ef14f602c2267f9fa8bf882262a5d8601abc91bf"
+  }
+}
