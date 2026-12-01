@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "frozen_hashes": "unchanged",
+  "analysis": "Retrospective minor-revision postprocessing",
+  "simulation": {
+    "endpoints": 2560,
+    "terminal_counts_reconciled": true,
+    "risk_passing_unrepaid_endpoints": 18
+  },
+  "physical": [
+    {
+      "comparison": "variance-direct",
+      "blocks": 12,
+      "mean_seconds": -4.419897506083847,
+      "bootstrap_low": -6.641571639042548,
+      "bootstrap_high": -2.481727348853072,
+      "student_low": -6.868995687948722,
+      "student_high": -1.9707993242189716,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 94703,
+      "interpretation": "Post-hoc descriptive paired interval; no multiplicity claim"
+    },
+    {
+      "comparison": "repair-direct",
+      "blocks": 12,
+      "mean_seconds": -4.433186673999444,
+      "bootstrap_low": -6.745064743957254,
+      "bootstrap_high": -2.4037774101651097,
+      "student_low": -6.982721195891779,
+      "student_high": -1.8836521521071088,
+      "bootstrap_draws": 20000,
+      "bootstrap_seed": 94703,
+      "interpretation": "Post-hoc descriptive paired interval; no multiplicity claim"
+    }
+  ]
+}

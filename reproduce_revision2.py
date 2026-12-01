@@ -16,4 +16,5 @@ if a.physical:
  if a.mode=='full':
   shutil.copytree(src/'data/expanded',dst/'data/expanded');run('acquisition_v2_physical.py')
  run('acquisition_v2_analysis.py','--physical');run('acquisition_v2_validate.py','--physical')
+run('minor_revision_analysis.py', *(['--physical'] if a.physical else []))
 print('Reproduction completed:',dst)

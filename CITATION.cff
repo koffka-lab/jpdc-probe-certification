@@ -6,6 +6,6 @@ authors:
   - family-names: Khan
     given-names: Koffka
     orcid: "https://orcid.org/0000-0001-7712-1124"
-version: v1.1.0-jpdc
+version: v1.1.1-jpdc
 date-released: 2026-11-30
 repository-code: "https://github.com/koffka-lab/jpdc-probe-certification"

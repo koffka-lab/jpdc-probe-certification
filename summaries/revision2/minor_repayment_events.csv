@@ -1,0 +1,3 @@
+horizon,method,reason,endpoints,blocks,admitted,successes,optional_sum,optional_mean,optional_with_controller_mean,full_acquisition_mean,mean_excess_per_round,checkpoint_count,mean_optional_at_first_unrepaid,mean_optional_after_first_unrepaid,mean_controller_after_first_unrepaid
+6000,variance,economic_futility,8,4,8,0,6596.0,824.5,855.0284390627776,9133.528439062778,0.14250473984379627,8,824.5,0.0,2.5200749632858788e-05
+6000,variance_ungated,risk_only,10,5,10,10,8540.0,854.0,885.2630853500195,10236.863085350018,0.01754384755833659,10,854.0,0.0,2.031580006587319e-05

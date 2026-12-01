@@ -1,0 +1,3 @@
+comparison,blocks,mean_seconds,bootstrap_low,bootstrap_high,student_low,student_high,bootstrap_draws,bootstrap_seed,interpretation
+variance-direct,12,-4.419897506083847,-6.641571639042548,-2.481727348853072,-6.868995687948722,-1.9707993242189716,20000,94703,Post-hoc descriptive paired interval; no multiplicity claim
+repair-direct,12,-4.433186673999444,-6.745064743957254,-2.4037774101651097,-6.982721195891779,-1.8836521521071088,20000,94703,Post-hoc descriptive paired interval; no multiplicity claim
