@@ -1,0 +1,7 @@
+{
+  "status": "frozen_before_full_2048_extension",
+  "sha256": {
+    "SCALING_FULL_2048_PROTOCOL.md": "c124515174ad0444fc59acd0981320cddbacdeaaebffe6b53e103e67dcb0c9bb",
+    "code/scalable_campaign_2048.py": "e13a1509fef83a9d50120d32eb496382ff9d8115a2b825ab7ccdc204dc2b4dc3"
+  }
+}
