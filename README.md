@@ -4,6 +4,16 @@ Koffka Khan, The University of the West Indies, St. Augustine. Reproducibility r
 
 This public supplement contains code, protocols and evidence. The manuscript and editorial documents are supplied separately. All unfavorable outcomes and development failures are retained.
 
+## Frozen threshold-shift confirmation
+
+A [second public freeze](https://github.com/koffka-lab/jpdc-probe-certification/commit/0bff3d2afbcec149cb0220d808376d76b31ffc43) precedes **960 fresh contracts and 4800 live simulator workflows**. Download [Threshold_Shift_Confirmation.zip](threshold_shift/Threshold_Shift_Confirmation.zip), verify its [checksum](threshold_shift/Threshold_Shift_Confirmation.sha256), and follow [reproduction instructions](threshold_shift/REPRODUCE.md). The [complete report](threshold_shift/RESULTS.md) retains every cell and the stronger guarded controls.
+
+Screening preserves all 480 variance replacements. In the high-quota mixture-shift cell, it certifies 120/120, compared with 0/120 for the original threshold, 65/120 for the 16-observation guard and 117/120 for the 64-observation guard. Against the 16 guard, the 55 recovered replacements produce **11.40% expected lifecycle savings**, with adjusted paired cost interval [-1132353.0,-447297.5]; extra acquisition is **4.56%** of recovered expected deployment savings. The prespecified rescue criteria pass against the original and 16-observation controls in that cell.
+
+**Superiority over the 64-observation guard is not established:** its success lower bound exceeds 0.90, the paired replacement test gives p=0.25, and the adjusted cost interval includes zero. Both guards remedy the baseline-shift cold-start failure. Low-quota and adverse conditions retain the cost of unnecessary investigation. These are mechanism-directed generated laws, not field prevalence or physical transfer evidence. All historical expenditure and measured processing are charged; the long remaining horizons remain assumptions.
+
+[Cell summaries](threshold_shift/summary.csv), [paired contrasts](threshold_shift/contrasts.csv), [full analysis](threshold_shift/analysis.json) and [independent validation](threshold_shift/validation.json) are public. Every record is in the archive. Reconstruction verifies 13576 acquired-prefix states and 173 structural stops, with no passing variance continuation removed. The earlier 720-contract study, including its failed 20% portfolio criterion, remains unchanged below.
+
 ## Independent structural confirmation
 
 The [public freeze](https://github.com/koffka-lab/jpdc-probe-certification/commit/5ea1baee715dc088ea6728322c59f3c5c5bb1d95) precedes **720 fresh contracts and 2880 separately executed simulator workflows**. The unchanged structural screen is compared with variance, a static cold-probe floor and the frozen empirical-risk threshold. Download [Completion_Confirmation.zip](completion_confirmation/Completion_Confirmation.zip), verify its [checksum](completion_confirmation/Completion_Confirmation.sha256), and follow [REPRODUCE.md](completion_confirmation/REPRODUCE.md).

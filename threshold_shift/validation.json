@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "contracts": 960,
+  "checkpoints": 13576,
+  "acquired_observations": 358191262,
+  "structural_stops": 173,
+  "threshold_stops": {
+    "threshold": 720,
+    "threshold_warm16": 281,
+    "threshold_warm64": 40
+  },
+  "passing_variance_continuations_removed": [],
+  "rescued_threshold_stops": 298
+}

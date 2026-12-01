@@ -1,0 +1,2982 @@
+[
+  {
+    "index": 360,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18330556481172944,
+    "final_structural_risk": 0.14998901026379063,
+    "extra_acquisition": 18686.279922184258
+  },
+  {
+    "index": 361,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18357214261912697,
+    "final_structural_risk": 0.14998294990806987,
+    "extra_acquisition": 115661.89947197308
+  },
+  {
+    "index": 362,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1838387204265245,
+    "final_structural_risk": 0.14993068729758088,
+    "extra_acquisition": 27452.696987774965
+  },
+  {
+    "index": 363,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18277240919693438,
+    "final_structural_risk": 0.1499902282186398,
+    "extra_acquisition": 95564.43612452946
+  },
+  {
+    "index": 364,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17818696883852692,
+    "final_structural_risk": 0.14963214055773522,
+    "extra_acquisition": 12085.13533531691
+  },
+  {
+    "index": 365,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18138643559406767,
+    "final_structural_risk": 0.14996488532300944,
+    "extra_acquisition": 56833.24364813624
+  },
+  {
+    "index": 366,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18605232461256457,
+    "final_structural_risk": 0.14997628035120578,
+    "extra_acquisition": 15321.959848675164
+  },
+  {
+    "index": 367,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18298616897183803,
+    "final_structural_risk": 0.14995188432161935,
+    "extra_acquisition": 59203.6683165337
+  },
+  {
+    "index": 368,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18090636454515163,
+    "final_structural_risk": 0.1499299449377314,
+    "extra_acquisition": 18426.362082253705
+  },
+  {
+    "index": 369,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18250583138953683,
+    "final_structural_risk": 0.14999086880922102,
+    "extra_acquisition": 116260.55295663358
+  },
+  {
+    "index": 370,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18010663112295902,
+    "final_structural_risk": 0.14994525956016877,
+    "extra_acquisition": 19371.197356377685
+  },
+  {
+    "index": 371,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18170609796734422,
+    "final_structural_risk": 0.14999547034405186,
+    "extra_acquisition": 106495.73966920764
+  },
+  {
+    "index": 372,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18165305782369606,
+    "final_structural_risk": 0.1499156664918293,
+    "extra_acquisition": 14102.157405540478
+  },
+  {
+    "index": 373,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18298616897183803,
+    "final_structural_risk": 0.14998062705407672,
+    "extra_acquisition": 59101.883653893165
+  },
+  {
+    "index": 374,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18125312447925346,
+    "final_structural_risk": 0.1498947795733335,
+    "extra_acquisition": 13214.753527255176
+  },
+  {
+    "index": 375,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18178636893851025,
+    "final_structural_risk": 0.14996714498395233,
+    "extra_acquisition": 52493.70563562424
+  },
+  {
+    "index": 376,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18117294235254916,
+    "final_structural_risk": 0.1495497189511819,
+    "extra_acquisition": 15070.66888379793
+  },
+  {
+    "index": 377,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18197267577474177,
+    "final_structural_risk": 0.1499428553099705,
+    "extra_acquisition": 83999.75603939629
+  },
+  {
+    "index": 378,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1846384538487171,
+    "final_structural_risk": 0.14993415808911553,
+    "extra_acquisition": 23038.67725746089
+  },
+  {
+    "index": 379,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18357214261912697,
+    "final_structural_risk": 0.14994885260205051,
+    "extra_acquisition": 98426.41606556103
+  },
+  {
+    "index": 380,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18071988001999667,
+    "final_structural_risk": 0.1499997804054954,
+    "extra_acquisition": 10035.514606015946
+  },
+  {
+    "index": 381,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18258623562739545,
+    "final_structural_risk": 0.14999508002831596,
+    "extra_acquisition": 60699.72795207883
+  },
+  {
+    "index": 382,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1792534577570405,
+    "final_structural_risk": 0.14978818709401903,
+    "extra_acquisition": 11982.853390174205
+  },
+  {
+    "index": 383,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1837860356607232,
+    "final_structural_risk": 0.14997802015872586,
+    "extra_acquisition": 59056.152232672845
+  },
+  {
+    "index": 384,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18597134288570477,
+    "final_structural_risk": 0.1499080011653231,
+    "extra_acquisition": 29371.85446187733
+  },
+  {
+    "index": 385,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18357214261912697,
+    "final_structural_risk": 0.1499931018318586,
+    "extra_acquisition": 111417.0471807056
+  },
+  {
+    "index": 386,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18117294235254916,
+    "final_structural_risk": 0.14996215693561848,
+    "extra_acquisition": 29490.629803947464
+  },
+  {
+    "index": 387,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18357214261912697,
+    "final_structural_risk": 0.14999155678047127,
+    "extra_acquisition": 120394.19656295641
+  },
+  {
+    "index": 388,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17685385769038495,
+    "final_structural_risk": 0.14968831486885448,
+    "extra_acquisition": 11874.820288127201
+  },
+  {
+    "index": 389,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1799200133311115,
+    "final_structural_risk": 0.14994120522524534,
+    "extra_acquisition": 54690.855198835896
+  },
+  {
+    "index": 390,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17818696883852692,
+    "final_structural_risk": 0.1497956957754832,
+    "extra_acquisition": 11507.45391013127
+  },
+  {
+    "index": 391,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18298616897183803,
+    "final_structural_risk": 0.14998450735328425,
+    "extra_acquisition": 59784.36666057039
+  },
+  {
+    "index": 392,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18010663112295902,
+    "final_structural_risk": 0.14978254113831302,
+    "extra_acquisition": 20679.830155168922
+  },
+  {
+    "index": 393,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18330556481172944,
+    "final_structural_risk": 0.14999452067389357,
+    "extra_acquisition": 99342.23477438666
+  },
+  {
+    "index": 394,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18010663112295902,
+    "final_structural_risk": 0.14993751192609323,
+    "extra_acquisition": 16688.613728989367
+  },
+  {
+    "index": 395,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18437187604131958,
+    "final_structural_risk": 0.1499931018318586,
+    "extra_acquisition": 104915.06793346228
+  },
+  {
+    "index": 396,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1791201466422263,
+    "final_structural_risk": 0.1498357418100505,
+    "extra_acquisition": 12702.01653323698
+  },
+  {
+    "index": 397,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1805865689051825,
+    "final_structural_risk": 0.14984790198672648,
+    "extra_acquisition": 49393.64968657064
+  },
+  {
+    "index": 398,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18218630228295285,
+    "final_structural_risk": 0.14992311742873426,
+    "extra_acquisition": 11442.813111541414
+  },
+  {
+    "index": 399,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.185652391268122,
+    "final_structural_risk": 0.14998992998490343,
+    "extra_acquisition": 54581.69519201598
+  },
+  {
+    "index": 400,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18250583138953683,
+    "final_structural_risk": 0.14995426079457538,
+    "extra_acquisition": 18050.448593753797
+  },
+  {
+    "index": 401,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18197267577474177,
+    "final_structural_risk": 0.14998439061410634,
+    "extra_acquisition": 119434.77364878505
+  },
+  {
+    "index": 402,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17850716427857383,
+    "final_structural_risk": 0.1499428072885221,
+    "extra_acquisition": 17934.746397676354
+  },
+  {
+    "index": 403,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1851716094635122,
+    "final_structural_risk": 0.14999137954353212,
+    "extra_acquisition": 114738.52138284563
+  },
+  {
+    "index": 404,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18098650224962506,
+    "final_structural_risk": 0.14981639317185305,
+    "extra_acquisition": 14524.70216642422
+  },
+  {
+    "index": 405,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18151974670888188,
+    "final_structural_risk": 0.14996986457787242,
+    "extra_acquisition": 55784.752726475956
+  },
+  {
+    "index": 406,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1803199466755541,
+    "final_structural_risk": 0.1499404584092343,
+    "extra_acquisition": 10505.684755205715
+  },
+  {
+    "index": 407,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18258623562739545,
+    "final_structural_risk": 0.14997695505669179,
+    "extra_acquisition": 58938.87083797876
+  },
+  {
+    "index": 408,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18250583138953683,
+    "final_structural_risk": 0.1499866805648568,
+    "extra_acquisition": 24867.54299875065
+  },
+  {
+    "index": 409,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18437187604131958,
+    "final_structural_risk": 0.14999750438691695,
+    "extra_acquisition": 102258.21745623718
+  },
+  {
+    "index": 410,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18197267577474177,
+    "final_structural_risk": 0.1499562306771448,
+    "extra_acquisition": 41666.61703549362
+  },
+  {
+    "index": 411,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18650449850049985,
+    "final_structural_risk": 0.1499909400030192,
+    "extra_acquisition": 98242.7961004642
+  },
+  {
+    "index": 412,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18191968005332446,
+    "final_structural_risk": 0.14984177142878594,
+    "extra_acquisition": 12544.33522504229
+  },
+  {
+    "index": 413,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1795200799866689,
+    "final_structural_risk": 0.14992099108013995,
+    "extra_acquisition": 54284.73372851621
+  },
+  {
+    "index": 414,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1800533244459257,
+    "final_structural_risk": 0.14987453099093329,
+    "extra_acquisition": 13860.182185180034
+  },
+  {
+    "index": 415,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18578570238293618,
+    "final_structural_risk": 0.14995656409431832,
+    "extra_acquisition": 50231.07874975228
+  },
+  {
+    "index": 416,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1806397867377541,
+    "final_structural_risk": 0.1499999497892677,
+    "extra_acquisition": 27990.617266990797
+  },
+  {
+    "index": 417,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1851716094635122,
+    "final_structural_risk": 0.1499940537397606,
+    "extra_acquisition": 109709.39824447977
+  },
+  {
+    "index": 418,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1838387204265245,
+    "final_structural_risk": 0.14998598338161198,
+    "extra_acquisition": 21035.714438371986
+  },
+  {
+    "index": 419,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18490503165611463,
+    "final_structural_risk": 0.14996683126075416,
+    "extra_acquisition": 109407.17057917405
+  },
+  {
+    "index": 420,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17858690218296952,
+    "final_structural_risk": 0.14997311826018075,
+    "extra_acquisition": 11186.910745335495
+  },
+  {
+    "index": 421,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17978670221629728,
+    "final_structural_risk": 0.14999064756073338,
+    "extra_acquisition": 56479.10260069894
+  },
+  {
+    "index": 422,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17832027995334113,
+    "final_structural_risk": 0.1498397148433382,
+    "extra_acquisition": 12056.175266967533
+  },
+  {
+    "index": 423,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18151974670888188,
+    "final_structural_risk": 0.1499842584109604,
+    "extra_acquisition": 51734.74482190149
+  },
+  {
+    "index": 424,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18410529823392202,
+    "final_structural_risk": 0.14998379804214085,
+    "extra_acquisition": 29393.645601448065
+  },
+  {
+    "index": 425,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18277240919693438,
+    "final_structural_risk": 0.14999155678047127,
+    "extra_acquisition": 97292.94279988567
+  },
+  {
+    "index": 426,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18117294235254916,
+    "final_structural_risk": 0.14997129230718786,
+    "extra_acquisition": 23434.29161872201
+  },
+  {
+    "index": 427,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1846384538487171,
+    "final_structural_risk": 0.14999452067389357,
+    "extra_acquisition": 115824.05115367543
+  },
+  {
+    "index": 428,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18045325779036828,
+    "final_structural_risk": 0.1499940266763356,
+    "extra_acquisition": 12237.880005318919
+  },
+  {
+    "index": 429,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18165305782369606,
+    "final_structural_risk": 0.14997695505669179,
+    "extra_acquisition": 51439.19693948455
+  },
+  {
+    "index": 430,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17818696883852692,
+    "final_structural_risk": 0.14988336957400086,
+    "extra_acquisition": 12411.94708808318
+  },
+  {
+    "index": 431,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18165305782369606,
+    "final_structural_risk": 0.1499930989952889,
+    "extra_acquisition": 54069.65412383669
+  },
+  {
+    "index": 432,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1793068977007664,
+    "final_structural_risk": 0.14980119641783796,
+    "extra_acquisition": 14930.734536463628
+  },
+  {
+    "index": 433,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1838387204265245,
+    "final_structural_risk": 0.14997219500049508,
+    "extra_acquisition": 100526.28357454669
+  },
+  {
+    "index": 434,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18197267577474177,
+    "final_structural_risk": 0.1499829091450805,
+    "extra_acquisition": 13648.299692480563
+  },
+  {
+    "index": 435,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18357214261912697,
+    "final_structural_risk": 0.14997435893195893,
+    "extra_acquisition": 97100.546221739
+  },
+  {
+    "index": 436,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17898683552741212,
+    "final_structural_risk": 0.14982790318589334,
+    "extra_acquisition": 11256.889079671964
+  },
+  {
+    "index": 437,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18218630228295285,
+    "final_structural_risk": 0.14998453204112705,
+    "extra_acquisition": 53191.602540014035
+  },
+  {
+    "index": 438,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17578736877187137,
+    "final_structural_risk": 0.14978011243148281,
+    "extra_acquisition": 9876.95453698204
+  },
+  {
+    "index": 439,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18151974670888188,
+    "final_structural_risk": 0.14999064756073338,
+    "extra_acquisition": 53809.20611093697
+  },
+  {
+    "index": 440,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18570476507830724,
+    "final_structural_risk": 0.14999315785745343,
+    "extra_acquisition": 25092.158303854303
+  },
+  {
+    "index": 441,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18330556481172944,
+    "final_structural_risk": 0.1499918882750877,
+    "extra_acquisition": 96207.65855221915
+  },
+  {
+    "index": 442,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18357214261912697,
+    "final_structural_risk": 0.14998943433000023,
+    "extra_acquisition": 29171.679245145846
+  },
+  {
+    "index": 443,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18357214261912697,
+    "final_structural_risk": 0.1499992953516611,
+    "extra_acquisition": 120887.77858010939
+  },
+  {
+    "index": 444,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1792534577570405,
+    "final_structural_risk": 0.14999484713324784,
+    "extra_acquisition": 12160.97826361924
+  },
+  {
+    "index": 445,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1799200133311115,
+    "final_structural_risk": 0.1499693408745815,
+    "extra_acquisition": 55585.32300908354
+  },
+  {
+    "index": 446,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17738710214964173,
+    "final_structural_risk": 0.14991896809437855,
+    "extra_acquisition": 8921.221772381687
+  },
+  {
+    "index": 447,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18018663556073988,
+    "final_structural_risk": 0.14998450735328425,
+    "extra_acquisition": 54076.22111450159
+  },
+  {
+    "index": 448,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1814395201599467,
+    "final_structural_risk": 0.1499829091450805,
+    "extra_acquisition": 19425.176546311617
+  },
+  {
+    "index": 449,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18837054315228258,
+    "final_structural_risk": 0.14997593701612472,
+    "extra_acquisition": 105538.40932950648
+  },
+  {
+    "index": 450,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17904031989336888,
+    "final_structural_risk": 0.14989520818324067,
+    "extra_acquisition": 15622.846475232203
+  },
+  {
+    "index": 451,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1851716094635122,
+    "final_structural_risk": 0.14999452067389357,
+    "extra_acquisition": 97965.94868328048
+  },
+  {
+    "index": 452,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18271954674220964,
+    "final_structural_risk": 0.14948620599921678,
+    "extra_acquisition": 14155.369314613476
+  },
+  {
+    "index": 453,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18298616897183803,
+    "final_structural_risk": 0.14998256722217593,
+    "extra_acquisition": 52897.11855675948
+  },
+  {
+    "index": 454,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18045325779036828,
+    "final_structural_risk": 0.14983104871770048,
+    "extra_acquisition": 10839.161068977643
+  },
+  {
+    "index": 455,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1800533244459257,
+    "final_structural_risk": 0.1499636559679269,
+    "extra_acquisition": 54584.25158980157
+  },
+  {
+    "index": 456,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1798400533155615,
+    "final_structural_risk": 0.14993113892908755,
+    "extra_acquisition": 19821.848841869418
+  },
+  {
+    "index": 457,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1851716094635122,
+    "final_structural_risk": 0.1499871527856944,
+    "extra_acquisition": 127554.22363293033
+  },
+  {
+    "index": 458,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18170609796734422,
+    "final_structural_risk": 0.14998388930577472,
+    "extra_acquisition": 26678.64380058524
+  },
+  {
+    "index": 459,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18330556481172944,
+    "final_structural_risk": 0.14999831529813967,
+    "extra_acquisition": 109917.64447588229
+  },
+  {
+    "index": 460,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1792534577570405,
+    "final_structural_risk": 0.1499831458190748,
+    "extra_acquisition": 10170.480362923467
+  },
+  {
+    "index": 461,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17898683552741212,
+    "final_structural_risk": 0.14993127032409395,
+    "extra_acquisition": 57052.36835553947
+  },
+  {
+    "index": 462,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1791201466422263,
+    "final_structural_risk": 0.14954137692298114,
+    "extra_acquisition": 10935.007667574508
+  },
+  {
+    "index": 463,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18018663556073988,
+    "final_structural_risk": 0.14998070287770826,
+    "extra_acquisition": 52432.6363479291
+  },
+  {
+    "index": 464,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18170609796734422,
+    "final_structural_risk": 0.1498428513579836,
+    "extra_acquisition": 28719.357634677814
+  },
+  {
+    "index": 465,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1838387204265245,
+    "final_structural_risk": 0.1499857052391736,
+    "extra_acquisition": 95940.91455927865
+  },
+  {
+    "index": 466,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18250583138953683,
+    "final_structural_risk": 0.14995409489804587,
+    "extra_acquisition": 17829.230135432255
+  },
+  {
+    "index": 467,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18437187604131958,
+    "final_structural_risk": 0.14999483198623542,
+    "extra_acquisition": 105857.71208119304
+  },
+  {
+    "index": 468,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17898683552741212,
+    "final_structural_risk": 0.14964751690241707,
+    "extra_acquisition": 10987.138292186457
+  },
+  {
+    "index": 469,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18018663556073988,
+    "final_structural_risk": 0.14992944406889533,
+    "extra_acquisition": 59154.51284214661
+  },
+  {
+    "index": 470,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1799200133311115,
+    "final_structural_risk": 0.14982456512221257,
+    "extra_acquisition": 15243.19035384347
+  },
+  {
+    "index": 471,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1805865689051825,
+    "final_structural_risk": 0.14984664882665188,
+    "extra_acquisition": 55444.782900345555
+  },
+  {
+    "index": 472,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18250583138953683,
+    "final_structural_risk": 0.149963858874053,
+    "extra_acquisition": 31313.50807106594
+  },
+  {
+    "index": 473,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18437187604131958,
+    "final_structural_risk": 0.14999989557601173,
+    "extra_acquisition": 90899.98400097978
+  },
+  {
+    "index": 474,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18010663112295902,
+    "final_structural_risk": 0.14988227220310146,
+    "extra_acquisition": 18226.732226516295
+  },
+  {
+    "index": 475,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18490503165611463,
+    "final_structural_risk": 0.1499935322434178,
+    "extra_acquisition": 131991.8565719921
+  },
+  {
+    "index": 476,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18551908015330779,
+    "final_structural_risk": 0.14995101257065735,
+    "extra_acquisition": 11090.84031441994
+  },
+  {
+    "index": 477,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.18271954674220964,
+    "final_structural_risk": 0.14997695505669179,
+    "extra_acquisition": 50223.29461815562
+  },
+  {
+    "index": 478,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.17712047992001334,
+    "final_structural_risk": 0.14981384280327087,
+    "extra_acquisition": 12908.564731145292
+  },
+  {
+    "index": 479,
+    "cell": "baseline_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.1803199466755541,
+    "final_structural_risk": 0.14997695505669179,
+    "extra_acquisition": 53004.67523433415
+  },
+  {
+    "index": 600,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22189270243252252,
+    "final_structural_risk": 0.14966808682362026,
+    "extra_acquisition": 21279.741916141866
+  },
+  {
+    "index": 601,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2234921692769077,
+    "final_structural_risk": 0.14999083236923103,
+    "extra_acquisition": 120676.90151005768
+  },
+  {
+    "index": 601,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.18027781589143488,
+    "final_structural_risk": 0.14999083236923103,
+    "extra_acquisition": 109619.00941096562
+  },
+  {
+    "index": 602,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.18232288583544048,
+    "final_structural_risk": 0.14997724798338913,
+    "extra_acquisition": 22988.229548890507
+  },
+  {
+    "index": 602,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22309230256581142,
+    "final_structural_risk": 0.14997724798338913,
+    "extra_acquisition": 25778.722321248482
+  },
+  {
+    "index": 603,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22429190269910032,
+    "final_structural_risk": 0.14998665302017,
+    "extra_acquisition": 120949.32036387321
+  },
+  {
+    "index": 603,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1855218195242109,
+    "final_structural_risk": 0.14998665302017,
+    "extra_acquisition": 109770.94526094526
+  },
+  {
+    "index": 604,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22204632561239795,
+    "final_structural_risk": 0.14990961400516017,
+    "extra_acquisition": 21815.031671254314
+  },
+  {
+    "index": 605,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22414597567072156,
+    "final_structural_risk": 0.14999893966384664,
+    "extra_acquisition": 104368.83811141555
+  },
+  {
+    "index": 605,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16014553130033884,
+    "final_structural_risk": 0.14999893966384664,
+    "extra_acquisition": 93156.00637529205
+  },
+  {
+    "index": 606,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22164639226795535,
+    "final_structural_risk": 0.14998390805951478,
+    "extra_acquisition": 27491.89748078301
+  },
+  {
+    "index": 606,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16978836860523247,
+    "final_structural_risk": 0.14998390805951478,
+    "extra_acquisition": 24703.601433135
+  },
+  {
+    "index": 607,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16114536466144533,
+    "final_structural_risk": 0.14998873822468534,
+    "extra_acquisition": 100260.01441888683
+  },
+  {
+    "index": 607,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2221463089485086,
+    "final_structural_risk": 0.14998873822468534,
+    "extra_acquisition": 111532.68095367774
+  },
+  {
+    "index": 608,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22249250249916697,
+    "final_structural_risk": 0.14995956791655296,
+    "extra_acquisition": 23803.339856155042
+  },
+  {
+    "index": 609,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.223892035988004,
+    "final_structural_risk": 0.14997710648862836,
+    "extra_acquisition": 115938.66237394368
+  },
+  {
+    "index": 609,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16683654468118472,
+    "final_structural_risk": 0.14997710648862836,
+    "extra_acquisition": 104668.15790224948
+  },
+  {
+    "index": 610,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22209263578807065,
+    "final_structural_risk": 0.14989127507035616,
+    "extra_acquisition": 20875.558520443214
+  },
+  {
+    "index": 611,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16179247440395686,
+    "final_structural_risk": 0.1499903889742968,
+    "extra_acquisition": 110537.51532043428
+  },
+  {
+    "index": 611,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2246917694101966,
+    "final_structural_risk": 0.1499903889742968,
+    "extra_acquisition": 121655.55119493794
+  },
+  {
+    "index": 612,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22224629228461923,
+    "final_structural_risk": 0.1498785732142802,
+    "extra_acquisition": 23032.08912811584
+  },
+  {
+    "index": 613,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16708881853024496,
+    "final_structural_risk": 0.14996910492326293,
+    "extra_acquisition": 94870.53322114747
+  },
+  {
+    "index": 613,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22334610898183638,
+    "final_structural_risk": 0.14996910492326293,
+    "extra_acquisition": 106097.68784050325
+  },
+  {
+    "index": 614,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16704438149197356,
+    "final_structural_risk": 0.14998238586612606,
+    "extra_acquisition": 18662.42934652907
+  },
+  {
+    "index": 614,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22284619230128314,
+    "final_structural_risk": 0.14998238586612606,
+    "extra_acquisition": 21463.954082911572
+  },
+  {
+    "index": 615,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22384602566238962,
+    "final_structural_risk": 0.14993371742802034,
+    "extra_acquisition": 109503.29528389516
+  },
+  {
+    "index": 615,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16678886852191302,
+    "final_structural_risk": 0.14993371742802034,
+    "extra_acquisition": 98240.12457484652
+  },
+  {
+    "index": 616,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2250916361212929,
+    "final_structural_risk": 0.1499318333307485,
+    "extra_acquisition": 29523.92947851523
+  },
+  {
+    "index": 616,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1831226192576331,
+    "final_structural_risk": 0.1499318333307485,
+    "extra_acquisition": 26710.983814338964
+  },
+  {
+    "index": 617,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.21284996504433165,
+    "final_structural_risk": 0.14999112868600936,
+    "extra_acquisition": 110494.0628763445
+  },
+  {
+    "index": 617,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm64",
+    "stopped_step": 2,
+    "minimum_probe_count": 100,
+    "empirical_max": 0.16524755774477815,
+    "final_structural_risk": 0.14999112868600936,
+    "extra_acquisition": 99359.36031516727
+  },
+  {
+    "index": 617,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22429190269910032,
+    "final_structural_risk": 0.14999112868600936,
+    "extra_acquisition": 121600.61968459912
+  },
+  {
+    "index": 618,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22649116961012997,
+    "final_structural_risk": 0.14995277717731414,
+    "extra_acquisition": 27323.556448649804
+  },
+  {
+    "index": 619,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2226924358547151,
+    "final_structural_risk": 0.1499875650670712,
+    "extra_acquisition": 119323.81091720639
+  },
+  {
+    "index": 620,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22034660889851693,
+    "final_structural_risk": 0.14992380238559538,
+    "extra_acquisition": 23577.93928422664
+  },
+  {
+    "index": 621,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22474587568738544,
+    "final_structural_risk": 0.1499883351965946,
+    "extra_acquisition": 92526.36072722128
+  },
+  {
+    "index": 622,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22224629228461923,
+    "final_structural_risk": 0.14982104068147964,
+    "extra_acquisition": 25195.192984320005
+  },
+  {
+    "index": 623,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2232461256457257,
+    "final_structural_risk": 0.1499868387422214,
+    "extra_acquisition": 109692.3687462137
+  },
+  {
+    "index": 623,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17068821863022832,
+    "final_structural_risk": 0.1499868387422214,
+    "extra_acquisition": 98435.50931419841
+  },
+  {
+    "index": 624,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2214928357214262,
+    "final_structural_risk": 0.1499935510352561,
+    "extra_acquisition": 27069.47315430474
+  },
+  {
+    "index": 625,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22429190269910032,
+    "final_structural_risk": 0.14998665302017,
+    "extra_acquisition": 113151.3205706093
+  },
+  {
+    "index": 626,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16723641139228101,
+    "final_structural_risk": 0.14977297448280102,
+    "extra_acquisition": 23347.1604521712
+  },
+  {
+    "index": 626,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.223892035988004,
+    "final_structural_risk": 0.14977297448280102,
+    "extra_acquisition": 26163.717314402937
+  },
+  {
+    "index": 627,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.223892035988004,
+    "final_structural_risk": 0.14998665302017,
+    "extra_acquisition": 132007.3670264979
+  },
+  {
+    "index": 627,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17223474528098479,
+    "final_structural_risk": 0.14998665302017,
+    "extra_acquisition": 120761.50346991593
+  },
+  {
+    "index": 628,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2221463089485086,
+    "final_structural_risk": 0.14994893802874856,
+    "extra_acquisition": 19624.196049972597
+  },
+  {
+    "index": 628,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16264511470310505,
+    "final_structural_risk": 0.14994893802874856,
+    "extra_acquisition": 16841.262800878
+  },
+  {
+    "index": 629,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2223462756207299,
+    "final_structural_risk": 0.1498899350579143,
+    "extra_acquisition": 102215.95718410551
+  },
+  {
+    "index": 629,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17238793534410932,
+    "final_structural_risk": 0.1498899350579143,
+    "extra_acquisition": 91011.65930176896
+  },
+  {
+    "index": 630,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22514580903182804,
+    "final_structural_risk": 0.14997065512593868,
+    "extra_acquisition": 24010.502563442176
+  },
+  {
+    "index": 631,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22274620896517247,
+    "final_structural_risk": 0.14999796870799342,
+    "extra_acquisition": 106193.83959919495
+  },
+  {
+    "index": 631,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17038826862189638,
+    "final_structural_risk": 0.14999796870799342,
+    "extra_acquisition": 95060.20943948049
+  },
+  {
+    "index": 632,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22249250249916697,
+    "final_structural_risk": 0.14992276541561234,
+    "extra_acquisition": 27322.972777458024
+  },
+  {
+    "index": 633,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22309230256581142,
+    "final_structural_risk": 0.14998881356547608,
+    "extra_acquisition": 124580.26736184063
+  },
+  {
+    "index": 633,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1754336789697552,
+    "final_structural_risk": 0.14998881356547608,
+    "extra_acquisition": 113371.57156002123
+  },
+  {
+    "index": 634,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2234921692769077,
+    "final_structural_risk": 0.14993943822520833,
+    "extra_acquisition": 24896.344094734523
+  },
+  {
+    "index": 635,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1615925410484087,
+    "final_structural_risk": 0.14996542241341376,
+    "extra_acquisition": 101144.0173099816
+  },
+  {
+    "index": 635,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22409196934355216,
+    "final_structural_risk": 0.14996542241341376,
+    "extra_acquisition": 112239.93381350176
+  },
+  {
+    "index": 636,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2213464422596234,
+    "final_structural_risk": 0.1495911327858088,
+    "extra_acquisition": 20937.938892386534
+  },
+  {
+    "index": 636,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16454479808920736,
+    "final_structural_risk": 0.1495911327858088,
+    "extra_acquisition": 18168.81586137708
+  },
+  {
+    "index": 637,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2223462756207299,
+    "final_structural_risk": 0.14998618724203214,
+    "extra_acquisition": 96563.64141724606
+  },
+  {
+    "index": 638,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2225462422929512,
+    "final_structural_risk": 0.14989197087493228,
+    "extra_acquisition": 19200.402210568223
+  },
+  {
+    "index": 639,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22274620896517247,
+    "final_structural_risk": 0.14999511239339125,
+    "extra_acquisition": 112172.03863010085
+  },
+  {
+    "index": 640,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2214928357214262,
+    "final_structural_risk": 0.14966582822685184,
+    "extra_acquisition": 24133.09581873694
+  },
+  {
+    "index": 641,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22429190269910032,
+    "final_structural_risk": 0.14999317769551418,
+    "extra_acquisition": 114115.51092952077
+  },
+  {
+    "index": 642,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2246917694101966,
+    "final_structural_risk": 0.14989666999918205,
+    "extra_acquisition": 24925.031321433882
+  },
+  {
+    "index": 643,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22369210263245587,
+    "final_structural_risk": 0.14998661746344255,
+    "extra_acquisition": 128638.34272132757
+  },
+  {
+    "index": 644,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17048825195800701,
+    "final_structural_risk": 0.14991169091561501,
+    "extra_acquisition": 18895.531522971767
+  },
+  {
+    "index": 644,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22144642559573405,
+    "final_structural_risk": 0.14991169091561501,
+    "extra_acquisition": 21662.198660441674
+  },
+  {
+    "index": 645,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22284619230128314,
+    "final_structural_risk": 0.14996760050883667,
+    "extra_acquisition": 102056.14093253373
+  },
+  {
+    "index": 646,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22014664222629562,
+    "final_structural_risk": 0.14993604414523648,
+    "extra_acquisition": 18054.39141101502
+  },
+  {
+    "index": 647,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16718880186635562,
+    "final_structural_risk": 0.1499854118908916,
+    "extra_acquisition": 85702.22259677728
+  },
+  {
+    "index": 647,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22344609231794701,
+    "final_structural_risk": 0.1499854118908916,
+    "extra_acquisition": 96812.39900939967
+  },
+  {
+    "index": 648,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1734343454142737,
+    "final_structural_risk": 0.149955029631233,
+    "extra_acquisition": 25051.650514272726
+  },
+  {
+    "index": 648,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22489170276574477,
+    "final_structural_risk": 0.149955029631233,
+    "extra_acquisition": 27879.308999170767
+  },
+  {
+    "index": 649,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16299207453724576,
+    "final_structural_risk": 0.14999151996668578,
+    "extra_acquisition": 118958.50684517706
+  },
+  {
+    "index": 649,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22669110296567813,
+    "final_structural_risk": 0.14999151996668578,
+    "extra_acquisition": 130046.52918967982
+  },
+  {
+    "index": 650,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2222925691436188,
+    "final_structural_risk": 0.1496746205151793,
+    "extra_acquisition": 29412.613948960934
+  },
+  {
+    "index": 651,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.18007788253588675,
+    "final_structural_risk": 0.1499903889742968,
+    "extra_acquisition": 109807.22207814104
+  },
+  {
+    "index": 651,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22689103632122626,
+    "final_structural_risk": 0.1499903889742968,
+    "extra_acquisition": 121134.31064949433
+  },
+  {
+    "index": 652,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22054657557073823,
+    "final_structural_risk": 0.14991191358799735,
+    "extra_acquisition": 23171.74217835939
+  },
+  {
+    "index": 653,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22474587568738544,
+    "final_structural_risk": 0.149954363274941,
+    "extra_acquisition": 108862.1604843441
+  },
+  {
+    "index": 653,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm64",
+    "stopped_step": 2,
+    "minimum_probe_count": 100,
+    "empirical_max": 0.16856151037533348,
+    "final_structural_risk": 0.149954363274941,
+    "extra_acquisition": 86379.34890798067
+  },
+  {
+    "index": 653,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1965172471254791,
+    "final_structural_risk": 0.149954363274941,
+    "extra_acquisition": 97603.11772870056
+  },
+  {
+    "index": 654,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.220046658890185,
+    "final_structural_risk": 0.14994531240178047,
+    "extra_acquisition": 19296.31059238674
+  },
+  {
+    "index": 655,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17463200577681498,
+    "final_structural_risk": 0.14994778435916248,
+    "extra_acquisition": 94264.00169778828
+  },
+  {
+    "index": 655,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22354607565405768,
+    "final_structural_risk": 0.14994778435916248,
+    "extra_acquisition": 105506.55364314596
+  },
+  {
+    "index": 656,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2234921692769077,
+    "final_structural_risk": 0.14998434666798477,
+    "extra_acquisition": 26985.127020726926
+  },
+  {
+    "index": 657,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17263461199208108,
+    "final_structural_risk": 0.14999315706436,
+    "extra_acquisition": 127872.8268235382
+  },
+  {
+    "index": 657,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22489170276574477,
+    "final_structural_risk": 0.14999315706436,
+    "extra_acquisition": 139065.0424187446
+  },
+  {
+    "index": 658,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22049316894368545,
+    "final_structural_risk": 0.14992110885061427,
+    "extra_acquisition": 26626.604124368794
+  },
+  {
+    "index": 659,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.18332255261318123,
+    "final_structural_risk": 0.14999112868600936,
+    "extra_acquisition": 119256.64579842119
+  },
+  {
+    "index": 659,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22289236921026326,
+    "final_structural_risk": 0.14999112868600936,
+    "extra_acquisition": 130435.50309495845
+  },
+  {
+    "index": 659,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm64",
+    "stopped_step": 3,
+    "minimum_probe_count": 100,
+    "empirical_max": 0.1643639758049745,
+    "final_structural_risk": 0.14999112868600936,
+    "extra_acquisition": 96997.2321959945
+  },
+  {
+    "index": 660,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16648891851358108,
+    "final_structural_risk": 0.14979498405400155,
+    "extra_acquisition": 22248.65466461821
+  },
+  {
+    "index": 660,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22054657557073823,
+    "final_structural_risk": 0.14979498405400155,
+    "extra_acquisition": 25060.615296604592
+  },
+  {
+    "index": 661,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17228795200799868,
+    "final_structural_risk": 0.14999548907800817,
+    "extra_acquisition": 92519.13200996062
+  },
+  {
+    "index": 661,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22294617563739377,
+    "final_structural_risk": 0.14999548907800817,
+    "extra_acquisition": 103738.20887938097
+  },
+  {
+    "index": 662,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2202466255624063,
+    "final_structural_risk": 0.14990961400516017,
+    "extra_acquisition": 24706.261866650646
+  },
+  {
+    "index": 662,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1617452646781092,
+    "final_structural_risk": 0.14990961400516017,
+    "extra_acquisition": 21894.78671513898
+  },
+  {
+    "index": 663,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2225462422929512,
+    "final_structural_risk": 0.14991798847505797,
+    "extra_acquisition": 107096.45950751995
+  },
+  {
+    "index": 664,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2222925691436188,
+    "final_structural_risk": 0.1498616167336008,
+    "extra_acquisition": 24650.366478690892
+  },
+  {
+    "index": 665,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16419167467053467,
+    "final_structural_risk": 0.14999112868600936,
+    "extra_acquisition": 116261.5820236263
+  },
+  {
+    "index": 665,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22369210263245587,
+    "final_structural_risk": 0.14999112868600936,
+    "extra_acquisition": 127520.05487930666
+  },
+  {
+    "index": 666,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22309230256581142,
+    "final_structural_risk": 0.14999952060039673,
+    "extra_acquisition": 26023.112487357066
+  },
+  {
+    "index": 667,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1603929409151198,
+    "final_structural_risk": 0.14999315706436,
+    "extra_acquisition": 114962.70364628553
+  },
+  {
+    "index": 667,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22289236921026326,
+    "final_structural_risk": 0.14999315706436,
+    "extra_acquisition": 126253.85820647067
+  },
+  {
+    "index": 668,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2250458256957174,
+    "final_structural_risk": 0.14996165777992182,
+    "extra_acquisition": 24218.395207247988
+  },
+  {
+    "index": 669,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.17793145586846637,
+    "final_structural_risk": 0.1499854118908916,
+    "extra_acquisition": 85530.58971452207
+  },
+  {
+    "index": 669,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2219463422762873,
+    "final_structural_risk": 0.1499854118908916,
+    "extra_acquisition": 96652.35236107436
+  },
+  {
+    "index": 670,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22374604232627895,
+    "final_structural_risk": 0.1499272144184608,
+    "extra_acquisition": 21281.198289677937
+  },
+  {
+    "index": 670,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.18317502638449148,
+    "final_structural_risk": 0.1499272144184608,
+    "extra_acquisition": 18463.53731260552
+  },
+  {
+    "index": 671,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22294617563739377,
+    "final_structural_risk": 0.14999848555894826,
+    "extra_acquisition": 101191.03183022643
+  },
+  {
+    "index": 672,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22249250249916697,
+    "final_structural_risk": 0.14986427031745303,
+    "extra_acquisition": 26083.123063301537
+  },
+  {
+    "index": 673,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22489170276574477,
+    "final_structural_risk": 0.14997403999038147,
+    "extra_acquisition": 131040.92101205443
+  },
+  {
+    "index": 673,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16663661132563656,
+    "final_structural_risk": 0.14997403999038147,
+    "extra_acquisition": 119804.36325530379
+  },
+  {
+    "index": 674,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2210929690103299,
+    "final_structural_risk": 0.14994756356676348,
+    "extra_acquisition": 31184.916390083337
+  },
+  {
+    "index": 675,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16443734441460692,
+    "final_structural_risk": 0.149992209967543,
+    "extra_acquisition": 105993.25488261996
+  },
+  {
+    "index": 675,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22369210263245587,
+    "final_structural_risk": 0.149992209967543,
+    "extra_acquisition": 117173.25944596625
+  },
+  {
+    "index": 676,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22204632561239795,
+    "final_structural_risk": 0.14965274211464058,
+    "extra_acquisition": 19269.11303924065
+  },
+  {
+    "index": 677,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2232461256457257,
+    "final_structural_risk": 0.1499955461215095,
+    "extra_acquisition": 112383.1609030501
+  },
+  {
+    "index": 678,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2219463422762873,
+    "final_structural_risk": 0.14984935767192137,
+    "extra_acquisition": 23883.087268262505
+  },
+  {
+    "index": 679,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22294617563739377,
+    "final_structural_risk": 0.14999309337565958,
+    "extra_acquisition": 103293.37770653513
+  },
+  {
+    "index": 680,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22169276907697436,
+    "final_structural_risk": 0.14997724798338913,
+    "extra_acquisition": 27434.758957115002
+  },
+  {
+    "index": 681,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22489170276574477,
+    "final_structural_risk": 0.1499930146962466,
+    "extra_acquisition": 130873.13470730335
+  },
+  {
+    "index": 681,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1676362781033773,
+    "final_structural_risk": 0.1499930146962466,
+    "extra_acquisition": 119778.998630809
+  },
+  {
+    "index": 682,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1700354783699551,
+    "final_structural_risk": 0.1497587673753185,
+    "extra_acquisition": 25573.10995851188
+  },
+  {
+    "index": 682,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22369210263245587,
+    "final_structural_risk": 0.1497587673753185,
+    "extra_acquisition": 28298.856997976254
+  },
+  {
+    "index": 683,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22289236921026326,
+    "final_structural_risk": 0.1499930146962466,
+    "extra_acquisition": 110092.34674966097
+  },
+  {
+    "index": 684,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2232461256457257,
+    "final_structural_risk": 0.1499613792231558,
+    "extra_acquisition": 20171.890510986428
+  },
+  {
+    "index": 685,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16124534799755597,
+    "final_structural_risk": 0.14999437597421297,
+    "extra_acquisition": 93089.09861307146
+  },
+  {
+    "index": 685,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22374604232627895,
+    "final_structural_risk": 0.14999437597421297,
+    "extra_acquisition": 104339.52460860279
+  },
+  {
+    "index": 686,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22204632561239795,
+    "final_structural_risk": 0.14972921541759854,
+    "extra_acquisition": 22819.572205404344
+  },
+  {
+    "index": 686,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16978836860523247,
+    "final_structural_risk": 0.14972921541759854,
+    "extra_acquisition": 20058.022389000238
+  },
+  {
+    "index": 687,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16224518135866245,
+    "final_structural_risk": 0.14997722831476076,
+    "extra_acquisition": 101436.74177007053
+  },
+  {
+    "index": 687,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22304615897350444,
+    "final_structural_risk": 0.14997722831476076,
+    "extra_acquisition": 112709.15171547001
+  },
+  {
+    "index": 688,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22309230256581142,
+    "final_structural_risk": 0.1499926319874212,
+    "extra_acquisition": 25125.632218820378
+  },
+  {
+    "index": 689,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2246917694101966,
+    "final_structural_risk": 0.14999842632545293,
+    "extra_acquisition": 126247.21221148962
+  },
+  {
+    "index": 689,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1819230191243442,
+    "final_structural_risk": 0.14999842632545293,
+    "extra_acquisition": 114982.03434461741
+  },
+  {
+    "index": 690,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22409196934355216,
+    "final_structural_risk": 0.1499479749292932,
+    "extra_acquisition": 27169.965042565396
+  },
+  {
+    "index": 691,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2234921692769077,
+    "final_structural_risk": 0.1499602978200585,
+    "extra_acquisition": 118634.66141559975
+  },
+  {
+    "index": 692,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2211464755874021,
+    "final_structural_risk": 0.1499437001062859,
+    "extra_acquisition": 27616.581924603728
+  },
+  {
+    "index": 693,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22404599233461092,
+    "final_structural_risk": 0.1499986726555695,
+    "extra_acquisition": 114043.51664279305
+  },
+  {
+    "index": 693,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.18407487640948733,
+    "final_structural_risk": 0.1499986726555695,
+    "extra_acquisition": 102857.91755190598
+  },
+  {
+    "index": 694,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2232461256457257,
+    "final_structural_risk": 0.1497482865159633,
+    "extra_acquisition": 24881.21850683086
+  },
+  {
+    "index": 695,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22364605899016832,
+    "final_structural_risk": 0.14997722831476076,
+    "extra_acquisition": 108680.89190344856
+  },
+  {
+    "index": 696,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22209263578807065,
+    "final_structural_risk": 0.14975089996186344,
+    "extra_acquisition": 23007.683756474507
+  },
+  {
+    "index": 697,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.1835224859687294,
+    "final_structural_risk": 0.14996161286806306,
+    "extra_acquisition": 108873.95773656563
+  },
+  {
+    "index": 697,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22449183605464845,
+    "final_structural_risk": 0.14996161286806306,
+    "extra_acquisition": 120057.5564620976
+  },
+  {
+    "index": 698,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22289236921026326,
+    "final_structural_risk": 0.1498081149409794,
+    "extra_acquisition": 18523.69819134132
+  },
+  {
+    "index": 699,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22369210263245587,
+    "final_structural_risk": 0.1499930146962466,
+    "extra_acquisition": 120806.20220729797
+  },
+  {
+    "index": 699,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16443734441460692,
+    "final_structural_risk": 0.1499930146962466,
+    "extra_acquisition": 109568.34023932442
+  },
+  {
+    "index": 700,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2213464422596234,
+    "final_structural_risk": 0.14966431248583414,
+    "extra_acquisition": 23040.269929217917
+  },
+  {
+    "index": 701,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22344609231794701,
+    "final_structural_risk": 0.14995735093050577,
+    "extra_acquisition": 102387.17484980104
+  },
+  {
+    "index": 701,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16074543131700272,
+    "final_structural_risk": 0.14995735093050577,
+    "extra_acquisition": 91091.98620794037
+  },
+  {
+    "index": 702,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.221746375604066,
+    "final_structural_risk": 0.14983726270432507,
+    "extra_acquisition": 22515.788350976058
+  },
+  {
+    "index": 703,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22344609231794701,
+    "final_structural_risk": 0.14996431315949457,
+    "extra_acquisition": 113203.28048379347
+  },
+  {
+    "index": 704,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22369210263245587,
+    "final_structural_risk": 0.14997752436541606,
+    "extra_acquisition": 27154.10438228665
+  },
+  {
+    "index": 705,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2234921692769077,
+    "final_structural_risk": 0.149992209967543,
+    "extra_acquisition": 128659.11740461047
+  },
+  {
+    "index": 706,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22169276907697436,
+    "final_structural_risk": 0.1499106895776354,
+    "extra_acquisition": 27770.79692452983
+  },
+  {
+    "index": 707,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2246917694101966,
+    "final_structural_risk": 0.14999317769551418,
+    "extra_acquisition": 121772.38540578433
+  },
+  {
+    "index": 708,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22084652557907017,
+    "final_structural_risk": 0.1497410806973696,
+    "extra_acquisition": 19777.719332862063
+  },
+  {
+    "index": 709,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22204632561239795,
+    "final_structural_risk": 0.1499883351965946,
+    "extra_acquisition": 105593.3128262555
+  },
+  {
+    "index": 710,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2221463089485086,
+    "final_structural_risk": 0.1497052233906272,
+    "extra_acquisition": 24077.546799617063
+  },
+  {
+    "index": 710,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16464478142531802,
+    "final_structural_risk": 0.1497052233906272,
+    "extra_acquisition": 21299.911211329425
+  },
+  {
+    "index": 711,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22374604232627895,
+    "final_structural_risk": 0.14999781979918028,
+    "extra_acquisition": 110077.00831111438
+  },
+  {
+    "index": 711,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16718880186635562,
+    "final_structural_risk": 0.14999781979918028,
+    "extra_acquisition": 98930.61584243405
+  },
+  {
+    "index": 712,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2214928357214262,
+    "final_structural_risk": 0.1499778839765432,
+    "extra_acquisition": 24668.84061986454
+  },
+  {
+    "index": 713,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.223892035988004,
+    "final_structural_risk": 0.14999142354374198,
+    "extra_acquisition": 122417.24782424628
+  },
+  {
+    "index": 713,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16439160802608282,
+    "final_structural_risk": 0.14999142354374198,
+    "extra_acquisition": 111276.99343069232
+  },
+  {
+    "index": 714,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2222925691436188,
+    "final_structural_risk": 0.1498428955220945,
+    "extra_acquisition": 33203.74182413082
+  },
+  {
+    "index": 715,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.223892035988004,
+    "final_structural_risk": 0.1499811624188056,
+    "extra_acquisition": 128931.77969007018
+  },
+  {
+    "index": 715,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16379180795943837,
+    "final_structural_risk": 0.1499811624188056,
+    "extra_acquisition": 117687.90284500297
+  },
+  {
+    "index": 716,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22294617563739377,
+    "final_structural_risk": 0.14994244945770974,
+    "extra_acquisition": 21795.841105036132
+  },
+  {
+    "index": 717,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22454590901516414,
+    "final_structural_risk": 0.14995566762314166,
+    "extra_acquisition": 107463.8315370561
+  },
+  {
+    "index": 717,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold_warm16",
+    "stopped_step": 1,
+    "minimum_probe_count": 50,
+    "empirical_max": 0.16964394823085044,
+    "final_structural_risk": 0.14995566762314166,
+    "extra_acquisition": 96165.65034728595
+  },
+  {
+    "index": 718,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.2221463089485086,
+    "final_structural_risk": 0.14991908320160238,
+    "extra_acquisition": 24843.55428744742
+  },
+  {
+    "index": 719,
+    "cell": "mixture_shift_1536",
+    "threshold": "threshold",
+    "stopped_step": 0,
+    "minimum_probe_count": 0,
+    "empirical_max": 0.22294617563739377,
+    "final_structural_risk": 0.14999443665366644,
+    "extra_acquisition": 106548.23046813236
+  }
+]
