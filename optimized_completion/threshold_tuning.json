@@ -1,0 +1,2778 @@
+{
+  "contracts": 240,
+  "reference_replacements": 120,
+  "results": [
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 41,
+      "cost": 22776.407084374547,
+      "total": 4269436.395966453
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 41,
+      "cost": 22776.407084374547,
+      "total": 4269436.395966453
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 41,
+      "cost": 22776.407084374547,
+      "total": 4269436.395966453
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 41,
+      "cost": 22776.407084374547,
+      "total": 4269436.395966453
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 41,
+      "cost": 22776.407084374547,
+      "total": 4269436.395966453
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 41,
+      "cost": 22776.407084374547,
+      "total": 4269436.395966453
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 41,
+      "cost": 22776.407084374547,
+      "total": 4269436.395966453
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 41,
+      "cost": 22776.407084374547,
+      "total": 4269436.395966453
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 40,
+      "cost": 22795.625771677795,
+      "total": 4269455.614653756
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 39,
+      "cost": 22872.059484518322,
+      "total": 4269532.048366596
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 37,
+      "cost": 22894.82157106933,
+      "total": 4269554.810453149
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 36,
+      "cost": 22994.173095897666,
+      "total": 4269654.161977976
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 36,
+      "cost": 22994.173095897666,
+      "total": 4269654.161977976
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 36,
+      "cost": 22994.173095897666,
+      "total": 4269654.161977976
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 36,
+      "cost": 22994.173095897666,
+      "total": 4269654.161977976
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 36,
+      "cost": 22994.173095897666,
+      "total": 4269654.161977976
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 36,
+      "cost": 22994.173095897666,
+      "total": 4269654.161977976
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 36,
+      "cost": 22994.173095897666,
+      "total": 4269654.161977976
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 36,
+      "cost": 22994.173095897666,
+      "total": 4269654.161977976
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 34,
+      "cost": 23016.935182448673,
+      "total": 4269676.924064527
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 34,
+      "cost": 23016.935182448673,
+      "total": 4269676.924064527
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 25,
+      "cost": 23192.206198869946,
+      "total": 4269852.195080948
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 25,
+      "cost": 23192.206198869946,
+      "total": 4269852.195080948
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 25,
+      "cost": 23192.206198869946,
+      "total": 4269852.195080948
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 25,
+      "cost": 23192.206198869946,
+      "total": 4269852.195080948
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 25,
+      "cost": 23192.206198869946,
+      "total": 4269852.195080948
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 25,
+      "cost": 23192.206198869946,
+      "total": 4269852.195080948
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 25,
+      "cost": 23192.206198869946,
+      "total": 4269852.195080948
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 25,
+      "cost": 23192.206198869946,
+      "total": 4269852.195080948
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 23,
+      "cost": 23214.968285420953,
+      "total": 4269874.957167501
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 23,
+      "cost": 23214.968285420953,
+      "total": 4269874.957167501
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 9,
+      "cost": 23555.555094889623,
+      "total": 4270215.543976968
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 4,
+      "cost": 23694.987955565288,
+      "total": 4270354.976837644
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 4,
+      "cost": 23694.987955565288,
+      "total": 4270354.976837644
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 3,
+      "cost": 23731.158653711227,
+      "total": 4270391.14753579
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23741.31681429887,
+      "total": 4270401.305696378
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23741.31681429887,
+      "total": 4270401.305696378
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 1,
+      "cost": 23742.274748847893,
+      "total": 4270402.263630928
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.15,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 128,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.15,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 192,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.15,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 256,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.15,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 384,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.15,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 512,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.15,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 256,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.15,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 384,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.15,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.16,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.17,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.18,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.19,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.2,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.21,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.22,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.24,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.26,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "cell",
+      "guard": 512,
+      "threshold": 0.3,
+      "loss": 0,
+      "stops": 0,
+      "cost": 23743.49809553712,
+      "total": 4270403.486977616
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 50,
+      "cost": 21998.201807514473,
+      "total": 4283222.64571749
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 50,
+      "cost": 21998.201807514473,
+      "total": 4283222.64571749
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 50,
+      "cost": 21998.201807514473,
+      "total": 4283222.64571749
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 50,
+      "cost": 21998.201807514473,
+      "total": 4283222.64571749
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 50,
+      "cost": 21998.201807514473,
+      "total": 4283222.64571749
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 50,
+      "cost": 21998.201807514473,
+      "total": 4283222.64571749
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 45,
+      "cost": 22141.85953095557,
+      "total": 4283366.303440932
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 45,
+      "cost": 22141.85953095557,
+      "total": 4283366.303440932
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 45,
+      "cost": 22141.85953095557,
+      "total": 4283366.303440932
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 45,
+      "cost": 22141.85953095557,
+      "total": 4283366.303440932
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 45,
+      "cost": 22141.85953095557,
+      "total": 4283366.303440932
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 45,
+      "cost": 22141.85953095557,
+      "total": 4283366.303440932
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 48,
+      "cost": 22152.24780470949,
+      "total": 4283376.691714686
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 48,
+      "cost": 22152.24780470949,
+      "total": 4283376.691714686
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 43,
+      "cost": 22295.90552815059,
+      "total": 4283520.349438127
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 43,
+      "cost": 22295.90552815059,
+      "total": 4283520.349438127
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 41,
+      "cost": 22425.432124683568,
+      "total": 4283649.87603466
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 41,
+      "cost": 22425.432124683568,
+      "total": 4283649.87603466
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 38,
+      "cost": 22513.67153967371,
+      "total": 4283738.11544965
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 38,
+      "cost": 22513.67153967371,
+      "total": 4283738.11544965
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 28,
+      "cost": 22740.225183440067,
+      "total": 4283964.669093417
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.18,
+      "loss": 1,
+      "stops": 28,
+      "cost": 22740.225183440067,
+      "total": 4283964.669093417
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 26,
+      "cost": 22768.882960833653,
+      "total": 4283993.32687081
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.19,
+      "loss": 1,
+      "stops": 26,
+      "cost": 22768.882960833653,
+      "total": 4283993.32687081
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.16,
+      "loss": 2,
+      "stops": 10,
+      "cost": 22848.6202072032,
+      "total": 4288989.868357772
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.16,
+      "loss": 2,
+      "stops": 10,
+      "cost": 22848.6202072032,
+      "total": 4288989.868357772
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.16,
+      "loss": 2,
+      "stops": 6,
+      "cost": 22988.465507933888,
+      "total": 4289129.713658503
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.16,
+      "loss": 2,
+      "stops": 4,
+      "cost": 23005.83452403687,
+      "total": 4289147.082674606
+    },
+    {
+      "mode": "cell",
+      "guard": 192,
+      "threshold": 0.15,
+      "loss": 2,
+      "stops": 2,
+      "cost": 23191.30598306429,
+      "total": 4289345.087629808
+    },
+    {
+      "mode": "cell",
+      "guard": 128,
+      "threshold": 0.15,
+      "loss": 3,
+      "stops": 3,
+      "cost": 22834.318171447132,
+      "total": 4293904.904058783
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 59,
+      "cost": 20755.16451835261,
+      "total": 4305334.837127232
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 59,
+      "cost": 20755.16451835261,
+      "total": 4305334.837127232
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 59,
+      "cost": 20755.16451835261,
+      "total": 4305334.837127232
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 59,
+      "cost": 20755.16451835261,
+      "total": 4305334.837127232
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 59,
+      "cost": 20755.16451835261,
+      "total": 4305334.837127232
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 59,
+      "cost": 20755.16451835261,
+      "total": 4305334.837127232
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 56,
+      "cost": 20986.90555363374,
+      "total": 4305566.578162513
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 56,
+      "cost": 20986.90555363374,
+      "total": 4305566.578162513
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 48,
+      "cost": 21279.21323944836,
+      "total": 4305858.885848328
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 48,
+      "cost": 21279.21323944836,
+      "total": 4305858.885848328
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 35,
+      "cost": 21604.480261063043,
+      "total": 4306184.152869943
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.17,
+      "loss": 4,
+      "stops": 35,
+      "cost": 21604.480261063043,
+      "total": 4306184.152869943
+    },
+    {
+      "mode": "cell",
+      "guard": 64,
+      "threshold": 0.15,
+      "loss": 6,
+      "stops": 25,
+      "cost": 21681.745199749017,
+      "total": 4312179.567047771
+    },
+    {
+      "mode": "all",
+      "guard": 64,
+      "threshold": 0.15,
+      "loss": 6,
+      "stops": 23,
+      "cost": 21735.878834846084,
+      "total": 4312233.700682868
+    },
+    {
+      "mode": "cell",
+      "guard": 96,
+      "threshold": 0.15,
+      "loss": 6,
+      "stops": 18,
+      "cost": 22020.943324252432,
+      "total": 4312518.765172276
+    },
+    {
+      "mode": "all",
+      "guard": 96,
+      "threshold": 0.15,
+      "loss": 6,
+      "stops": 11,
+      "cost": 22074.910698607957,
+      "total": 4312572.732546631
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 68,
+      "cost": 19289.814863981886,
+      "total": 4337915.20176925
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 68,
+      "cost": 19289.814863981886,
+      "total": 4337915.20176925
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 68,
+      "cost": 19289.814863981886,
+      "total": 4337915.20176925
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 68,
+      "cost": 19289.814863981886,
+      "total": 4337915.20176925
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 68,
+      "cost": 19289.814863981886,
+      "total": 4337915.20176925
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 68,
+      "cost": 19289.814863981886,
+      "total": 4337915.20176925
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 67,
+      "cost": 19400.997120943528,
+      "total": 4338026.384026212
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 67,
+      "cost": 19400.997120943528,
+      "total": 4338026.384026212
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 61,
+      "cost": 19622.662074964614,
+      "total": 4338248.048980233
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 61,
+      "cost": 19622.662074964614,
+      "total": 4338248.048980233
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 46,
+      "cost": 20038.772675614862,
+      "total": 4338664.159580884
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.16,
+      "loss": 7,
+      "stops": 46,
+      "cost": 20038.772675614862,
+      "total": 4338664.159580884
+    },
+    {
+      "mode": "all",
+      "guard": 4,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 88,
+      "cost": 16276.904888804722,
+      "total": 4382982.32732381
+    },
+    {
+      "mode": "all",
+      "guard": 8,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 88,
+      "cost": 16276.904888804722,
+      "total": 4382982.32732381
+    },
+    {
+      "mode": "all",
+      "guard": 16,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 88,
+      "cost": 16276.904888804722,
+      "total": 4382982.32732381
+    },
+    {
+      "mode": "cell",
+      "guard": 4,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 88,
+      "cost": 16276.904888804722,
+      "total": 4382982.32732381
+    },
+    {
+      "mode": "cell",
+      "guard": 8,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 88,
+      "cost": 16276.904888804722,
+      "total": 4382982.32732381
+    },
+    {
+      "mode": "cell",
+      "guard": 16,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 88,
+      "cost": 16276.904888804722,
+      "total": 4382982.32732381
+    },
+    {
+      "mode": "all",
+      "guard": 24,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 87,
+      "cost": 16346.951378174417,
+      "total": 4383052.37381318
+    },
+    {
+      "mode": "cell",
+      "guard": 24,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 87,
+      "cost": 16346.951378174417,
+      "total": 4383052.37381318
+    },
+    {
+      "mode": "all",
+      "guard": 32,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 78,
+      "cost": 16829.972788285097,
+      "total": 4383535.395223291
+    },
+    {
+      "mode": "cell",
+      "guard": 32,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 78,
+      "cost": 16829.972788285097,
+      "total": 4383535.395223291
+    },
+    {
+      "mode": "cell",
+      "guard": 48,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 65,
+      "cost": 17258.666296202362,
+      "total": 4383964.088731209
+    },
+    {
+      "mode": "all",
+      "guard": 48,
+      "threshold": 0.15,
+      "loss": 17,
+      "stops": 63,
+      "cost": 17323.57866104376,
+      "total": 4384029.00109605
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.19,
+      "loss": 30,
+      "stops": 121,
+      "cost": 10772.610476100856,
+      "total": 4422963.138850329
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.19,
+      "loss": 30,
+      "stops": 121,
+      "cost": 10772.610476100856,
+      "total": 4422963.138850329
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.2,
+      "loss": 30,
+      "stops": 120,
+      "cost": 10873.555774069682,
+      "total": 4423064.084148299
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.21,
+      "loss": 30,
+      "stops": 120,
+      "cost": 10873.555774069682,
+      "total": 4423064.084148299
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.2,
+      "loss": 30,
+      "stops": 120,
+      "cost": 10873.555774069682,
+      "total": 4423064.084148299
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.21,
+      "loss": 30,
+      "stops": 120,
+      "cost": 10873.555774069682,
+      "total": 4423064.084148299
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.22,
+      "loss": 30,
+      "stops": 119,
+      "cost": 10898.272939525783,
+      "total": 4423088.801313754
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.22,
+      "loss": 30,
+      "stops": 119,
+      "cost": 10898.272939525783,
+      "total": 4423088.801313754
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.18,
+      "loss": 54,
+      "stops": 168,
+      "cost": 3113.422655161668,
+      "total": 4492927.580920985
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.18,
+      "loss": 54,
+      "stops": 168,
+      "cost": 3113.422655161668,
+      "total": 4492927.580920985
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.15,
+      "loss": 60,
+      "stops": 180,
+      "cost": 2450.7174519358755,
+      "total": 4497177.7857522955
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.16,
+      "loss": 60,
+      "stops": 180,
+      "cost": 2450.7174519358755,
+      "total": 4497177.7857522955
+    },
+    {
+      "mode": "all",
+      "guard": 0,
+      "threshold": 0.17,
+      "loss": 60,
+      "stops": 180,
+      "cost": 2450.7174519358755,
+      "total": 4497177.7857522955
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.15,
+      "loss": 60,
+      "stops": 180,
+      "cost": 2450.7174519358755,
+      "total": 4497177.7857522955
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.16,
+      "loss": 60,
+      "stops": 180,
+      "cost": 2450.7174519358755,
+      "total": 4497177.7857522955
+    },
+    {
+      "mode": "cell",
+      "guard": 0,
+      "threshold": 0.17,
+      "loss": 60,
+      "stops": 180,
+      "cost": 2450.7174519358755,
+      "total": 4497177.7857522955
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "FROZEN_BEFORE_CONFIRMATION",
+  "primary_contracts": 960,
+  "scaling_contracts": 256,
+  "sha256": {
+    "controller.py": "a133ccef342b82d94d085593e92e86a0556de50ce2e1bc1a6a89ee999d315d04",
+    "stream.py": "ded14b61e810cd8ea56e24d6eadf18191dc12aebd266926699984e5641d17ac8",
+    "bounds_core.py": "67bb7470c49707d32eb6c38151a5decbcad463875039f8ac1a2f001c61bcf5fb",
+    "frozen_base.py": "4b0c8d016a2a748a0e8f976ad90b1c9b7e03ae5bd347299011e53d22560a757e",
+    "pooled.py": "58623c18c6c940569af8b7f96f49656c8b90dac7f484e132cd5803d262214651",
+    "design.py": "9783b069491ccbd98a350cd310019f5daae6ade2a8d08dba73fc8cefc91793a2",
+    "study.py": "c75c8a23d870c56779af433496959673012fa57b0fde635f99c46e2b76d53d97",
+    "analyze.py": "b0debd06f8dc0b88e7ebe0ccfe675ac088a730da7adb92669e01193e0f956b1b",
+    "mathematical_checks.py": "ffe83efefd14c9531e5f60d96aa52d79a94ad9b2b2771920fab3da9678b9d277",
+    "PROTOCOL.md": "15b3ff6a6b8e50d68e86af6cbbd580e39badecd4cbbdb5b3ff4defac3fdb6877",
+    "LITERATURE_AND_DEVELOPMENT.md": "8f40a7aa0eb0adb3a7f9d46be082eca2f4e6ac609f72ecbc9244540aff432711",
+    "threshold_tuning.json": "f2001885c42c2f9577095851d2020b6de8af91ec59005edccc47407bc219ef04",
+    "forecast_tuning.json": "882285e2f55b13aaca3058a677a3c2d79d5c91de89fc9233e6da3de76219b072",
+    "forecast_optimistic_tuning.json": "cd0867ca7220c63c51e4a836a2f74fd0b435553c5174faaabb9e7d6f6c9d5ebc",
+    "mathematical_validation.json": "8554ac94a7af564567aa9785a0d120ea0298e873472130fe3a0e6ff1e9fd8e7e"
+  }
+}

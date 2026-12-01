@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "assertions": 13577,
+  "max_relaxation_excess": 0.0,
+  "limiting_joint_marginal_ratio": 2.194667076881131,
+  "floor_examples": [
+    {
+      "log_inverse_eta": 20,
+      "marginal": 128,
+      "joint": 284,
+      "ratio": 2.21875
+    },
+    {
+      "log_inverse_eta": 50,
+      "marginal": 298,
+      "joint": 659,
+      "ratio": 2.2114093959731544
+    },
+    {
+      "log_inverse_eta": 100,
+      "marginal": 580,
+      "joint": 1278,
+      "ratio": 2.203448275862069
+    },
+    {
+      "log_inverse_eta": 200,
+      "marginal": 1144,
+      "joint": 2513,
+      "ratio": 2.1966783216783217
+    },
+    {
+      "log_inverse_eta": 500,
+      "marginal": 2828,
+      "joint": 6210,
+      "ratio": 2.195898161244696
+    }
+  ]
+}
