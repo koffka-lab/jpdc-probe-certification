@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "contracts": 720,
+  "shared_prefix_checkpoints": 5386,
+  "acquired_observations": 176860082,
+  "structural_stops": 462,
+  "passing_variance_continuations_removed": []
+}

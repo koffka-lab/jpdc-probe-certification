@@ -4,7 +4,15 @@ Koffka Khan, The University of the West Indies, St. Augustine. Reproducibility r
 
 This public supplement contains code, protocols and evidence. The manuscript and editorial documents are supplied separately. All unfavorable outcomes and development failures are retained.
 
-## Principal contribution and structural comparison
+## Independent structural confirmation
+
+The [public freeze](https://github.com/koffka-lab/jpdc-probe-certification/commit/5ea1baee715dc088ea6728322c59f3c5c5bb1d95) precedes **720 fresh contracts and 2880 separately executed simulator workflows**. The unchanged structural screen is compared with variance, a static cold-probe floor and the frozen empirical-risk threshold. Download [Completion_Confirmation.zip](completion_confirmation/Completion_Confirmation.zip), verify its [checksum](completion_confirmation/Completion_Confirmation.sha256), and follow [REPRODUCE.md](completion_confirmation/REPRODUCE.md).
+
+Screening preserves all 190 individual successful replacements across 720 contracts; the comfortable high-quota cell has 120/120 replacements. In the prespecified near-binding, tight-quota cell, wasted additional acquisition falls **37.4%**, from 1681.4 to 1052.5 normalized units, with adjusted paired difference interval [-756.7,-501.1]. No method replaces in that cell, so the benefit is avoided unsuccessful certification. Its lifecycle effect is only 0.077%.
+
+The broader constrained portfolio saves **12.7%**, below the frozen **20%** meaningfulness criterion. That criterion fails. The threshold control spends less in several cells while preserving the same observed replacements; economic superiority over it is not established. The structural exclusion guarantee and this specific acquisition-saving regime are the supported contribution. Complete [cell summaries](completion_confirmation/summary.csv), [paired contrasts](completion_confirmation/contrasts.csv), [context breakdown](completion_confirmation/context_summary.csv), and [independent validation](completion_confirmation/validation.json) retain failures and overhead. All 462 structural stops and 5386 shared-prefix checkpoints validate. These experiments do not establish physical transfer, wall-time savings or a practical evidence lifetime.
+
+## Earlier structural comparison
 
 The principal [structural results](rl_revision/STRUCTURAL_RESULTS.md) derive an optimistic completion obstruction and a sharp cold-probe evidence floor for the chosen certificate. A [publicly frozen protocol](https://github.com/koffka-lab/jpdc-probe-certification/commit/59631751bc577f1298867a25435d68d6412d65eb) precedes 272 independent confirmation contracts. The final presentation reports seven workflows with the original conservative statistical allocations preserved.
 
@@ -20,7 +28,7 @@ The [terminal-check revision](TERMINAL_CHECK_REVISION.md) documents the 300-batc
 
 ## Manuscript scope
 
-The final manuscript reports **9600 workflows for four methods**: immediate reactive, variance probe, plausible-direct variance and exact-target direct. It contains no MDP formulation or MDP comparisons. All outcomes for the four retained methods are included, including their failures. The original 24-contrast cost adjustment and 0.05/40 success allocation remain conservatively unchanged. The archive preserves the full 14400-workflow campaign and its auxiliary evaluations for transparency.
+The supporting scaling study reports **9600 workflows for four methods**: immediate reactive, variance probe, plausible-direct variance and exact-target direct. It contains no MDP formulation or MDP comparisons. All outcomes for the four retained methods are included, including their failures. The original 24-contrast cost adjustment and 0.05/40 success allocation remain conservatively unchanged. The archive preserves the full 14400-workflow campaign and its auxiliary evaluations for transparency.
 
 Download `JPDC_Manuscript_Analysis_Update.zip` from the same release and extract it over the current-study archive. Run `python3 code/scalable_paper_analysis.py` from `JPDC_Supplement` to regenerate the manuscript's four-method summaries and figures. This is a reporting-scope change; no frozen controller or acquired observation was altered.
 
