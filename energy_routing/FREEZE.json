@@ -1,0 +1,11 @@
+{
+  "design": "60 fresh contracts, 600 qualification workflows and 240 mission workflows",
+  "sha256": {
+    "experiment.py": "1c478ed4a543deeccba0695d93a921a5a8c8cfb27dee6b244fd890915462f5b3",
+    "analyze.py": "cbe35d85634185837d113c5feb4798caed4264b4e71c009cccb4182991adcff1",
+    "PROTOCOL.md": "67e9a87c6e296acf196020098bf56b29ca1914f525e2dca7fb0d4414556d8c46",
+    "primitives.py": "daa4a2ab204c6ed2eef1668afc31822b5560476e3cfa625889885222791d2e6b",
+    "bounds_core.py": "41cb10312e3ecba7cddb19399d56db2bf0e0e818a3edf93efb9d1e5e83e30b91",
+    "pooled_fast.py": "c494f7bb249487657864c03a9c53c866f41a97ddba9095dc10499327592fd3cd"
+  }
+}
