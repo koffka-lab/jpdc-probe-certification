@@ -98,3 +98,7 @@ fingerprint mismatches with the preceding block's metadata. The runner collects
 new standing evidence for each block; this counter is a bookkeeping diagnostic,
 not a record of production-cache reuse attempts. Routine-evidence and renewal
 costs are two accounting views of the same collected population.
+
+## Complete public records
+
+Download [MPTCP_Active_Path_Records.zip](../supplement/MPTCP_Active_Path_Records.zip). Extract into a working directory without flattening paths, then follow the reconstruction commands above. The archive includes all confirmation records, development outcomes and standalone source dependencies. Checksums and publication details are in [MPTCP_SUPPLEMENT.md](../MPTCP_SUPPLEMENT.md).
