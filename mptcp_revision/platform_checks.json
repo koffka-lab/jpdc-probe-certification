@@ -1,0 +1,15 @@
+{
+  "host_kernel": "6.18.57",
+  "guest_kernel": "6.12.117+deb13-amd64",
+  "guest_mptcp_config": "CONFIG_MPTCP=y",
+  "guest_netem_config": "CONFIG_NET_SCH_NETEM=m",
+  "guest_veth_config": "CONFIG_VETH=m",
+  "host_kvm": false,
+  "guest_acceleration": "TCG",
+  "links": "separate veth pairs between two guest network namespaces",
+  "physical_hosts": 1,
+  "host_mptcp": false,
+  "host_mptcp_errno": 93,
+  "kernel_sha256": "14159c607ad9762133db41e479dafecde1d6a5fe715a8d65d292a3262e4b6bed",
+  "initramfs_sha256": "3fe7a293b727c63f7a1fd34337d7df9db5cc4606cd3ae935abb6d09da5a2ab53"
+}

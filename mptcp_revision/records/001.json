@@ -1,0 +1,3489 @@
+{
+  "block": 1,
+  "topologies": [
+    {
+      "paths": 2,
+      "kernel": "6.12.117+deb13-amd64",
+      "server": "[{\"address\":\"10.77.2.2\",\"id\":1,\"signal\":true,\"dev\":\"p2\"}]\n",
+      "limits": "add_addr_accepted 1 subflows 1 \n"
+    },
+    {
+      "paths": 4,
+      "kernel": "6.12.117+deb13-amd64",
+      "server": "[{\"address\":\"10.77.2.2\",\"id\":1,\"signal\":true,\"dev\":\"p2\"},{\"address\":\"10.77.3.2\",\"id\":2,\"signal\":true,\"dev\":\"p3\"},{\"address\":\"10.77.4.2\",\"id\":3,\"signal\":true,\"dev\":\"p4\"}]\n",
+      "limits": "add_addr_accepted 3 subflows 3 \n"
+    },
+    {
+      "paths": 1,
+      "kernel": "6.12.117+deb13-amd64",
+      "server": "[]\n",
+      "limits": "add_addr_accepted 0 subflows 0 \n"
+    },
+    {
+      "paths": 8,
+      "kernel": "6.12.117+deb13-amd64",
+      "server": "[{\"address\":\"10.77.2.2\",\"id\":1,\"signal\":true,\"dev\":\"p2\"},{\"address\":\"10.77.3.2\",\"id\":2,\"signal\":true,\"dev\":\"p3\"},{\"address\":\"10.77.4.2\",\"id\":3,\"signal\":true,\"dev\":\"p4\"},{\"address\":\"10.77.5.2\",\"id\":4,\"signal\":true,\"dev\":\"p5\"},{\"address\":\"10.77.6.2\",\"id\":5,\"signal\":true,\"dev\":\"p6\"},{\"address\":\"10.77.7.2\",\"id\":6,\"signal\":true,\"dev\":\"p7\"},{\"address\":\"10.77.8.2\",\"id\":7,\"signal\":true,\"dev\":\"p8\"}]\n",
+      "limits": "add_addr_accepted 7 subflows 7 \n"
+    }
+  ],
+  "rows": [
+    {
+      "paths": 2,
+      "protocol": "mptcp",
+      "condition": "fail_primary",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.022108766999991758,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 2,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          }
+        ],
+        "info_hex": "0000000100010000020000007a1bf840adbda5da9d534b0cadbda5da9d534b0ced1b518b95196ef80000000000000000000000000000000000000000000000000000000000000000000000000000000001000000180000001800000018000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 546,
+          "rx_bytes": 476,
+          "tx_packets": 7,
+          "rx_packets": 6,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 308,
+          "rx_bytes": 266,
+          "tx_packets": 4,
+          "rx_packets": 3,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.042799806999994416,
+      "phase_0_seconds": 0.3702479149999931,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 262098,
+          "rx_bytes": 8402,
+          "tx_packets": 111,
+          "rx_packets": 107,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 282882,
+          "rx_bytes": 9294,
+          "tx_packets": 121,
+          "rx_packets": 119,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "failure_injected": true,
+      "phase_1_seconds": 2.214872643999996,
+      "transfer_seconds": 2.609867902000019,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 262098,
+          "rx_bytes": 8402,
+          "tx_packets": 111,
+          "rx_packets": 107,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 961002,
+          "rx_bytes": 28152,
+          "tx_packets": 365,
+          "rx_packets": 360,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 2,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          }
+        ],
+        "info_hex": "0100010100010000020000007a1bf840b5bdb5da9d534b0cb5bdb5da9d534b0c2d1c518b95196ef8000000000000000060ff01000000000008001000000000004000000000000000080010000000000002000000040200000c0000000c000000"
+      },
+      "run_seconds": 3.279930965999995,
+      "rates_mbit": [
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 801f: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 3198632267791269849\n Sent 269302 bytes 191 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8021: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11710317509025200771\n Sent 991046 bytes 689 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 3.4722616889994242
+    },
+    {
+      "paths": 2,
+      "protocol": "tcp",
+      "condition": "per_link",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.011182811999987052,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 262632,
+          "rx_bytes": 9262,
+          "tx_packets": 120,
+          "rx_packets": 117,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 961518,
+          "rx_bytes": 28590,
+          "tx_packets": 371,
+          "rx_packets": 365,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.01549224599997956,
+      "phase_0_seconds": 0.5777246760000025,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 798782,
+          "rx_bytes": 20382,
+          "tx_packets": 299,
+          "rx_packets": 285,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 961518,
+          "rx_bytes": 28590,
+          "tx_packets": 371,
+          "rx_packets": 365,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.5789956469999993,
+      "transfer_seconds": 1.1616465559999938,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 1335708,
+          "rx_bytes": 31964,
+          "tx_packets": 490,
+          "rx_packets": 460,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 961588,
+          "rx_bytes": 28590,
+          "tx_packets": 372,
+          "rx_packets": 365,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 1.7687181649999957,
+      "rates_mbit": [
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 801f: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 3198632267791269849\n Sent 1366936 bytes 934 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8021: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11710317509025200771\n Sent 991116 bytes 690 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 1.984552296999027
+    },
+    {
+      "paths": 2,
+      "protocol": "mptcp",
+      "condition": "fixed_total",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.01159062599998606,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 2,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          }
+        ],
+        "info_hex": "0000000100010000020000008e46f18838eb0bbaf05033ee38eb0bbaf05033eea6270e385da24f0f00000000000000000000000000000000000000000000000000000000000000000000000000000000010000000c0000000c0000000c000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 1336168,
+          "rx_bytes": 32268,
+          "tx_packets": 496,
+          "rx_packets": 464,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 961674,
+          "rx_bytes": 28660,
+          "tx_packets": 373,
+          "rx_packets": 366,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.03258005600000047,
+      "phase_0_seconds": 0.7486638869999922,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 1555308,
+          "rx_bytes": 39492,
+          "tx_packets": 588,
+          "rx_packets": 556,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 1287784,
+          "rx_bytes": 39432,
+          "tx_packets": 514,
+          "rx_packets": 504,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.6020879700000137,
+      "transfer_seconds": 1.3572361479999984,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 1827364,
+          "rx_bytes": 47574,
+          "tx_packets": 690,
+          "rx_packets": 659,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 1558820,
+          "rx_bytes": 47076,
+          "tx_packets": 612,
+          "rx_packets": 602,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 2,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          }
+        ],
+        "info_hex": "0100010100010000020000008e46f18840eb1bbaf05033ee40eb1bbaf05033eee6270e385da24f0f00000000000000000000000000000000080010000000000040000000000000000800100000000000020000005c0200001000000010000000"
+      },
+      "run_seconds": 1.9963654009999914,
+      "rates_mbit": [
+        4.0,
+        4.0
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 801f: dev p1 root refcnt 3 limit 1000 delay 5ms rate 4Mbit seed 3198632267791269849\n Sent 1872820 bytes 1288 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8021: dev p2 root refcnt 3 limit 1000 delay 5ms rate 4Mbit seed 11710317509025200771\n Sent 1606410 bytes 1127 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 2.219334223998885
+    },
+    {
+      "paths": 2,
+      "protocol": "mptcp",
+      "condition": "per_link",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.011627892000007023,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 2,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          }
+        ],
+        "info_hex": "0000000100010000020000007377dac57958175a94cc7d047958175a94cc7d0420f2344cf4202ab700000000000000000000000000000000000000000000000000000000000000000000000000000000010000000c0000000c0000000c000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 1828118,
+          "rx_bytes": 48086,
+          "tx_packets": 699,
+          "rx_packets": 665,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 1559422,
+          "rx_bytes": 47420,
+          "tx_packets": 619,
+          "rx_packets": 607,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.03515457500000707,
+      "phase_0_seconds": 0.3462018609999973,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 2120052,
+          "rx_bytes": 55934,
+          "tx_packets": 800,
+          "rx_packets": 765,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 1809858,
+          "rx_bytes": 55306,
+          "tx_packets": 719,
+          "rx_packets": 707,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.31007046700000274,
+      "transfer_seconds": 0.660677746999994,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 2390994,
+          "rx_bytes": 63158,
+          "tx_packets": 897,
+          "rx_packets": 857,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 2081444,
+          "rx_bytes": 62872,
+          "tx_packets": 816,
+          "rx_packets": 804,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 2,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          }
+        ],
+        "info_hex": "0100010100010000020000007377dac58158275a94cc7d048158275a94cc7d0460f2344cf4202ab700000000000000000000000000000000080010000000000040000000000000000800100000000000020000001c0100001000000010000000"
+      },
+      "run_seconds": 1.2792314790000034,
+      "rates_mbit": [
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 801f: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 3198632267791269849\n Sent 2455170 bytes 1699 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8021: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11710317509025200771\n Sent 2145234 bytes 1507 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 1.5087499659930472
+    },
+    {
+      "paths": 2,
+      "protocol": "tcp",
+      "condition": "fail_primary",
+      "payload_bytes": 1048576,
+      "completed_bytes": 524288,
+      "success": false,
+      "digests_verified": 1,
+      "connect_seconds": 0.01128656299999875,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 2391654,
+          "rx_bytes": 63670,
+          "tx_packets": 905,
+          "rx_packets": 863,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 2081960,
+          "rx_bytes": 63310,
+          "tx_packets": 822,
+          "rx_packets": 809,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.015650609000005034,
+      "phase_0_seconds": 0.5776112300000023,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 2927760,
+          "rx_bytes": 74658,
+          "tx_packets": 1084,
+          "rx_packets": 1029,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 2081960,
+          "rx_bytes": 63310,
+          "tx_packets": 822,
+          "rx_packets": 809,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "failure_injected": true,
+      "error": "TimeoutError('timed out')",
+      "transfer_seconds": 5.604158355999999,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 2927760,
+          "rx_bytes": 74658,
+          "tx_packets": 1084,
+          "rx_packets": 1029,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 2082030,
+          "rx_bytes": 63380,
+          "tx_packets": 823,
+          "rx_packets": 810,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 15.169207526999998,
+      "rates_mbit": [
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 801f: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 3198632267791269849\n Sent 3003696 bytes 2066 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8021: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11710317509025200771\n Sent 2145304 bytes 1508 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 15.368564096999762
+    },
+    {
+      "paths": 2,
+      "protocol": "tcp",
+      "condition": "fixed_total",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.02229557800001203,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 2931080,
+          "rx_bytes": 74930,
+          "tx_packets": 1090,
+          "rx_packets": 1033,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 2082030,
+          "rx_bytes": 63380,
+          "tx_packets": 823,
+          "rx_packets": 810,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.027291636999990487,
+      "phase_0_seconds": 1.3354860709999912,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 3576464,
+          "rx_bytes": 88984,
+          "tx_packets": 1322,
+          "rx_packets": 1252,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 2082030,
+          "rx_bytes": 63380,
+          "tx_packets": 823,
+          "rx_packets": 810,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 1.129686458000009,
+      "transfer_seconds": 2.471223297000023,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 4113098,
+          "rx_bytes": 100698,
+          "tx_packets": 1509,
+          "rx_packets": 1429,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 2082030,
+          "rx_bytes": 63380,
+          "tx_packets": 823,
+          "rx_packets": 810,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 3.1390830809999954,
+      "rates_mbit": [
+        4.0,
+        4.0
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 801f: dev p1 root refcnt 3 limit 1000 delay 5ms rate 4Mbit seed 3198632267791269849\n Sent 4214708 bytes 2880 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8021: dev p2 root refcnt 3 limit 1000 delay 5ms rate 4Mbit seed 11710317509025200771\n Sent 2145304 bytes 1508 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 3.3924844240027596
+    },
+    {
+      "paths": 4,
+      "protocol": "tcp",
+      "condition": "fixed_total",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.02252625600002034,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 382,
+          "rx_bytes": 382,
+          "tx_packets": 5,
+          "rx_packets": 5,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 266,
+          "rx_bytes": 266,
+          "tx_packets": 3,
+          "rx_packets": 3,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 426,
+          "rx_bytes": 426,
+          "tx_packets": 5,
+          "rx_packets": 5,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 266,
+          "rx_bytes": 266,
+          "tx_packets": 3,
+          "rx_packets": 3,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.03056765400000927,
+      "phase_0_seconds": 2.2228529999999864,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 537596,
+          "rx_bytes": 12346,
+          "tx_packets": 200,
+          "rx_packets": 185,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 516,
+          "rx_bytes": 516,
+          "tx_packets": 6,
+          "rx_packets": 6,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 516,
+          "rx_bytes": 516,
+          "tx_packets": 6,
+          "rx_packets": 6,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 516,
+          "rx_bytes": 516,
+          "tx_packets": 6,
+          "rx_packets": 6,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 2.222871994000002,
+      "transfer_seconds": 4.453062380000006,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 1074296,
+          "rx_bytes": 24064,
+          "tx_packets": 388,
+          "rx_packets": 362,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 586,
+          "rx_bytes": 586,
+          "tx_packets": 7,
+          "rx_packets": 7,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 586,
+          "rx_bytes": 586,
+          "tx_packets": 7,
+          "rx_packets": 7,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 516,
+          "rx_bytes": 586,
+          "tx_packets": 6,
+          "rx_packets": 7,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 5.030736230000002,
+      "rates_mbit": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8023: dev p1 root refcnt 3 limit 1000 delay 5ms rate 2Mbit seed 5897859857717082938\n Sent 1097290 bytes 737 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8025: dev p2 root refcnt 3 limit 1000 delay 5ms rate 2Mbit seed 13056941612588100552\n Sent 410 bytes 5 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8027: dev p3 root refcnt 3 limit 1000 delay 5ms rate 2Mbit seed 11903375037902008705\n Sent 320 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8029: dev p4 root refcnt 3 limit 1000 delay 5ms rate 2Mbit seed 7335633361336006565\n Sent 336 bytes 4 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 5.387110201001633
+    },
+    {
+      "paths": 4,
+      "protocol": "mptcp",
+      "condition": "fail_primary",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.011335981999991418,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 4,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          }
+        ],
+        "info_hex": "030003030003000002000000ed225bca250f9069b2ce5c02250f9069b2ce5c021200a3ef01021cb10000000000000000000000000000000000000000000000000000000000000000000000000000000004000000440000004400000000000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 1074884,
+          "rx_bytes": 24462,
+          "tx_packets": 396,
+          "rx_packets": 367,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 804,
+          "rx_bytes": 792,
+          "tx_packets": 10,
+          "rx_packets": 10,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 804,
+          "rx_bytes": 792,
+          "tx_packets": 10,
+          "rx_packets": 10,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 804,
+          "rx_bytes": 718,
+          "tx_packets": 10,
+          "rx_packets": 9,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.07763404900001092,
+      "phase_0_seconds": 0.2523892499999931,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 1253368,
+          "rx_bytes": 28956,
+          "tx_packets": 452,
+          "rx_packets": 424,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 101208,
+          "rx_bytes": 4380,
+          "tx_packets": 56,
+          "rx_packets": 56,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 112752,
+          "rx_bytes": 4224,
+          "tx_packets": 54,
+          "rx_packets": 54,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 152788,
+          "rx_bytes": 5550,
+          "tx_packets": 70,
+          "rx_packets": 71,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "failure_injected": true,
+      "phase_1_seconds": 1.0891611990000172,
+      "transfer_seconds": 1.363240965999978,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 1253368,
+          "rx_bytes": 28956,
+          "tx_packets": 452,
+          "rx_packets": 424,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 357554,
+          "rx_bytes": 12150,
+          "tx_packets": 155,
+          "rx_packets": 155,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 289410,
+          "rx_bytes": 7734,
+          "tx_packets": 99,
+          "rx_packets": 99,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 263016,
+          "rx_bytes": 9138,
+          "tx_packets": 116,
+          "rx_packets": 117,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 4,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          }
+        ],
+        "info_hex": "030003030003000002000000ed225bca2d0fa069b2ce5c022d0fa069b2ce5c025200a3ef01021cb1000000000000000060ff01000000000008001000000000004000000000000000080010000000000004000000e00300001000000010000000"
+      },
+      "run_seconds": 1.988328469999999,
+      "rates_mbit": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8023: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5897859857717082938\n Sent 1282730 bytes 871 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8025: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13056941612588100552\n Sent 368298 bytes 271 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8027: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11903375037902008705\n Sent 300886 bytes 223 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8029: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 7335633361336006565\n Sent 270872 bytes 202 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 2.323806512998999
+    },
+    {
+      "paths": 4,
+      "protocol": "tcp",
+      "condition": "per_link",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.011526854999999614,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 1255592,
+          "rx_bytes": 29906,
+          "tx_packets": 464,
+          "rx_packets": 435,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 358070,
+          "rx_bytes": 12494,
+          "tx_packets": 161,
+          "rx_packets": 159,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 289926,
+          "rx_bytes": 8078,
+          "tx_packets": 105,
+          "rx_packets": 103,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 263532,
+          "rx_bytes": 9482,
+          "tx_packets": 122,
+          "rx_packets": 121,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.02215569199998413,
+      "phase_0_seconds": 0.5789707039999996,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 1791660,
+          "rx_bytes": 40894,
+          "tx_packets": 642,
+          "rx_packets": 601,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 358070,
+          "rx_bytes": 12494,
+          "tx_packets": 161,
+          "rx_packets": 159,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 289926,
+          "rx_bytes": 8078,
+          "tx_packets": 105,
+          "rx_packets": 103,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 263532,
+          "rx_bytes": 9482,
+          "tx_packets": 122,
+          "rx_packets": 121,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.576233889000008,
+      "transfer_seconds": 1.164294902000023,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 2328516,
+          "rx_bytes": 52476,
+          "tx_packets": 832,
+          "rx_packets": 776,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 358070,
+          "rx_bytes": 12494,
+          "tx_packets": 161,
+          "rx_packets": 159,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 289926,
+          "rx_bytes": 8078,
+          "tx_packets": 105,
+          "rx_packets": 103,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 263532,
+          "rx_bytes": 9482,
+          "tx_packets": 122,
+          "rx_packets": 121,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 1.8954333270000063,
+      "rates_mbit": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8023: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5897859857717082938\n Sent 2381968 bytes 1616 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8025: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13056941612588100552\n Sent 368298 bytes 271 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8027: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11903375037902008705\n Sent 300886 bytes 223 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8029: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 7335633361336006565\n Sent 270872 bytes 202 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 2.3509493410019786
+    },
+    {
+      "paths": 4,
+      "protocol": "tcp",
+      "condition": "fail_primary",
+      "payload_bytes": 1048576,
+      "completed_bytes": 524288,
+      "success": false,
+      "digests_verified": 1,
+      "connect_seconds": 0.011362787999985358,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 2328722,
+          "rx_bytes": 52616,
+          "tx_packets": 835,
+          "rx_packets": 778,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 358070,
+          "rx_bytes": 12494,
+          "tx_packets": 161,
+          "rx_packets": 159,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 289926,
+          "rx_bytes": 8078,
+          "tx_packets": 105,
+          "rx_packets": 103,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 263532,
+          "rx_bytes": 9482,
+          "tx_packets": 122,
+          "rx_packets": 121,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.019090723999994452,
+      "phase_0_seconds": 0.5786375710000016,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 2864762,
+          "rx_bytes": 63670,
+          "tx_packets": 1013,
+          "rx_packets": 945,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 358070,
+          "rx_bytes": 12494,
+          "tx_packets": 161,
+          "rx_packets": 159,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 289968,
+          "rx_bytes": 8120,
+          "tx_packets": 106,
+          "rx_packets": 104,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 263574,
+          "rx_bytes": 9524,
+          "tx_packets": 123,
+          "rx_packets": 122,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "failure_injected": true,
+      "error": "TimeoutError('timed out')",
+      "transfer_seconds": 5.608068387999992,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 2864762,
+          "rx_bytes": 63670,
+          "tx_packets": 1013,
+          "rx_packets": 945,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 358140,
+          "rx_bytes": 12564,
+          "tx_packets": 162,
+          "rx_packets": 160,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 290038,
+          "rx_bytes": 8190,
+          "tx_packets": 107,
+          "rx_packets": 105,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 263644,
+          "rx_bytes": 9594,
+          "tx_packets": 124,
+          "rx_packets": 123,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 15.208114279,
+      "rates_mbit": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8023: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5897859857717082938\n Sent 2930424 bytes 1982 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8025: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13056941612588100552\n Sent 368368 bytes 272 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8027: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11903375037902008705\n Sent 300998 bytes 225 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8029: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 7335633361336006565\n Sent 270984 bytes 204 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 15.62053632599418
+    },
+    {
+      "paths": 4,
+      "protocol": "mptcp",
+      "condition": "fixed_total",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.022813519000010274,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 4,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          }
+        ],
+        "info_hex": "030003030003000002000000bb07f41f465ea2d6b0add631465ea2d6b0add631f3b49a8a9a1016ee0000000000000000000000000000000000000000000000000000000000000000000000000000000004000000f8010000f801000004000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 2976790,
+          "rx_bytes": 66342,
+          "tx_packets": 1063,
+          "rx_packets": 991,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 358316,
+          "rx_bytes": 12728,
+          "tx_packets": 164,
+          "rx_packets": 162,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 290214,
+          "rx_bytes": 8354,
+          "tx_packets": 109,
+          "rx_packets": 107,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 263730,
+          "rx_bytes": 9754,
+          "tx_packets": 125,
+          "rx_packets": 125,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.5162156899999957,
+      "phase_0_seconds": 0.8461750499999994,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 3126440,
+          "rx_bytes": 70672,
+          "tx_packets": 1118,
+          "rx_packets": 1046,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 495224,
+          "rx_bytes": 17790,
+          "tx_packets": 228,
+          "rx_packets": 227,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 446530,
+          "rx_bytes": 13268,
+          "tx_packets": 173,
+          "rx_packets": 170,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 366176,
+          "rx_bytes": 13728,
+          "tx_packets": 176,
+          "rx_packets": 176,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.6976249580000058,
+      "transfer_seconds": 1.5515307870000186,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 3288442,
+          "rx_bytes": 75400,
+          "tx_packets": 1177,
+          "rx_packets": 1106,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 630298,
+          "rx_bytes": 22080,
+          "tx_packets": 283,
+          "rx_packets": 282,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 563162,
+          "rx_bytes": 16856,
+          "tx_packets": 219,
+          "rx_packets": 216,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 496594,
+          "rx_bytes": 17706,
+          "tx_packets": 227,
+          "rx_packets": 227,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 4,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          }
+        ],
+        "info_hex": "030003030003000002000000bb07f41f4e5eb2d6b0add6314e5eb2d6b0add63133b59a8a9a1016ee0000000000000000000000000000000008001000000000004000000000000000080010000000000004000000ac0100000c0000000c000000"
+      },
+      "run_seconds": 2.655931982999988,
+      "rates_mbit": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8023: dev p1 root refcnt 3 limit 1000 delay 5ms rate 2Mbit seed 5897859857717082938\n Sent 3366638 bytes 2293 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8025: dev p2 root refcnt 3 limit 1000 delay 5ms rate 2Mbit seed 13056941612588100552\n Sent 648586 bytes 481 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8027: dev p3 root refcnt 3 limit 1000 delay 5ms rate 2Mbit seed 11903375037902008705\n Sent 582432 bytes 428 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8029: dev p4 root refcnt 3 limit 1000 delay 5ms rate 2Mbit seed 7335633361336006565\n Sent 510824 bytes 382 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 3.02246988099796
+    },
+    {
+      "paths": 4,
+      "protocol": "mptcp",
+      "condition": "per_link",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.011322553000013613,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 4,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          }
+        ],
+        "info_hex": "030003030003000002000000facac90e91c34e663c8b218d91c34e663c8b218d4a9f72f42ccbad740000000000000000000000000000000000000000000000000000000000000000000000000000000004000000300000003000000004000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 3289270,
+          "rx_bytes": 76076,
+          "tx_packets": 1188,
+          "rx_packets": 1114,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 630990,
+          "rx_bytes": 22588,
+          "tx_packets": 291,
+          "rx_packets": 288,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 563854,
+          "rx_bytes": 17290,
+          "tx_packets": 227,
+          "rx_packets": 221,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 497266,
+          "rx_bytes": 18050,
+          "tx_packets": 235,
+          "rx_packets": 232,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.0561686229999907,
+      "phase_0_seconds": 0.2605164219999949,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 3456800,
+          "rx_bytes": 81350,
+          "tx_packets": 1254,
+          "rx_packets": 1181,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 794174,
+          "rx_bytes": 27580,
+          "tx_packets": 355,
+          "rx_packets": 352,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 668038,
+          "rx_bytes": 20952,
+          "tx_packets": 273,
+          "rx_packets": 268,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 607062,
+          "rx_bytes": 22036,
+          "tx_packets": 285,
+          "rx_packets": 282,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.2744036140000219,
+      "transfer_seconds": 0.5423447849999832,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 3577728,
+          "rx_bytes": 85142,
+          "tx_packets": 1302,
+          "rx_packets": 1229,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 877642,
+          "rx_bytes": 30076,
+          "tx_packets": 387,
+          "rx_packets": 384,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 901212,
+          "rx_bytes": 25398,
+          "tx_packets": 330,
+          "rx_packets": 325,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 710516,
+          "rx_bytes": 25234,
+          "tx_packets": 326,
+          "rx_packets": 323,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 4,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          }
+        ],
+        "info_hex": "030003030003000002000000facac90e99c35e663c8b218d99c35e663c8b218d8a9f72f42ccbad740000000000000000000000000000000008001000000000004000000000000000080010000000000004000000d80000000c0000000c000000"
+      },
+      "run_seconds": 1.1768727409999826,
+      "rates_mbit": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8023: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 5897859857717082938\n Sent 3664438 bytes 2511 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8025: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13056941612588100552\n Sent 903054 bytes 663 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8027: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11903375037902008705\n Sent 933694 bytes 681 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8029: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 7335633361336006565\n Sent 730634 bytes 545 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 1.541492135002045
+    },
+    {
+      "paths": 1,
+      "protocol": "mptcp",
+      "condition": "per_link",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.021807773000006136,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 1,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          }
+        ],
+        "info_hex": "00000000000000000200000099a67a5a11225cbfb998710011225cbfb9987100971b36652bfc18be0000000000000000000000000000000000000000000000000000000000000000000000000000000001000000140000001400000014000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 382,
+          "rx_bytes": 308,
+          "tx_packets": 5,
+          "rx_packets": 4,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.038108968000017285,
+      "phase_0_seconds": 0.5858086730000025,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 541832,
+          "rx_bytes": 13624,
+          "tx_packets": 196,
+          "rx_packets": 174,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.5879960640000093,
+      "transfer_seconds": 1.1768460499999946,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 1084172,
+          "rx_bytes": 27790,
+          "tx_packets": 388,
+          "rx_packets": 355,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 1,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          }
+        ],
+        "info_hex": "00000000000000000200000099a67a5a19226cbfb998710019226cbfb9987100d71b36652bfc18be0000000000000000000000000000000008001000000000004000000000000000080010000000000001000000800100000800000008000000"
+      },
+      "run_seconds": 1.7548837329999856,
+      "rates_mbit": [
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802b: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16493184792358566550\n Sent 1117710 bytes 753 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 1.8665076850011246
+    },
+    {
+      "paths": 1,
+      "protocol": "tcp",
+      "condition": "fail_primary",
+      "payload_bytes": 1048576,
+      "completed_bytes": 524288,
+      "success": false,
+      "digests_verified": 1,
+      "connect_seconds": 0.011277324000019462,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 1084852,
+          "rx_bytes": 28368,
+          "tx_packets": 396,
+          "rx_packets": 362,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.014340060000023414,
+      "phase_0_seconds": 0.5797056160000125,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 1620760,
+          "rx_bytes": 39512,
+          "tx_packets": 572,
+          "rx_packets": 530,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "failure_injected": true,
+      "error": "TimeoutError('timed out')",
+      "transfer_seconds": 5.6043720680000035,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 1620760,
+          "rx_bytes": 39512,
+          "tx_packets": 572,
+          "rx_packets": 530,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 15.185789992999986,
+      "rates_mbit": [
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802b: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16493184792358566550\n Sent 1666256 bytes 1120 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 15.307422567995673
+    },
+    {
+      "paths": 1,
+      "protocol": "mptcp",
+      "condition": "fixed_total",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.022200150000003305,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 1,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          }
+        ],
+        "info_hex": "00000000000000000200000054e077a7ec81f7d546c6339cec81f7d546c6339ce2774c4f2f797f7d0000000000000000000000000000000000000000000000000000000000000000000000000000000001000000140000001400000014000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 1641856,
+          "rx_bytes": 40210,
+          "tx_packets": 585,
+          "rx_packets": 541,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.04237010500000338,
+      "phase_0_seconds": 0.671080762999992,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 2277358,
+          "rx_bytes": 57172,
+          "tx_packets": 815,
+          "rx_packets": 768,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.588969335999991,
+      "transfer_seconds": 1.2626519800000153,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 2819788,
+          "rx_bytes": 71338,
+          "tx_packets": 1008,
+          "rx_packets": 949,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 1,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          }
+        ],
+        "info_hex": "00000000000000000200000054e077a7f48107d646c6339cf48107d646c6339c22784c4f2f797f7d0000000000000000000000000000000008001000000000004000000000000000080010000000000001000000200200000800000008000000"
+      },
+      "run_seconds": 1.914863467999993,
+      "rates_mbit": [
+        8.0
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802b: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16493184792358566550\n Sent 2900790 bytes 1953 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 2.0299102860008134
+    },
+    {
+      "paths": 1,
+      "protocol": "tcp",
+      "condition": "fixed_total",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.01129416899999569,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 2820378,
+          "rx_bytes": 71756,
+          "tx_packets": 1015,
+          "rx_packets": 954,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.013789459999998144,
+      "phase_0_seconds": 0.5821382519999929,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 3356484,
+          "rx_bytes": 82810,
+          "tx_packets": 1194,
+          "rx_packets": 1121,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.578032554999993,
+      "transfer_seconds": 1.1657007000000021,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 3893250,
+          "rx_bytes": 94392,
+          "tx_packets": 1383,
+          "rx_packets": 1296,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 1.7482899860000032,
+      "rates_mbit": [
+        8.0
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802b: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16493184792358566550\n Sent 3997628 bytes 2684 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 1.8727185610041488
+    },
+    {
+      "paths": 1,
+      "protocol": "mptcp",
+      "condition": "fail_primary",
+      "payload_bytes": 1048576,
+      "completed_bytes": 524288,
+      "success": false,
+      "digests_verified": 1,
+      "connect_seconds": 0.014042321000005131,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 1,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          }
+        ],
+        "info_hex": "000000000000000002000000e9660b8ef8fc539da24500b8f8fc539da24500b81d7442c3c8d419780000000000000000000000000000000000000000000000000000000000000000000000000000000001000000100000001000000010000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 3893546,
+          "rx_bytes": 94544,
+          "tx_packets": 1387,
+          "rx_packets": 1298,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.030883390000013833,
+      "phase_0_seconds": 0.5873516329999973,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 4434296,
+          "rx_bytes": 107540,
+          "tx_packets": 1570,
+          "rx_packets": 1464,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "failure_injected": true,
+      "error": "TimeoutError('timed out')",
+      "transfer_seconds": 5.611201509000011,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 4434296,
+          "rx_bytes": 107540,
+          "tx_packets": 1570,
+          "rx_packets": 1464,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 1,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          }
+        ],
+        "info_hex": "000000000000000002000000e9660b8e00fd639da24500b8fcfc5b9da24500b83d7442c3c8d419780000000000000000000000000000000084970e0000000000200000000000000004000800000000000100000090130000ac130000ac130000"
+      },
+      "run_seconds": 15.250552545000005,
+      "rates_mbit": [
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802b: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16493184792358566550\n Sent 4555372 bytes 3056 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 15.361470725998515
+    },
+    {
+      "paths": 1,
+      "protocol": "tcp",
+      "condition": "per_link",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.07145669199999816,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 4881006,
+          "rx_bytes": 109180,
+          "tx_packets": 1731,
+          "rx_packets": 1484,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.0755458140000087,
+      "phase_0_seconds": 0.5812539140000013,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 5419440,
+          "rx_bytes": 121116,
+          "tx_packets": 1922,
+          "rx_packets": 1664,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.5821505459999798,
+      "transfer_seconds": 1.1666970610000078,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 5959316,
+          "rx_bytes": 133130,
+          "tx_packets": 2112,
+          "rx_packets": 1845,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 1.8151789939999787,
+      "rates_mbit": [
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802b: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16493184792358566550\n Sent 6118016 bytes 4104 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 1.9254467969949474
+    },
+    {
+      "paths": 8,
+      "protocol": "mptcp",
+      "condition": "fixed_total",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.0238557490000062,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 8,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          },
+          {
+            "local": "10.77.5.1",
+            "remote": "10.77.5.2"
+          },
+          {
+            "local": "10.77.6.1",
+            "remote": "10.77.6.2"
+          },
+          {
+            "local": "10.77.7.1",
+            "remote": "10.77.7.2"
+          },
+          {
+            "local": "10.77.8.1",
+            "remote": "10.77.8.2"
+          }
+        ],
+        "info_hex": "070007070007000002000000ab05d7cc4194e377fe6406f04194e377fe6406f0ea4bb8534c8000ed0000000000000000000000000000000000000000000000000000000000000000000000000000000008000000680000006800000004000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 1166,
+          "rx_bytes": 1218,
+          "tx_packets": 16,
+          "rx_packets": 15,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 734,
+          "rx_bytes": 722,
+          "tx_packets": 9,
+          "rx_packets": 9,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 734,
+          "rx_bytes": 722,
+          "tx_packets": 9,
+          "rx_packets": 9,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 734,
+          "rx_bytes": 722,
+          "tx_packets": 9,
+          "rx_packets": 9,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 734,
+          "rx_bytes": 722,
+          "tx_packets": 9,
+          "rx_packets": 9,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 644,
+          "rx_bytes": 648,
+          "tx_packets": 8,
+          "rx_packets": 8,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 644,
+          "rx_bytes": 558,
+          "tx_packets": 8,
+          "rx_packets": 7,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 644,
+          "rx_bytes": 468,
+          "tx_packets": 8,
+          "rx_packets": 6,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.12132749799999942,
+      "phase_0_seconds": 1.7061042659999828,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 201572,
+          "rx_bytes": 6874,
+          "tx_packets": 88,
+          "rx_packets": 87,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 107466,
+          "rx_bytes": 4622,
+          "tx_packets": 59,
+          "rx_packets": 59,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 87490,
+          "rx_bytes": 3998,
+          "tx_packets": 51,
+          "rx_packets": 51,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 71704,
+          "rx_bytes": 3140,
+          "tx_packets": 40,
+          "rx_packets": 40,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 42498,
+          "rx_bytes": 2126,
+          "tx_packets": 27,
+          "rx_packets": 27,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 21172,
+          "rx_bytes": 1268,
+          "tx_packets": 16,
+          "rx_packets": 16,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 9702,
+          "rx_bytes": 1034,
+          "tx_packets": 13,
+          "rx_packets": 13,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 9484,
+          "rx_bytes": 956,
+          "tx_packets": 12,
+          "rx_packets": 12,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 1.1870952059999809,
+      "transfer_seconds": 2.9072867989999907,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 340326,
+          "rx_bytes": 10588,
+          "tx_packets": 139,
+          "rx_packets": 134,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 193618,
+          "rx_bytes": 7110,
+          "tx_packets": 91,
+          "rx_packets": 91,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 167398,
+          "rx_bytes": 6330,
+          "tx_packets": 81,
+          "rx_packets": 81,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 138052,
+          "rx_bytes": 5160,
+          "tx_packets": 66,
+          "rx_packets": 66,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 91078,
+          "rx_bytes": 3678,
+          "tx_packets": 47,
+          "rx_packets": 47,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 65644,
+          "rx_bytes": 2750,
+          "tx_packets": 36,
+          "rx_packets": 35,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 56826,
+          "rx_bytes": 2438,
+          "tx_packets": 31,
+          "rx_packets": 31,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 41940,
+          "rx_bytes": 1892,
+          "tx_packets": 24,
+          "rx_packets": 24,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 8,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          },
+          {
+            "local": "10.77.5.1",
+            "remote": "10.77.5.2"
+          },
+          {
+            "local": "10.77.6.1",
+            "remote": "10.77.6.2"
+          },
+          {
+            "local": "10.77.7.1",
+            "remote": "10.77.7.2"
+          },
+          {
+            "local": "10.77.8.1",
+            "remote": "10.77.8.2"
+          }
+        ],
+        "info_hex": "070007070007000002000000ab05d7cc4994f377fe6406f04994f377fe6406f02a4cb8534c8000ed0000000000000000000000000000000008001000000000004000000000000000080010000000000008000000700200001400000014000000"
+      },
+      "run_seconds": 3.717777505000015,
+      "rates_mbit": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802d: dev p1 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 13223076637456730868\n Sent 350680 bytes 252 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802f: dev p2 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 11262780545695674108\n Sent 199404 bytes 154 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8031: dev p3 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 10105780850096372232\n Sent 172276 bytes 134 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8033: dev p4 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 3539774344398015131\n Sent 142190 bytes 111 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8035: dev p5 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 13802754390010344577\n Sent 93932 bytes 78 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8037: dev p6 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 1917784877719421740\n Sent 67774 bytes 59 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8039: dev p7 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 9898525446320740261\n Sent 58850 bytes 53 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 803b: dev p8 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 16360646074393700819\n Sent 43494 bytes 41 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 4.684641567000654
+    },
+    {
+      "paths": 8,
+      "protocol": "tcp",
+      "condition": "per_link",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.011211645000003045,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 340916,
+          "rx_bytes": 11100,
+          "tx_packets": 146,
+          "rx_packets": 140,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 194134,
+          "rx_bytes": 7548,
+          "tx_packets": 97,
+          "rx_packets": 96,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 167914,
+          "rx_bytes": 6768,
+          "tx_packets": 87,
+          "rx_packets": 86,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 138568,
+          "rx_bytes": 5598,
+          "tx_packets": 72,
+          "rx_packets": 71,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 91594,
+          "rx_bytes": 4116,
+          "tx_packets": 53,
+          "rx_packets": 52,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 66160,
+          "rx_bytes": 3258,
+          "tx_packets": 42,
+          "rx_packets": 41,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 57412,
+          "rx_bytes": 2946,
+          "tx_packets": 38,
+          "rx_packets": 37,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 42526,
+          "rx_bytes": 2400,
+          "tx_packets": 31,
+          "rx_packets": 30,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.025112433000003875,
+      "phase_0_seconds": 0.5760296619999963,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 876824,
+          "rx_bytes": 22154,
+          "tx_packets": 322,
+          "rx_packets": 307,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 194134,
+          "rx_bytes": 7548,
+          "tx_packets": 97,
+          "rx_packets": 96,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 167914,
+          "rx_bytes": 6768,
+          "tx_packets": 87,
+          "rx_packets": 86,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 138568,
+          "rx_bytes": 5598,
+          "tx_packets": 72,
+          "rx_packets": 71,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 91594,
+          "rx_bytes": 4116,
+          "tx_packets": 53,
+          "rx_packets": 52,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 66160,
+          "rx_bytes": 3258,
+          "tx_packets": 42,
+          "rx_packets": 41,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 57412,
+          "rx_bytes": 2946,
+          "tx_packets": 38,
+          "rx_packets": 37,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 42526,
+          "rx_bytes": 2400,
+          "tx_packets": 31,
+          "rx_packets": 30,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.5772804819999919,
+      "transfer_seconds": 1.1700276960000338,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 1413590,
+          "rx_bytes": 33736,
+          "tx_packets": 511,
+          "rx_packets": 482,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 194176,
+          "rx_bytes": 7590,
+          "tx_packets": 98,
+          "rx_packets": 97,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 167956,
+          "rx_bytes": 6810,
+          "tx_packets": 88,
+          "rx_packets": 87,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 138610,
+          "rx_bytes": 5640,
+          "tx_packets": 73,
+          "rx_packets": 72,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 91636,
+          "rx_bytes": 4158,
+          "tx_packets": 54,
+          "rx_packets": 53,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 66202,
+          "rx_bytes": 3300,
+          "tx_packets": 43,
+          "rx_packets": 42,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 57454,
+          "rx_bytes": 2988,
+          "tx_packets": 39,
+          "rx_packets": 38,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 42568,
+          "rx_bytes": 2442,
+          "tx_packets": 32,
+          "rx_packets": 31,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 1.7601923029999966,
+      "rates_mbit": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802d: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13223076637456730868\n Sent 1447518 bytes 983 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802f: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11262780545695674108\n Sent 199446 bytes 155 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8031: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 10105780850096372232\n Sent 172318 bytes 135 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8033: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 3539774344398015131\n Sent 142232 bytes 112 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8035: dev p5 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13802754390010344577\n Sent 93974 bytes 79 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8037: dev p6 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 1917784877719421740\n Sent 67816 bytes 60 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8039: dev p7 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 9898525446320740261\n Sent 58962 bytes 55 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 803b: dev p8 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16360646074393700819\n Sent 43606 bytes 43 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 2.4561119790014345
+    },
+    {
+      "paths": 8,
+      "protocol": "tcp",
+      "condition": "fail_primary",
+      "payload_bytes": 1048576,
+      "completed_bytes": 524288,
+      "success": false,
+      "digests_verified": 1,
+      "connect_seconds": 0.011354955999991034,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 1413796,
+          "rx_bytes": 33876,
+          "tx_packets": 514,
+          "rx_packets": 484,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 194176,
+          "rx_bytes": 7590,
+          "tx_packets": 98,
+          "rx_packets": 97,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 167956,
+          "rx_bytes": 6810,
+          "tx_packets": 88,
+          "rx_packets": 87,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 138610,
+          "rx_bytes": 5640,
+          "tx_packets": 73,
+          "rx_packets": 72,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 91636,
+          "rx_bytes": 4158,
+          "tx_packets": 54,
+          "rx_packets": 53,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 66202,
+          "rx_bytes": 3300,
+          "tx_packets": 43,
+          "rx_packets": 42,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 57454,
+          "rx_bytes": 2988,
+          "tx_packets": 39,
+          "rx_packets": 38,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 42568,
+          "rx_bytes": 2442,
+          "tx_packets": 32,
+          "rx_packets": 31,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.029611444000011033,
+      "phase_0_seconds": 0.5776458920000209,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 1949704,
+          "rx_bytes": 44930,
+          "tx_packets": 690,
+          "rx_packets": 651,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 194176,
+          "rx_bytes": 7590,
+          "tx_packets": 98,
+          "rx_packets": 97,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 167956,
+          "rx_bytes": 6810,
+          "tx_packets": 88,
+          "rx_packets": 87,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 138610,
+          "rx_bytes": 5640,
+          "tx_packets": 73,
+          "rx_packets": 72,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 91636,
+          "rx_bytes": 4158,
+          "tx_packets": 54,
+          "rx_packets": 53,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 66202,
+          "rx_bytes": 3300,
+          "tx_packets": 43,
+          "rx_packets": 42,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 57454,
+          "rx_bytes": 2988,
+          "tx_packets": 39,
+          "rx_packets": 38,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 42568,
+          "rx_bytes": 2442,
+          "tx_packets": 32,
+          "rx_packets": 31,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "failure_injected": true,
+      "error": "TimeoutError('timed out')",
+      "transfer_seconds": 5.6204385379999735,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 1949704,
+          "rx_bytes": 44930,
+          "tx_packets": 690,
+          "rx_packets": 651,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 194246,
+          "rx_bytes": 7660,
+          "tx_packets": 99,
+          "rx_packets": 98,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 168026,
+          "rx_bytes": 6880,
+          "tx_packets": 89,
+          "rx_packets": 88,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 138680,
+          "rx_bytes": 5710,
+          "tx_packets": 74,
+          "rx_packets": 73,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 91706,
+          "rx_bytes": 4228,
+          "tx_packets": 55,
+          "rx_packets": 54,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 66272,
+          "rx_bytes": 3370,
+          "tx_packets": 44,
+          "rx_packets": 43,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 57524,
+          "rx_bytes": 3058,
+          "tx_packets": 40,
+          "rx_packets": 39,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 42638,
+          "rx_bytes": 2512,
+          "tx_packets": 33,
+          "rx_packets": 32,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 15.283135095000034,
+      "rates_mbit": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802d: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13223076637456730868\n Sent 1995974 bytes 1349 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802f: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11262780545695674108\n Sent 199516 bytes 156 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8031: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 10105780850096372232\n Sent 172388 bytes 136 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8033: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 3539774344398015131\n Sent 142302 bytes 113 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8035: dev p5 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13802754390010344577\n Sent 94044 bytes 80 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8037: dev p6 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 1917784877719421740\n Sent 67886 bytes 61 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8039: dev p7 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 9898525446320740261\n Sent 59032 bytes 56 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 803b: dev p8 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16360646074393700819\n Sent 43676 bytes 44 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 16.144727440005227
+    },
+    {
+      "paths": 8,
+      "protocol": "mptcp",
+      "condition": "per_link",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.011308580999980222,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 8,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          },
+          {
+            "local": "10.77.5.1",
+            "remote": "10.77.5.2"
+          },
+          {
+            "local": "10.77.6.1",
+            "remote": "10.77.6.2"
+          },
+          {
+            "local": "10.77.7.1",
+            "remote": "10.77.7.2"
+          },
+          {
+            "local": "10.77.8.1",
+            "remote": "10.77.8.2"
+          }
+        ],
+        "info_hex": "07000707000700000200000074775425949cbdadb7b70b1f949cbdadb7b70b1f7949f0cd4418132b00000000000000000000000000000000000000000000000000000000000000000000000000000000080000005c0000005c00000004000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 2064756,
+          "rx_bytes": 48054,
+          "tx_packets": 742,
+          "rx_packets": 703,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 194422,
+          "rx_bytes": 7824,
+          "tx_packets": 101,
+          "rx_packets": 100,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 168202,
+          "rx_bytes": 7044,
+          "tx_packets": 91,
+          "rx_packets": 90,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 138856,
+          "rx_bytes": 5874,
+          "tx_packets": 76,
+          "rx_packets": 75,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 91882,
+          "rx_bytes": 4392,
+          "tx_packets": 57,
+          "rx_packets": 56,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 66448,
+          "rx_bytes": 3534,
+          "tx_packets": 46,
+          "rx_packets": 45,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 57700,
+          "rx_bytes": 3222,
+          "tx_packets": 42,
+          "rx_packets": 41,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 42814,
+          "rx_bytes": 2602,
+          "tx_packets": 35,
+          "rx_packets": 33,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.10811127699997769,
+      "phase_0_seconds": 0.2970991710000135,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 2246392,
+          "rx_bytes": 52236,
+          "tx_packets": 796,
+          "rx_packets": 756,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 259366,
+          "rx_bytes": 10008,
+          "tx_packets": 129,
+          "rx_packets": 128,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 215446,
+          "rx_bytes": 8760,
+          "tx_packets": 113,
+          "rx_packets": 112,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 278178,
+          "rx_bytes": 10008,
+          "tx_packets": 129,
+          "rx_packets": 128,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 125828,
+          "rx_bytes": 5718,
+          "tx_packets": 74,
+          "rx_packets": 73,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 103632,
+          "rx_bytes": 4782,
+          "tx_packets": 62,
+          "rx_packets": 61,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 80488,
+          "rx_bytes": 4002,
+          "tx_packets": 52,
+          "rx_packets": 51,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 58644,
+          "rx_bytes": 3222,
+          "tx_packets": 42,
+          "rx_packets": 41,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 0.11352996300001905,
+      "transfer_seconds": 0.42360703000002786,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 2323526,
+          "rx_bytes": 53844,
+          "tx_packets": 815,
+          "rx_packets": 776,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 332932,
+          "rx_bytes": 11958,
+          "tx_packets": 154,
+          "rx_packets": 153,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 293050,
+          "rx_bytes": 10632,
+          "tx_packets": 137,
+          "rx_packets": 136,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 350536,
+          "rx_bytes": 12114,
+          "tx_packets": 156,
+          "rx_packets": 155,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 193352,
+          "rx_bytes": 7434,
+          "tx_packets": 96,
+          "rx_packets": 95,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 168094,
+          "rx_bytes": 6732,
+          "tx_packets": 87,
+          "rx_packets": 86,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 131850,
+          "rx_bytes": 5640,
+          "tx_packets": 73,
+          "rx_packets": 72,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 116222,
+          "rx_bytes": 4860,
+          "tx_packets": 63,
+          "rx_packets": 62,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 8,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          },
+          {
+            "local": "10.77.5.1",
+            "remote": "10.77.5.2"
+          },
+          {
+            "local": "10.77.6.1",
+            "remote": "10.77.6.2"
+          },
+          {
+            "local": "10.77.7.1",
+            "remote": "10.77.7.2"
+          },
+          {
+            "local": "10.77.8.1",
+            "remote": "10.77.8.2"
+          }
+        ],
+        "info_hex": "070007070007000002000000747754259c9ccdadb7b70b1f9c9ccdadb7b70b1fb949f0cd4418132b00000000000000000000000000000000080010000000000040000000000000000800100000000000080000002c0000001400000014000000"
+      },
+      "run_seconds": 1.20318610999999,
+      "rates_mbit": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802d: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13223076637456730868\n Sent 2382860 bytes 1628 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802f: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11262780545695674108\n Sent 343416 bytes 268 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8031: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 10105780850096372232\n Sent 302008 bytes 234 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8033: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 3539774344398015131\n Sent 360980 bytes 270 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8035: dev p5 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13802754390010344577\n Sent 199456 bytes 162 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8037: dev p6 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 1917784877719421740\n Sent 173372 bytes 144 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8039: dev p7 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 9898525446320740261\n Sent 135820 bytes 116 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 803b: dev p8 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16360646074393700819\n Sent 120294 bytes 107 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 1.8754389640016598
+    },
+    {
+      "paths": 8,
+      "protocol": "mptcp",
+      "condition": "fail_primary",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.011487540999951307,
+      "before_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 8,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          },
+          {
+            "local": "10.77.5.1",
+            "remote": "10.77.5.2"
+          },
+          {
+            "local": "10.77.6.1",
+            "remote": "10.77.6.2"
+          },
+          {
+            "local": "10.77.7.1",
+            "remote": "10.77.7.2"
+          },
+          {
+            "local": "10.77.8.1",
+            "remote": "10.77.8.2"
+          }
+        ],
+        "info_hex": "07000707000700000200000062c6c40990632fddb7803b8390632fddb7803b83e79e99a0d66814f40000000000000000000000000000000000000000000000000000000000000000000000000000000008000000480000004800000004000000"
+      },
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 2324974,
+          "rx_bytes": 54848,
+          "tx_packets": 833,
+          "rx_packets": 788,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 333624,
+          "rx_bytes": 12466,
+          "tx_packets": 162,
+          "rx_packets": 159,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 293742,
+          "rx_bytes": 11140,
+          "tx_packets": 145,
+          "rx_packets": 142,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 351228,
+          "rx_bytes": 12692,
+          "tx_packets": 164,
+          "rx_packets": 162,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 194044,
+          "rx_bytes": 7942,
+          "tx_packets": 104,
+          "rx_packets": 101,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 168786,
+          "rx_bytes": 7240,
+          "tx_packets": 95,
+          "rx_packets": 92,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 132542,
+          "rx_bytes": 6074,
+          "tx_packets": 81,
+          "rx_packets": 77,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 116914,
+          "rx_bytes": 5294,
+          "tx_packets": 71,
+          "rx_packets": 67,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.08859235299996726,
+      "phase_0_seconds": 0.24860336899996582,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 2502446,
+          "rx_bytes": 58796,
+          "tx_packets": 883,
+          "rx_packets": 838,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 402878,
+          "rx_bytes": 14572,
+          "tx_packets": 189,
+          "rx_packets": 186,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 411260,
+          "rx_bytes": 13870,
+          "tx_packets": 180,
+          "rx_packets": 177,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 400756,
+          "rx_bytes": 14252,
+          "tx_packets": 184,
+          "rx_packets": 182,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 236768,
+          "rx_bytes": 9346,
+          "tx_packets": 122,
+          "rx_packets": 119,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 209516,
+          "rx_bytes": 8566,
+          "tx_packets": 112,
+          "rx_packets": 109,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 164592,
+          "rx_bytes": 7162,
+          "tx_packets": 94,
+          "rx_packets": 91,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 128568,
+          "rx_bytes": 5758,
+          "tx_packets": 76,
+          "rx_packets": 73,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "failure_injected": true,
+      "phase_1_seconds": 0.6896954380000011,
+      "transfer_seconds": 0.9650436119999881,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 2502446,
+          "rx_bytes": 58796,
+          "tx_packets": 883,
+          "rx_packets": 838,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 557946,
+          "rx_bytes": 17896,
+          "tx_packets": 231,
+          "rx_packets": 228,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 504802,
+          "rx_bytes": 15820,
+          "tx_packets": 205,
+          "rx_packets": 202,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 494740,
+          "rx_bytes": 16748,
+          "tx_packets": 216,
+          "rx_packets": 214,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 313982,
+          "rx_bytes": 11296,
+          "tx_packets": 147,
+          "rx_packets": 144,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 267068,
+          "rx_bytes": 10438,
+          "tx_packets": 136,
+          "rx_packets": 133,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 201324,
+          "rx_bytes": 8410,
+          "tx_packets": 110,
+          "rx_packets": 107,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 155296,
+          "rx_bytes": 6694,
+          "tx_packets": 88,
+          "rx_packets": 85,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "after_info": {
+        "flags": 2,
+        "fallback": false,
+        "subflows": 8,
+        "addresses": [
+          {
+            "local": "10.77.1.1",
+            "remote": "10.77.1.2"
+          },
+          {
+            "local": "10.77.2.1",
+            "remote": "10.77.2.2"
+          },
+          {
+            "local": "10.77.3.1",
+            "remote": "10.77.3.2"
+          },
+          {
+            "local": "10.77.4.1",
+            "remote": "10.77.4.2"
+          },
+          {
+            "local": "10.77.5.1",
+            "remote": "10.77.5.2"
+          },
+          {
+            "local": "10.77.6.1",
+            "remote": "10.77.6.2"
+          },
+          {
+            "local": "10.77.7.1",
+            "remote": "10.77.7.2"
+          },
+          {
+            "local": "10.77.8.1",
+            "remote": "10.77.8.2"
+          }
+        ],
+        "info_hex": "07000707000700000200000062c6c40998633fddb7803b8398633fddb7803b83279f99a0d66814f40000000000000000b0ff00000000000008001000000000004000000000000000080010000000000008000000040100001800000018000000"
+      },
+      "run_seconds": 1.640898734000018,
+      "rates_mbit": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802d: dev p1 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13223076637456730868\n Sent 2567924 bytes 1764 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802f: dev p2 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 11262780545695674108\n Sent 577350 bytes 441 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8031: dev p3 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 10105780850096372232\n Sent 522028 bytes 392 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8033: dev p4 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 3539774344398015131\n Sent 509820 bytes 380 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 70b 1p requeues 0\nqdisc netem 8035: dev p5 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 13802754390010344577\n Sent 324350 bytes 259 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8037: dev p6 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 1917784877719421740\n Sent 275208 bytes 224 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8039: dev p7 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 9898525446320740261\n Sent 207224 bytes 174 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 803b: dev p8 root refcnt 3 limit 1000 delay 5ms rate 8Mbit seed 16360646074393700819\n Sent 160570 bytes 145 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 2.400124161002168
+    },
+    {
+      "paths": 8,
+      "protocol": "tcp",
+      "condition": "fixed_total",
+      "payload_bytes": 1048576,
+      "completed_bytes": 1048576,
+      "success": true,
+      "digests_verified": 2,
+      "connect_seconds": 0.012443442000005689,
+      "before_counters": {
+        "p1": {
+          "tx_bytes": 2504776,
+          "rx_bytes": 59620,
+          "tx_packets": 896,
+          "rx_packets": 848,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 558462,
+          "rx_bytes": 18240,
+          "tx_packets": 237,
+          "rx_packets": 232,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 505318,
+          "rx_bytes": 16234,
+          "tx_packets": 211,
+          "rx_packets": 207,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 495326,
+          "rx_bytes": 17092,
+          "tx_packets": 223,
+          "rx_packets": 218,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 314568,
+          "rx_bytes": 11640,
+          "tx_packets": 154,
+          "rx_packets": 148,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 267584,
+          "rx_bytes": 10782,
+          "tx_packets": 142,
+          "rx_packets": 137,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 201910,
+          "rx_bytes": 8824,
+          "tx_packets": 117,
+          "rx_packets": 112,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 155812,
+          "rx_bytes": 7108,
+          "tx_packets": 94,
+          "rx_packets": 90,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "setup_seconds": 0.026773927000022013,
+      "phase_0_seconds": 4.419464715000004,
+      "mid_counters": {
+        "p1": {
+          "tx_bytes": 3042230,
+          "rx_bytes": 71268,
+          "tx_packets": 1095,
+          "rx_packets": 1024,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 558532,
+          "rx_bytes": 18310,
+          "tx_packets": 238,
+          "rx_packets": 233,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 505388,
+          "rx_bytes": 16234,
+          "tx_packets": 212,
+          "rx_packets": 207,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 495326,
+          "rx_bytes": 17092,
+          "tx_packets": 223,
+          "rx_packets": 218,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 314568,
+          "rx_bytes": 11710,
+          "tx_packets": 154,
+          "rx_packets": 149,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 267654,
+          "rx_bytes": 10852,
+          "tx_packets": 143,
+          "rx_packets": 138,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 201910,
+          "rx_bytes": 8824,
+          "tx_packets": 117,
+          "rx_packets": 112,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 155882,
+          "rx_bytes": 7108,
+          "tx_packets": 95,
+          "rx_packets": 90,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "phase_1_seconds": 4.418068325000036,
+      "transfer_seconds": 8.859824480999976,
+      "after_counters": {
+        "p1": {
+          "tx_bytes": 3578864,
+          "rx_bytes": 82982,
+          "tx_packets": 1282,
+          "rx_packets": 1201,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p2": {
+          "tx_bytes": 558532,
+          "rx_bytes": 18310,
+          "tx_packets": 238,
+          "rx_packets": 233,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p3": {
+          "tx_bytes": 505388,
+          "rx_bytes": 16234,
+          "tx_packets": 212,
+          "rx_packets": 207,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p4": {
+          "tx_bytes": 495326,
+          "rx_bytes": 17092,
+          "tx_packets": 223,
+          "rx_packets": 218,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p5": {
+          "tx_bytes": 314568,
+          "rx_bytes": 11710,
+          "tx_packets": 154,
+          "rx_packets": 149,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p6": {
+          "tx_bytes": 267654,
+          "rx_bytes": 10852,
+          "tx_packets": 143,
+          "rx_packets": 138,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p7": {
+          "tx_bytes": 201910,
+          "rx_bytes": 8824,
+          "tx_packets": 117,
+          "rx_packets": 112,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        },
+        "p8": {
+          "tx_bytes": 155882,
+          "rx_bytes": 7108,
+          "tx_packets": 95,
+          "rx_packets": 90,
+          "tx_dropped": 0,
+          "rx_dropped": 0
+        }
+      },
+      "run_seconds": 9.477946619999955,
+      "rates_mbit": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "qdisc": "qdisc noqueue 0: dev lo root refcnt 2 \n Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802d: dev p1 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 13223076637456730868\n Sent 3667178 bytes 2509 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 802f: dev p2 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 11262780545695674108\n Sent 577420 bytes 442 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8031: dev p3 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 10105780850096372232\n Sent 522098 bytes 393 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8033: dev p4 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 3539774344398015131\n Sent 509890 bytes 381 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8035: dev p5 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 13802754390010344577\n Sent 324420 bytes 260 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8037: dev p6 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 1917784877719421740\n Sent 275278 bytes 225 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 8039: dev p7 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 9898525446320740261\n Sent 207294 bytes 175 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc netem 803b: dev p8 root refcnt 3 limit 1000 delay 5ms rate 1Mbit seed 16360646074393700819\n Sent 160640 bytes 146 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\n",
+      "kernel": "6.12.117+deb13-amd64",
+      "block": 1,
+      "host_elapsed_seconds": 10.168802781998238
+    }
+  ]
+}

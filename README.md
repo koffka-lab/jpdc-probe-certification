@@ -10,6 +10,14 @@ The advantage is conditional: no method replaces at the small allowance; at the 
 
 Read the [complete operational results, boundaries and reproduction guide](dualpath_revision/README.md), [frozen acquisition protocol](dualpath_revision/PROTOCOL.md), [analysis](dualpath_revision/analysis.json), [renewal/cache checks](dualpath_revision/cache_validation.json), and [target-usefulness analysis](dualpath_revision/deployment_analysis.json). Every record is retained in [Dual_Path_Records.zip](dualpath_revision/Dual_Path_Records.zip), covered by [checksums](dualpath_revision/ARTIFACT_SHA256SUMS.txt). Frozen sources remain unchanged; the later observable-only cache wrapper is explicitly identified and reproduces all recorded renewal decisions.
 
+## Actual kernel MPTCP extension
+
+A separate frozen study now executes **192 transfers over 1, 2, 4 and 8 distinct virtual paths**, using actual Linux MPTCP in an isolated guest. Socket queries verify subflow addresses and reject TCP fallback; receiver digests and interface counters verify payload delivery and path use. TCP controls, fixed-total-capacity conditions and primary-link failure are included.
+
+**94 of 96 MPTCP attempts formed the requested subflows**. Two eight-path attempts formed seven before the four-second establishment limit and remain failures. Multi-path failover completed in **23 of 24 attempts**; the other attempt failed negotiation before the cut. Every fully negotiated multi-path connection survived the cut. These are virtual links sharing one machine, not independent physical uplinks. This supporting transport test does **not** rerun the certification controls or establish additional acquisition savings.
+
+Read the [implementation and reproduction guide](mptcp_revision/README.md), [complete results](mptcp_revision/RESULTS.md), [frozen protocol](mptcp_revision/PROTOCOL.md), [record validation](mptcp_revision/analysis.json), and [downloadable implementation/results archive](mptcp_revision/MPTCP_Implementation_and_Results.zip). All failures and development checks are retained.
+
 ## Final joint completion method
 
 The final **pure joint rule** removes empirical threshold stopping and tests the joint evidence requirement with pooled stochastic-cost protection. Its [public freeze](https://github.com/koffka-lab/jpdc-probe-certification/commit/ffe828c42b462527ff1d60081a288196751a1c20) precedes **640 fresh contracts and 3200 live workflows at 1024 contexts**. All five frozen criteria pass.
@@ -99,5 +107,6 @@ For the older manuscript studies, also download the two base archives from [v1.0
 A valid risk certificate does not ensure target replacement, realized repayment or audit-to-deployment transfer. Future expected savings require a compatible law and enough remaining evidence lifetime. Experiments use generated conditional outcomes and measured controller time; they do not physically execute millions of deployment rounds. The original physical certificates remain nominal.
 
 Mathematical foundations include Dinkelbach (1967), doi:10.1287/mnsc.13.7.492; Blau et al. (ICML 2022), https://proceedings.mlr.press/v162/blau22a.html; and Cheng and Huan, arXiv:2509.21734v3. The contribution is implemented, evaluated certification acquisition and its limits, not a new general mathematical theory. Benchmark attribution remains in the earlier base archive's DATA_ATTRIBUTION.md. Original providers retain their rights. Contact: koffka.khan@sta.uwi.edu.
+
 
 

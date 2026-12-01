@@ -1,0 +1,27 @@
+{
+  "integrity": "PASS",
+  "all_protocol_checks_pass": false,
+  "blocks": 8,
+  "transfers": 192,
+  "mptcp_transfers": 96,
+  "checks": {
+    "exact_mptcp_negotiation": false,
+    "all_expected_transfers_complete": false,
+    "tcp_and_single_path_fail_after_cut": true,
+    "fully_negotiated_connections_use_all_paths": true
+  },
+  "fully_negotiated_mptcp_transfers": 94,
+  "negotiation_failures": 2,
+  "unmeasured_payload_counter_windows": 2,
+  "successful_transfers": 150,
+  "failed_transfers": 42,
+  "digest_verified_payload_MiB": 170.0,
+  "distinct_virtual_links_tested": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "kernel": "6.12.117+deb13-amd64",
+  "timing_scope": "QEMU TCG virtual execution; not hardware throughput"
+}
