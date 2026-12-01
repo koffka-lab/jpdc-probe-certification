@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-01T07:12:28.341702+00:00",
+  "sha256": {
+    "transport.py": "7f9f8f556279e7c589134ac6d071d78f05acf3e76eed14fa5240c8ecd40d29ec",
+    "study.py": "6e961c799d916232040a30b2ef14f602c2267f9fa8bf882262a5d8601abc91bf",
+    "PROTOCOL.md": "5d567390ca87d534049850b0ca5436f7d96dc53cc63ac686268c4f42c55d39f1",
+    "../optimized_completion/pure_controller.py": "959a1d40bcdbefeb761623fbfa3d0fd9e7343e4d25d075aa4d4e0f8fe8fd7cee",
+    "../optimized_completion/pooled_fast.py": "a918ec5a4595a15b723627bc66fb04d4515850180ef94a78a86446375dd429fa",
+    "../optimized_completion/bounds_core.py": "67bb7470c49707d32eb6c38151a5decbcad463875039f8ac1a2f001c61bcf5fb",
+    "../optimized_completion/frozen_base.py": "4b0c8d016a2a748a0e8f976ad90b1c9b7e03ae5bd347299011e53d22560a757e"
+  }
+}
