@@ -1,6 +1,12 @@
-# Cost-Aware Certificate Completion for Distributed Participation
+# Cost-Aware Certificate Completion for Distributed Services
 
-Koffka Khan, The University of the West Indies, St. Augustine. Current manuscript supplement, 1 December 2026. Earlier tagged releases remain available below.
+Koffka Khan, The University of the West Indies, St. Augustine. Current manuscript supplement, 2 December 2026. Earlier tagged releases remain available below.
+
+## Current manuscript evidence
+
+The paper centres joint structural stopping, independent confirmation at 1024 contexts, measured kernel MPTCP qualification, and GPU code-generation qualification. The completed GPU primary comparison saves **6.60%, 6.62% and 1.66%** against guarded, pure marginal and stronger budget-aware marginal stopping with full renewal/startup accounting and identical observed outcomes. Read the [GPU evidence and reconstruction guide](gpu_qualification/README.md) and [complete six-setting results](gpu_qualification/RESULTS.md). No minimum percentage cutoff determines inclusion; the reporting note preserves the original frozen protocol and identifies the subsequent effect-size interpretation.
+
+MPTCP renewal-inclusive acquisition savings are **5.33–5.47%**. Security provides compact matched-service simulation evidence. The separate source-access campaign reaches **2048 contexts**; the final stochastic-price stopping confirmation reaches **1024 contexts**. Earlier development and application records below are historical studies, not additional independent confirmations of the current rule.
 
 ## New controlled dual-path execution
 
@@ -26,7 +32,7 @@ In the 160 prespecified constrained-feasible contracts, computation-inclusive ac
 
 Read the [complete results and mathematical audit](optimized_completion/RESULTS.md), [frozen protocol](optimized_completion/PURE_1024_PROTOCOL.md), [reproduction instructions](optimized_completion/REPRODUCE.md), and [verification](optimized_completion/pure_validation_1024.json). [Archive checksums](optimized_completion/ARTIFACT_SHA256SUMS.txt) cover every complete contract record. Record ZIP parts are independent ordinary archives; download all parts for the selected study. [Analysis_Tables.zip](optimized_completion/Analysis_Tables.zip) contains all analysis tables, including unsuccessful outcomes and the earlier source-capability reporting range.
 
-The paper's main context range ends at **1024**. Larger-context boundary outcomes remain archived. The preceding [hybrid follow-up](optimized_completion/HYBRID_1024_RESULTS.md) failed its success criterion and remains public; it motivated removing the heuristic before the final independent confirmation. No failed seed is removed or replaced. The new stopping layer has the controlled dual-path execution evidence described above; neither this nor the earlier TCP studies establishes physical transfer to an unmeasured deployment or a production reliability guarantee.
+The final structural stopping confirmation ends at **1024**. The separate source-access scaling result through **2048** is included as supporting evidence; larger-context stopping diagnostics remain archived. The preceding [hybrid follow-up](optimized_completion/HYBRID_1024_RESULTS.md) failed its success criterion and remains public; it motivated removing the heuristic before the final independent confirmation. No failed seed is removed or replaced. The new stopping layer has the controlled dual-path execution evidence described above; neither this nor the earlier TCP studies establishes physical transfer to an unmeasured deployment or a production reliability guarantee.
 
 The manuscript and editorial submission files are supplied separately. The public supplement contains code, protocols, evidence and derivations.
 

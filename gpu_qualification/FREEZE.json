@@ -1,0 +1,50 @@
+{
+  "protocol": "gpu-acquisition-v1",
+  "frozen_utc": "2026-12-02T03:50:00.986328+00:00",
+  "blocks": 16,
+  "risk_limits": [
+    0.25,
+    0.35,
+    0.45
+  ],
+  "allowances": [
+    64,
+    256
+  ],
+  "primary": {
+    "risk_limit": 0.35,
+    "allowance": 256
+  },
+  "renewal_calls": 128,
+  "source_risk_alpha": 0.02,
+  "serving_batch_size": 4,
+  "check_every_calls": 8,
+  "wall_limit_seconds": 10800,
+  "candidate_fraction": 0.5,
+  "development_task_count": 96,
+  "heldout_task_count": 446,
+  "seed_start": 420260001,
+  "practical_fraction": 0.05,
+  "practical_seconds": 10,
+  "source_sha256": {
+    "controller.py": "82346f0833379fad0e68973f3009e5ceab464136fd2e127cdd298f44d8c5f5cf",
+    "runtime.py": "aa58991e7f8d53b907fbf39055d4e287dc4bebf9cbb2d290f3f510e68e0f5263",
+    "worker.py": "eacbd9862783ef27972e8187a987d1b37ad15a3ceb452e513c0f25b6046fb19f",
+    "prepare_confirmation.py": "81b0726edd88ffb857686462eeed0717d31372ced73d7be0dc88641e859c7e59",
+    "supervise.py": "5bafe7ea28b887005a8e86f6289976a63fc95031bf226ba16d5588cf06791055",
+    "analyze.py": "c66c23b31c9b5221b8ab0044dd4d6724dd9c88abc07f17ba071f00232dcff4f6",
+    "PROTOCOL.md": "986b4a98530d15489002a5d0937becbbe3b940bb67d355a4dff0c49239acb006",
+    "reference_one.py": "070b1a22ee5572e7a58e32fe5dc7b799cbb76391e8566de0a6db0d1d011e89f5",
+    "reference_sandbox.py": "ed50fb7392fd5c399839c03682540fe502b9e0aadb1c8b72eeb8ba29bfdb3f30"
+  },
+  "model_revisions": {
+    "7B": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "3B": "488639f1ff808d1d3d0ba301aef8c11461451ec5"
+  },
+  "split_sha256": "ec650c7c1c4890c2dedc50686c9dd4fa5d6dd35e5c72e3a67798a820ccf8242f",
+  "amendment": {
+    "utc": "2026-12-02T03:54:54.943175+00:00",
+    "reason": "Binary fixture transport replaces base64/JSON memory amplification. Zero confirmation model calls before correction. Controller, allocations, endpoints and sampling unchanged. Failed preparation charged.",
+    "previous_freeze_sha256": "83b21dec3178c45cd68271b7a510bd63ebcabbe186cfa062f7997ce0b389392a"
+  }
+}
