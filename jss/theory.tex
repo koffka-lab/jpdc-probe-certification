@@ -1,0 +1,132 @@
+\section{A completion test for release decisions}\label{sec:method}
+\subsection{Contract and observations}
+A request specifies a candidate version, a previously accepted fallback and a finite set of operating contexts $d=1,\ldots,D$. Within context $d$, deployment routes a request to action $i\in\{1,\ldots,K_d\}$ with known probability $w_{di}>0$, where $\sum_iw_{di}=1$. The failure indicator has probability $p_{di}$. The service must have risk $\sum_iw_{di}p_{di}\leq\epsilon_d$ in \emph{every} context. The candidate version and weights remain fixed while the team tests. Returning the fallback leaves its existing approval unchanged.
+
+For inference, each cell supplies a stream of independent Bernoulli trials with its stated rate, conditionally on the fixed configuration. The next cell can be chosen from past data. Its next outcome must retain its specified conditional law. History can enter as a prefix of a compatible stream with its original coverage accounting. Choosing favourable records, training on evaluation requests or continuing across an unmodelled version change can invalidate that accounting.
+
+For $n$ trials and $f$ failures write
+\begin{equation}\label{eq:mix}
+ M_{n,f}(q)=
+ \frac{\mathrm B(f+\frac12,n-f+\frac12)}
+ {\mathrm B(\frac12,\frac12)q^f(1-q)^{n-f}},\qquad
+ U_a(n,f)=\sup\{q\in[0,1]:M_{n,f}(q)\leq 1/a\}.
+\end{equation}
+Use continuous limits at the boundaries, with $U_a(0,0)=U_a(n,n)=1$. The retained endpoint $u_{di}$ is the minimum of the endpoints at all inspected prefixes of that cell, including the current one. For $0<\alpha<1$ we allocate $a_{di}>0$ with $\sum_{d,i}a_{di}\leq\alpha$. At every checkpoint, including the last, approve if
+\begin{equation}\label{eq:gate}
+                 \sum_iw_{di}u_{di}\leq\epsilon_d\quad\text{for all }d.
+\end{equation}
+For interior $q$, $M_{n,f}(q)$ is a likelihood ratio averaged over a Jeffreys beta prior. Under the null rate $q$ it is a nonnegative martingale with initial value one. At boundary rates the process is a supermartingale on the supported observations. Ville's inequality and a union bound give simultaneous coverage at least $1-\alpha$ for one request, even at adaptive inspection times~\cite{howard}. This controls approval of a violating mixture. It does not ensure approval of every adequate mixture. For a family of requests one can allocate a separate share of the family error to each. Our main simulation reports the per-request design.
+
+\subsection{The most favourable continuation}
+Suppress $d$ for the moment. Action $i$ costs $c_i$ per batch of $s_i$ calls, with positive integer prices and batch sizes. Table~\ref{tab:algorithm} summarises the release procedure. The next gate check follows a completed batch. From current counts $(n_i,f_i)$ define
+\begin{equation}\label{eq:g}
+   g_i(r)=w_i\min\bigl(\{u_i\}\cup
+         \{U_{a_i}(n_i+s_i h,f_i):1\leq h\leq r\}\bigr).
+\end{equation}
+This is the weighted contribution to the risk bound after $r$ further batches with no failures. A prior small endpoint can make several additional batches ineffective.
+
+\begin{lemma}\label{lem:mon}
+At a fixed sample size the upper endpoint in~\eqref{eq:mix} is nondecreasing in the failure count. Consequently $g_i(r)$ is the smallest possible weighted retained endpoint after $r$ more batches.
+\end{lemma}
+\begin{proof}
+For $f<n$ let $q=U_a(n,f)$. If $q\leq (f+1)/n$, the next maximum likelihood estimate already reaches $q$. Otherwise the ratio $M_{n,f+1}(q)/M_{n,f}(q)$ equals
+\[
+ \frac{f+1/2}{n-f-1/2}\frac{1-q}{q}\leq 1
+\]
+because $q>(f+1)/n\geq(f+1/2)/n$. Thus $q$ belongs to the next interval. At each later inspection the count of failures is at least the present count. Taking the minimum over prefixes preserves the comparison, and the all-success sequence attains it.
+\end{proof}
+
+The least \emph{additional} cost of a possible successful continuation is
+\begin{equation}\label{eq:joint}
+ J=\min_{r_i\in\mathbb Z_{\geq0}}\left\{\sum_i c_i r_i:
+                    \sum_i g_i(r_i)\leq\epsilon\right\}.
+\end{equation}
+Use $+\infty$ for an empty set. For a balance $b$ the calculation may stop at $b+1$, an infeasibility flag. The immediate question is whether any path to approval remains affordable.
+
+\begin{theorem}[Sharp futility test]\label{th:sharp}
+For disjoint test streams, additive prices and unrestricted reallocation, a passing extension exists within a common balance $b$ if and only if $\sum_d J_d\le b$. Here existence ranges over syntactically possible binary outcomes. With separate balances the conditions are $J_d\le b_d$ for each $d$. Among all rules that preserve every possible passing extension regardless of future allocation, stopping as soon as this test fails is pointwise earliest. On a predetermined sequence of tests, feasibility is equivalent to approval on the longest affordable failure-free prefix.
+\end{theorem}
+\begin{proof}
+Any passing extension induces integer counts in each context. Lemma~\ref{lem:mon} makes those counts feasible in~\eqref{eq:joint}, giving necessity. Conversely, concatenate minimising allocations with all observations successful. The retained bounds cannot increase and each context meets its cap. If a rule abandons earlier while these counts remain affordable, that extension witnesses a lost opportunity. With an order fixed independently of future outcomes, every feasible continuation is a prefix. The longest affordable prefix minimises all retained endpoints when it has only successes.
+\end{proof}
+At rate one a success may have zero probability. The theorem concerns what is possible without knowing such restrictions. It is exact for the specified gate. It gives no certificate-independent lower bound on testing a weighted mean. When one test informs several contexts, the additive calculation needs a joint model of the information returned.
+
+\subsection{Computing the test}
+For one context let $F_0(x)=0$ and for $x=0,\ldots,b$ compute
+\begin{equation}\label{eq:dp}
+ F_j(x)=\min_{0\le r\le\lfloor x/c_j\rfloor}
+      \{F_{j-1}(x-c_j r)+g_j(r)\}.
+\end{equation}
+Induction on the number of actions shows that $F_j(x)$ is the smallest possible weighted sum for the first $j$ actions with cost at most $x$. The first $x$ with $F_K(x)\leq\epsilon$ gives $J$. The time is $O(Kb+\sum_j b^2/c_j)$ for the recurrence, plus endpoint computation. Two rows suffice for $O(b)$ working memory when the curves are streamed. Our implementation stores all curves as well. Complexity is pseudo-polynomial in the price unit. The recurrence is a multiple-choice knapsack calculation~\cite{mckp}. For a known order, evaluating the longest affordable optimistic prefix avoids this computation.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Decision procedure at each checkpoint. The allowance covers new tests. A hard limit on controller execution must be reserved separately.}\label{tab:algorithm}
+\begin{tabularx}{\linewidth}{@{}rX@{}}\toprule
+1 & Update the counts and retained bounds for all completed observations. If every context passes, qualify and end the request.\\
+2 & Determine the remaining balance. If enforcing repayment, also cap it by the remaining gross benefit available to cover new charges.\\
+3 & Use the order-specific test when all remaining choices are fixed. Otherwise compute~\eqref{eq:dp} with the permitted context budgets. If no extension passes, retain the fallback and return unused credits.\\
+4 & Ask the allocator for its next test. If the test is unaffordable, end this run. Otherwise pay for the batch, observe its result and return to step 1.\\\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{How much can independent calculations miss?}\label{sec:gap}
+For action $i$, a budget-aware marginal calculation gives \emph{every other action} its best possible endpoint at the entire balance $b$. It requires at least
+\[
+ m_i(b)=\min\left\{r\geq0:g_i(r)+
+                 \sum_{j\ne i}g_j(\lfloor b/c_j\rfloor)\leq\epsilon\right\}
+\]
+integer batches. Let $M$ be the first $b$ for which $\sum_i c_i m_i(b)\leq b$. Every joint solution satisfies the individual inequalities, so $M\leq J$. The weaker zero-floor calculation sets the sum over other actions to zero. The next result quantifies the gap even for the stronger comparison.
+
+\begin{theorem}[Cost of using the same balance several times]\label{th:gap}
+Fix $K\geq2$, positive weights, prices and error allocations. Start with no observations, use one call per batch and let $\epsilon\downarrow0$. Set $L_\epsilon=\log(1/\epsilon)/(2\epsilon)$, $a_i'=c_iw_i$, $A=\sum_i a_i'$ and $H=(\sum_i\sqrt{a_i'})^2$. Then
+\[
+ J/L_\epsilon\longrightarrow H,\qquad
+ M/L_\epsilon\longrightarrow m,\qquad
+ \sum_i\frac{a_i'}{m-A+a_i'}=1,\quad A<m<H .
+\]
+With equal prices and equal weights the limiting ratio is $J/M\to K^2/(2K-1)$.
+\end{theorem}
+\begin{proof}
+With zero failures,
+\[
+ U_a(n,0)=1-\left\{a\,\frac{\Gamma(n+1/2)}{\sqrt{\pi}\,\Gamma(n+1)}\right\}^{1/n}.
+\]
+It decreases with $n$ because the term before taking the $n$th root is $a$ times the $n$th moment of a beta random variable and its $L^n$ norm increases. Stirling's formula gives $U_a(n,0)\sim(\frac12\log n)/n$. For cost $x L_\epsilon$ on action $i$, the weighted contribution divided by $\epsilon$ therefore converges to $a_i'/x$, uniformly on compact positive $x$ intervals. This includes rounding to whole observations.
+
+For any feasible joint sequence each action's contribution is at most $\epsilon$. By monotonicity and the limit at any sufficiently small fixed $x>0$, the scaled costs stay bounded away from zero. Assigning each arm a sufficiently large fixed multiple of $L_\epsilon$ bounds the scaled optimum from above. Every limit point therefore satisfies the limiting feasibility inequalities. The minimum of $\sum_i x_i$ subject to $\sum_i a_i'/x_i\leq1$ is $H$ by Cauchy--Schwarz, attained at $x_i=\sqrt{a_i'}\sum_j\sqrt{a_j'}$. Inflating these costs by any factor greater than one and rounding up gives strict feasibility eventually. This proves the first limit.
+
+For a marginal trial balance $z L_\epsilon$ with $z>A$, all the other actions together contribute asymptotically $(A-a_i')/z$ in units of $\epsilon$. Monotone inversion bounds the scaled cost needed on action $i$ between arbitrarily close values on either side of $a_i' z/(z-A+a_i')$. Summing and dividing by $z$ gives the strictly decreasing function displayed in the theorem. It equals $K$ at $A$ and is strictly below one at $H$. At the joint optimum each other action costs strictly less than $H$, so granting it $H$ strictly relaxes every single-action requirement. Bracketing the unique root on both sides and using monotonicity of the finite-budget test proves the second limit. For common $a_i'=a'$, $m=(2K-1)a'$ and $H=K^2a'$.
+\end{proof}
+
+The limit compares optimistic investigation costs. Actual runtime depends on the observed failures and the test order. For example, with five equally weighted unit-price actions, $\alpha=.05$ split equally and $\epsilon=.01$, the first possible budgets are 4,254 and 1,499 calls. The ratio is 2.84 against a limit of 2.78. The supplement checks 20 symmetric instances by verifying discrete convexity over the feasible count range and balancing integer counts by pairwise exchange.
+
+\subsection{Random prices}
+A lower bound on mean expenditure alone cannot justify a hard stop. Suppose that after the current history a predictable test type $I_t$ incurs nonnegative price $X_t$, and that conditional on the pre-test information $\mathcal F_{t-1}$,
+\[
+ \E[e^{-\lambda X_t}\mid\mathcal F_{t-1}]
+ \leq e^{-\lambda v_{I_t}(\lambda)}
+\]
+for each $\lambda$ in a finite positive set $\Lambda$ and fixed nonnegative price bounds $v_i$. For $0<\delta<1$ and a specified nonanticipating continuation, multiplying the factors $\exp\{\lambda(v_{I_t}(\lambda)-X_t)\}$ gives a nonnegative supermartingale. Ville's inequality and a union bound show that, except on a conditional event of probability at most $\delta$, \emph{every} passing prefix costs at least
+\begin{equation}\label{eq:price}
+ \max\left(0,\ \max_{\lambda\in\Lambda}
+ \left\{\sum_d J_d(v(\lambda))-\frac{\log(|\Lambda|/\delta)}{\lambda}\right\}\right).
+\end{equation}
+Here $J_d(v)$ is the infimum of~\eqref{eq:joint} at those real prices. Rounding prices down to a grid preserves a conservative lower bound. A rounded zero price requires separate treatment, for instance by giving its action the optimistic risk floor zero before running the positive-price recurrence. Repeated fresh applications from different start times need an error allocation across starts, such as $\delta_t=\delta/[(t+1)(t+2)]$ for $t\ge0$. The event controls the specified continuation, with a separate allowance for false qualification. It does not cover all unrealised policies simultaneously. The principal experiments use known prices.
+
+\section{From a single investigation to a queue}
+\subsection{Economic optimality and its limits}
+Return to deterministic prices. Take a remaining budget $b$, nonnegative incremental test costs, no reward for fallback and known gross benefit $V\geq0$ on approval. Past expenditure is sunk. If $J>b$, stopping is optimal for every law. If $J\geq V$, stopping is also weakly optimal. Indeed a successful path must pay at least $J$ and every unsuccessful path has nonpositive net payoff. At any unsuccessful state the net value of an optimal policy, allowing immediate abandonment, is therefore bounded above by $\ind\{J\le b\}(V-J)_+$ for finite $J$, and zero when $J=\infty$. The bound is sharp as a supremum over laws. When proceeding is profitable, follow a minimum-cost plan and let all fixed failure probabilities tend to zero through positive values. Any finite observed history remains possible and the conditional probability of a failure-free continuation tends to one. For a failure-free history, zero rates attain the bound. For any feasible continuation with expected net payoff $v$, the same expression minus $v$ bounds its regret. It can be loose when successes are unlikely. We use the resource-only rule in the main experiment and separately price the resulting decisions. A cost already sunk must be included when reporting lifetime returns even though it should not influence the incremental choice.
+
+\subsection{When can a team guarantee that a later release is preserved?}
+Requests arrive in a fixed order. Let $R$ be the unspent shared credit and $B_j$ the individual ceiling. Give request $j$ an allowance $\min(R,B_j)$ and deduct only the cost incurred. All methods see the same indexed potential observations for a given action. A selector is \emph{prefix consistent} here if it follows the same sequence on the same observations until the next test no longer fits. In particular it does not change test order just because the allowance grows.
+
+\begin{proposition}[Preservation against uninterrupted testing]\label{prop:queue}
+Suppose a reference runs without futility checks until acceptance or until its next prescribed test will not fit. Suppose the largest test charge is $q$. Each later request either passes immediately or requires at least $q$ additional credits to pass on its prescribed sequence. A prefix-consistent version with an exact futility check and the same per-request ceilings preserves every reference qualification, path by path. This includes joint and order-specific screening.
+\end{proposition}
+\begin{proof}
+Until the reference encounters a failed request whose shared balance was strictly below its ceiling, the screened system starts each request with at least the reference balance. A reference acceptance is reached on the identical prefix at identical cost. A failed request funded up to its ceiling has the same allowance in both systems and screening can only save tests. At the first failure with a binding shared balance, the reference leaves less than $q$ available because its next test is unaffordable. Thereafter it can only obtain immediate acceptances, which the screened version also checks first. If there is no such failure, the induction continues to the end.
+\end{proof}
+The condition holds in the cold-start simulation because the cheapest possible approval requires 80, 160 or 256 tokens for two, three or five actions, and a batch costs at most 48. A screened comparator can leave a substantial balance even on failure. The proof then breaks down. Section~\ref{sec:port} gives a measured reversal.
+
+\input{supplement/oracle/oracle}

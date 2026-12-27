@@ -1,0 +1,83 @@
+\subsection{Exact comparison with optimal stopping on small instances}
+\label{sec:oracle}
+
+We separate the cost of retaining freedom to choose tests from the value of
+knowing the failure law. Each of two actions produces independent Bernoulli
+failures at probability $p_i$ and costs $c_i$ per observation. In each
+design we condition on a fixed failure-free initial record of lengths $h$.
+The inputs $(h,c,w,p)$ are
+$((6,6),(1,2),(.5,.5),(.05,.10))$ for A and
+$((7,6),(2,3),(.4,.6),(.15,.05))$ for B.
+At every step, including the last, we first qualify if
+$w_0u_0+w_1u_1\leq 0.35$, using the running minimum $u_i$ of the Jeffreys
+mixture upper endpoints at error $0.025$ per action.
+Qualification earns 100 units and fallback earns zero. We deduct only
+additional test costs. These conditional values exclude historical cost,
+renewal and processing time.
+
+The fixed schedule selects the affordable action minimizing $n_i^2 c_i/w_i$
+for total count $n_i$, breaking ties toward action 0.
+The budget-aware marginal screen gives the other action all remaining
+funds and no further failures when computing each action's minimum
+required count. It stops if the combined minimum cost exceeds the balance.
+The zero-floor variant substitutes zero for the other endpoint.
+Joint screening asks whether \emph{one} affordable pair of
+additional counts can meet the gate with no new failures.
+
+For the order-specific comparison we follow the prescribed schedule
+assuming no new failures. Its order depends only on counts and balance,
+so replacing any failures by successes leaves it unchanged. The retained
+endpoints make the final affordable prefix sufficient for this test.
+
+Let $s$ contain counts, failures and retained endpoints, with balance $b$.
+Write $s_i^y$ for the update with failure indicator $y$.
+After an unsuccessful gate check, the optimal expected net reward under
+known probabilities satisfies
+\[
+\begin{aligned}
+ Q_i(s,b) &= -c_i+(1-p_i)V(s_i^0,b-c_i)+p_iV(s_i^1,b-c_i),\\
+ V(s,b)&=\max\left(\{0\}\cup\{Q_i(s,b)\mid i\in I(s,b)\}\right).
+\end{aligned}
+\]
+A passing state has value 100. The set $I$ contains all affordable actions
+for the adaptive oracle and only the next scheduled action for the
+fixed-order oracle, or is empty if none fits. Each step reduces $b$,
+so induction gives the optimum by conditioning on the first choice.
+We used integer probability numerators with denominator $20^b$ and
+certified endpoint enclosures of width $2^{-80}$. Repeating the adaptive
+recursion without joint pruning gave identical probabilities and costs.
+
+\begin{table}[tbp]
+\centering
+\caption{Exact conditional results, rounded. $P$ is the common qualification
+probability for the four cost columns. They report expected additional costs
+without screening ($C_0$), with budget-aware marginal ($C_M$), joint
+($C_J$) and order-specific ($C_S$) screening. The zero-floor variant matched
+$C_0$. The final three columns are net rewards for joint screening and
+the fixed-order and adaptive oracles.}
+\label{tab:oracle}
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\hline
+Design, cap & $P$ & $C_0$ & $C_M$ & $C_J$ & $C_S$ & $V_J$ & $V_F$ & $V_A$\\
+\hline
+A, 22 & .3879 &21.29&14.06&13.21&13.07&25.58&25.72&31.87\\
+A, 28 & .4401 &24.84&19.52&14.87&13.53&29.14&30.48&38.60\\
+A, 36 & .6527 &28.37&24.53&23.45&21.53&41.82&43.73&53.10\\
+B, 35 & .2634 &34.47&19.66&19.23&19.23& 7.11& 7.11&14.95\\
+B, 44 & .3669 &40.12&28.64&23.25&20.70&13.44&15.99&26.38\\
+B, 56 & .5198 &46.73&37.77&36.07&30.10&15.91&21.99&32.73\\
+\hline
+\end{tabular}}
+\end{table}
+
+Joint screening saved 2.17--23.84\% over budget-aware marginal screening
+at identical qualification probabilities (Table~\ref{tab:oracle}).
+The order-specific test saved more in five cases and matched the
+fixed-order oracle's value in five. In B at cap 56, the fixed-order oracle
+raised net reward from 21.87 to 21.99 by reducing qualification from
+51.98\% to 49.01\%. The adaptive oracle gained 6.29--16.82 units over
+joint screening across the six cases. These gaps quantify how much
+economic optimization can still add under the specified laws.

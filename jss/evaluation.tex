@@ -1,0 +1,123 @@
+\FloatBarrier
+\section{Experimental design}\label{sec:design}
+
+We organised the evaluation around three questions. Can saved tests qualify more services under a shared budget? Does a different release rule change the recommendation? When do test savings matter after the costs of computation and evidence renewal? The primary comparison, grid and seeds were recorded in the public repository before the portfolio simulation.\footnote{\href{https://github.com/koffka-lab/jpdc-probe-certification/blob/7a722299ab8369e41cc62962ea1786db607e3d17/jss/supplement/DESIGN.md}{Design record, commit 7a722299.} The separate workload measurements had their own local plan. The small-instance and multiple-mixture studies are supplementary.} The design note did not freeze implementation code. Complete results include adverse cases. We use distinct units for test tokens, software calls and elapsed seconds.
+
+\subsection{Requests, workloads and budgets}
+We generated 300 independent blocks of 12 requests with PCG64 seeds 31415900 through 31416199. Each block randomly permutes four requests of each size $K=2,3,5$. A request has one context, weights proportional to $(K,K-1,\ldots,1)$ and per-call charges cycling through $1,2,3$ tokens. For each request we first draw one of three base-risk intervals with equal probability, $[.005,.045]$, $[.08,.17]$ or $[.21,.35]$, and draw the base uniformly from that interval. Independent uniform perturbations in $[-.025,.025]$ give the action risks after clipping below at $.001$. A common base induces heterogeneity between jobs. Within a job we use independent Bernoulli draws conditional on the risks. Separate action streams are indexed by their own call counts, so changing the test order does not regenerate earlier outcomes.
+
+Table~\ref{tab:policies} lists the main comparisons. The risk ceiling is $.20$ and the per-request error allowance is $.05$. Every completed batch contains 16 calls. The individual allowance is $16b$ tokens with $b\in\{16,40,80\}$. The initial shared budget is $12(16b)s$ with $s\in\{.25,.50,.75,1\}$. At full funding no predecessor can restrict the next request. We test both a cold start and one compatible prior batch per action. Budgets apply to additional acquisition. Section~\ref{sec:econ} accounts separately for the initial records. Each design reuses the same 300 blocks. We retain all requests including those for which the first decision is immediate fallback.
+
+\subsection{Nine decision rules}
+For the fixed action order define $\pi_i\propto\sqrt{w_i/c_i}$. At batch $t$ choose the smallest maximiser of $t\pi_i-N_i$, where $N_i$ counts new batches already assigned to action $i$. Stop if the prescribed batch does not fit. This rule tracks the cost proportions in Theorem~\ref{th:gap} without claiming optimality at finite failure rates. Equal batch sizes allow the use of per-call or per-batch prices in this ordering.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Comparisons. All methods check their release criterion before abandoning a request.}\label{tab:policies}
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule
+Rule & Evidence, selection and stopping policy\\\midrule
+Unscreened & Separate endpoints at $.05/K$, fixed order until approval or lack of funds.\\
+Guarded & The same order, with the zero-floor test after four new batches.\\
+Budget marginal & Separate minimum costs, giving every other action the full remaining budget separately.\\
+Joint & Equation~\eqref{eq:dp} on the same histories with freedom to reallocate.\\
+Order & Only the prescribed remaining sequence can be used. Check its failure-free prefix.\\
+Adaptive & Select the largest weighted retained interval width per token. No futility test.\\
+Adaptive joint & Same adaptive selector, with the joint rule checked before sampling.\\
+Direct & Sample the fixed deployment mixture and use a single confidence sequence. No futility test.\\
+Direct stop & Same pooled test with the longest affordable failure-free continuation.\\\bottomrule
+\end{tabularx}
+\end{table}
+
+For the adaptive priority the lower endpoint is the running maximum of $1-U_a(n,n-f)$. Negative widths after an empty intersection are set to zero. Width affects ordering only. This is a sensitivity-per-cost heuristic motivated by adaptive verification~\cite{veracity}. It does not implement a Markov verification tool.
+
+Direct tests sample each call's action independently with probabilities $w_i$. They use the same action-indexed outcomes as the other policies. The fee of a direct batch is the sum of its selected action prices. We generate the random action sequence independently of outcomes and reveal its prices in advance. This makes the affordable prefix known without inspecting future results. The latent sequence of binary outcomes is i.i.d.\ Bernoulli with mean $\sum_i w_i p_i$. A single sequence at $.05$ covers all its prefixes, including the one selected after seeing the prices. Coverage averages over the random schedule. Conditioning on a realised sequence of action identities would generally change the mean. The balanced prior batches are unsuitable for naive pooling under this distribution. Both direct policies ignore them, giving the same answers under both history settings. Forcing each action to be directly auditable would exclude these two alternatives.
+
+\subsection{Estimands and checks}
+The primary endpoint is the paired difference in the number of qualifications per 12 requests between joint and budget-aware marginal screening for a cold start, $b=40$, $s=.50$. This amounts to a shared budget of 3,840 tokens. We use the 300 block differences, their sample standard deviation and a two-sided Student interval with 299 degrees of freedom. Other intervals on the new grid are descriptive. Selecting a setting after inspecting all contrasts would require additional adjustment.
+
+For each method we report expenditure, approval count and the number of approved requests whose generating risk exceeds the cap. We measure tail expenditure by the empirical 95th percentile and the average of the 15 most expensive blocks. A method is empirically dominated if another has weakly higher mean yield and weakly lower mean cost, with one strict improvement. Dominance here concerns these two sample means. The raw traces let the reader inspect divergence in the identities of the qualified jobs.
+
+The CPU implementation uses C++17 for the integer recurrences and Python for simulation and analysis. It stores the smallest allowance that reaches each prefix, since increasing an allowance cannot shorten a fixed history before the next decision. For marginal screening this threshold is found by binary search. We compare upper endpoints by double precision bisection and allow $10^{-12}$ slack in favour of continuing when testing futility. A separate Python program reconstructs the primary comparison by recomputing beta roots and enumerating affordable allocations independently. The software measurements use the same kernel, with their own request indexing.
+
+\section{Results for competing requests}\label{sec:port}
+
+\subsection{What changes when surplus can be spent again?}
+Joint screening produced 1,405 qualifications over 3,600 requests, compared with 1,231 for budget-aware marginal screening. The mean difference was $0.580$ per block (paired standard deviation $0.729$, 95\% interval $[0.497,0.663]$). In 109 blocks the gain was one service, in 22 it was two, and in seven it was three. The other 162 blocks tied. The identities of the 1,231 qualifications were preserved in this comparison. The gain comprised 64, 51 and 59 additional qualifications for two, three and five actions. Mean testing expenditure fell by 351.04 tokens per block, or 9.32\%.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Cold-start results at the 40-batch-equivalent cap. The half-funded queue is the primary setting. Costs are tokens per 12 requests. Tail denotes the mean of the 15 most expensive blocks.}\label{tab:primary}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule &\multicolumn{3}{c}{Half funded}&\multicolumn{3}{c}{Fully funded}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Rule & Yield & Cost & Tail & Yield & Cost & Tail \\\midrule
+Unscreened &3.190&3,840&3,840&4.817&5,812&7,051\\
+Guarded &3.233&3,840&3,840&4.817&5,709&6,906\\
+Budget marginal &4.103&3,768&3,840&4.817&4,513&5,502\\
+Joint &4.683&3,417&3,831&4.817&3,562&4,623\\
+Order &4.730&3,335&3,806&4.817&3,432&4,444\\
+Adaptive &2.547&3,840&3,840&4.097&6,201&7,400\\
+Adaptive joint &3.803&3,570&3,831&4.097&3,906&5,065\\
+Direct &5.633&3,674&3,840&6.593&4,397&6,246\\
+Direct stop &6.543&3,008&3,806&6.593&3,044&4,301\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+With full funding at the same individual cap, joint and marginal screening each qualified 1,445 requests. Joint screening reduced average cost by 951.63 tokens per block, or 21.08\%. There is no additional request to receive this saving. With half funding, some saved credit is used again. The smaller cost reduction therefore coincides with a larger operational benefit. Figure~\ref{fig:portfolio} shows that the difference in yield nearly disappeared at three-quarters funding.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=.96\linewidth]{figures/portfolio.pdf}
+\caption{Mean additional services qualified per queue of 12 by joint screening relative to the budget-aware marginal rule. The cap is measured in units of 16 tokens. Each cell uses the same 300 blocks.}\label{fig:portfolio}
+\end{figure}
+
+\subsection{Screening one request can displace another}
+Against uninterrupted testing, joint screening retained each qualifying request throughout this grid. Against the budget-aware marginal method, there were 10 block--setting pairs in which joint screening qualified one fewer request. All occurred at one-quarter funding. Across all 24 settings, 17 individual reference approvals were lost, including cases offset by other gains. These counts involve repeated observations of the same blocks.
+
+For example, consider seed 31415922, one prior batch per action, $b=80$ and $s=.25$. After seven requests joint screening had 752 tokens remaining and the marginal method had 256. Both methods failed to qualify the next two candidates. The joint method spent 432 and 288 tokens on them. The marginal method spent 160 and 16. The tenth request needed 48 tokens to qualify. Only the marginal method could afford it, with 80 available against 32. The queue ended with three qualifications under joint screening and four under marginal screening. A stronger local test can expose a team to additional spending through a larger downstream allowance.
+
+\subsection{Changing the evidence can matter more than improving the screen}
+At half funding the prescribed-order test qualified 4.730 services per queue at lower cost than the unrestricted joint calculation (Table~\ref{tab:primary}). For an adaptive selector the order can change. In that case adding the joint test raised mean yield from 2.547 to 3.803. A secondary comparison added after the primary analysis kept the adaptive selection rule unchanged and replaced joint screening with the budget-aware marginal check. At half funding and $b=40$, the adaptive marginal rule achieved 3.277 qualifications at a mean cost of 3,782 tokens. The adaptive joint rule gained 0.527 (descriptive paired 95\% interval $[0.449,0.604]$) and saved 212 tokens. The two rules tied in 171 queues and the joint rule gained in 129. Under full funding both achieved 4.097, with the joint rule saving 920 tokens. This comparison isolates screening when actions can actually change.
+
+The adaptive priority itself performed poorly. A large, cheap interval can retain priority while an expensive action still prevents release.
+
+The direct test with stopping qualified 6.543 services per block. Screening alone accounts for a difference of 0.910 relative to the unscreened direct rule. Its difference of 1.860 against joint screening combines a change of sampling design with a change of certificate. It also spent 409 fewer tokens per block. Direct stopping was on the empirical frontier in all 24 settings and was the sole member in 11. The fixed-order component test also appeared in 13. Unrestricted joint screening never appeared on this two-objective frontier. For a fixed mixture and flexible evidence requirements, these results favour direct testing.
+
+None of the approvals in the 24 queue settings violated the generating risk cap. A conservative risk bound can leave many genuinely satisfactory candidates unqualified. This zero count comes from one family of generated laws and cannot establish zero deployment risk.
+
+\input{supplement/robust/robust}
+
+\section{Experiments with executable software services}\label{sec:cases}
+\subsection{Inputs and acceptance criteria}
+We exercised two service implementations on one CPU host. The requests were generated for this study. For each service and each of two contexts we drew 4,096 requests, ran three candidate configurations and the fallback in random order, and kept every outcome. The 65,536 measured executions comprise 16,384 paired inputs. An independent replay regenerated all functional outputs used for the analysis, excluding elapsed times. Each context gets half the $.05$ error allowance. Each candidate action receives one third of that share under the separate-bound methods.
+
+\paragraph{Telemetry.}
+A service serialises a synthetic batch as compact JSON. A single-frame replacement compresses at zlib levels 9, 4 or 1. It must round-trip exactly and fit into 4,096 bytes. The contexts draw uniformly from 32--160 and 48--192 records per batch. A fallback fragments the raw payload into several frames and reassembles it. The single-frame limit applies only to the candidate. This fallback provides delivery under a different framing allowance.
+
+\paragraph{Ranked retrieval.}
+An in-memory SQLite table contains 4,096 pickup offers, each with planar location and a waiting time. Given a query location, the reference ranks all offers by squared distance plus squared waiting time scaled by 2 or 3 distance units per second. The candidate reranks only the 72, 56 or 40 closest offers by distance. Returning fewer than nine of the exact top ten is a failure. A full scan determines the reference answer. This evaluation measures recall at ten without rewarding the internal rank order.
+
+\begin{table}[tbp]\centering\small
+\caption{Functional failures among 4,096 requests per context. The mixture estimate uses all three paired measurements with weights $(.5,.3,.2)$. The last column reports the median runtime range across candidate actions.}\label{tab:measured}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Service & Context & Action 1 & Action 2 & Action 3 & Mixture & $\mu$s\\\midrule
+Telemetry & 0 & 0 &536&1,192&9.75\%&159--354\\
+Telemetry & 1 &781&1,394&1,982&29.42\%&180--468\\
+Retrieval & 0 &0&28&483&2.56\%&220--244\\
+Retrieval & 1 &26&301&1,891&11.76\%&221--245\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Replaying release decisions}
+Table~\ref{tab:measured} shows that deployment weights alone can mask large action differences. Each replay sees only the action selected on the next unused request within its context. It cannot inspect the three outcomes and choose the best. Separate contexts are evaluated independently with half of the total call allowance reserved for each. We charge both assessments even if one fails. The budgets are 96, 384, 1,536 and 6,144 calls. Each service uses a fixed deployment split $(.5,.3,.2)$ and a common risk limit from $.05$ to $.95$ in $.05$ increments. This broad grid is a sensitivity analysis. Its most permissive limits are unsuitable as general release recommendations. The 152 service--budget--limit combinations share inputs. They are descriptive counterfactuals, with no claim of 152 independent deployments.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=.98\linewidth]{figures/services.pdf}
+\caption{Replay calls for a total allowance of 1,536. Stricter risk limits can cost less because even a perfect remaining sequence cannot pass. The same recorded inputs support each curve.}\label{fig:cases}
+\end{figure}
+
+Summing calls across these counterfactuals gives 71,200 for the unscreened fixed order, 52,800 for budget marginal, 45,968 for joint and 43,776 for order-specific stopping. All four approved the same 97 configurations. Joint screening thus saved 12.94\% relative to the strong marginal method. With adaptive selection the joint rule charged 47,360 calls against 54,688 for adaptive budget marginal, with the same 97 approvals within that pair. Direct stopping approved 107 configurations using 37,488 calls. At 1,536 calls and risk limit $.35$, direct testing approved telemetry compression after 464 calls. The joint test returned the fallback after 752. At $.05$ both declined, with 224 direct calls and 128 joint calls (Figure~\ref{fig:cases}).
+
+These call counts measure demand on validation capacity. Full retrieval scans took about 644--648 microseconds at the median and also supplied the test oracle. Raw fragmentation took about five microseconds, substantially less than compression, while consuming a median of four frames. The measurements include no transport latency. The charge for an executed retrieval test would include the reference scan unless a compatible answer was already available. The replay therefore supports a test-count comparison. Converting calls into deployment savings requires additional information about validation, bandwidth and service lifetime.

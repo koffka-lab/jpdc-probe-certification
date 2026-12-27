@@ -1,0 +1,55 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,headheight=15pt,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,array,tabularx,microtype,xcolor,fancyhdr}
+\usepackage{placeins}
+\usepackage[colorlinks=true,allcolors=blue!42!black,breaklinks=true]{hyperref}
+\definecolor{ink}{HTML}{17364D}\definecolor{teal}{HTML}{006B69}
+\hypersetup{pdftitle={When should testing stop? Cost-aware qualification of software service replacements},pdfauthor={Koffka Khan}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\sffamily\color{ink}Software service qualification}\rhead{\small\sffamily\color{teal}K. Khan}\cfoot{\small\thepage}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\E}{\mathbb E}\newcommand{\ind}{\mathbf{1}}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.12}
+\renewcommand{\topfraction}{.91}\renewcommand{\bottomfraction}{.75}\renewcommand{\textfraction}{.08}
+\widowpenalty=8000\clubpenalty=8000
+\begin{document}
+\thispagestyle{plain}
+{\noindent\color{teal}\small\sffamily RESEARCH ARTICLE \hfill SOFTWARE TESTING AND VERIFICATION\par}
+\vspace{3mm}
+{\color{ink}\hrule height 1pt}
+\vspace{6mm}
+{\raggedright\color{ink}\LARGE\bfseries When should testing stop? Cost-aware qualification of software service replacements\par}
+\vspace{4mm}
+\noindent\textbf{Koffka Khan}\\
+{\small Department of Computing and Information Technology, The University of the West Indies,\\ St.~Augustine, Trinidad and Tobago. \href{mailto:Koffka.Khan@uwi.edu}{Koffka.Khan@uwi.edu}\par}
+\vspace{4mm}
+\noindent\textbf{\color{teal}Abstract}\par
+\noindent
+A team testing a replacement service can spend its entire allowance on a candidate that can no longer pass its release rule. We ask when the team can stop without losing a possible qualification. For any number of actions with fixed, additive integer prices, we compute the cheapest way for future failure-free tests to satisfy a weighted risk bound. For this release rule, we identify the earliest point when every possible test order must fail. Starting with no observations and $K$ equally priced, equally weighted actions, the ratio of joint to budget-aware marginal completion costs tends to $K^2/(2K-1)$ as the risk limit vanishes. We identify when savings protect later requests in a queue. In 300 paired portfolios of 12 requests, joint screening qualified 4.68 services on average against 4.10 for marginal screening, a gain of 0.58 (95\% interval 0.50 to 0.66). A check tailored to a fixed order qualified 4.73. Independent sampling from the deployment mixture with a pooled bound and order-specific stopping qualified 6.54 and spent fewer credits. Exact small-instance policies reveal further gains from knowing the failure probabilities. Replays of a telemetry encoder and ranked retrieval service demonstrate the distinction between reducing tests and changing the evidence required for release. For a single fixed mixture, direct testing is a strong first choice. Joint screening is useful when engineering requirements retain separate action bounds and permit test reallocation.
+\par\medskip
+\noindent\textbf{Keywords}\quad Software testing, service qualification, sequential inference, test budgets, early stopping, release decisions.
+
+\section{Introduction}
+A release engineer may have enough evidence to keep the current service running and too little to approve its replacement. Consider a ranked retrieval service that uses several shortlist sizes to trade query cost against recall. The intended traffic split is fixed, but the test team can choose which configuration to exercise next. If the team needs an upper risk bound for each configuration, an optimistic assessment of one can use up the entire remaining test budget. Doing this separately for every configuration gives an unrealistic picture of what the team can still achieve.
+
+The consequence extends beyond the candidate in front of the team. A test that cannot change a release decision may consume the last credits available to a second team. Conversely, an early saving can induce the next team to investigate a costly candidate that it would otherwise have skipped. A guarantee for one investigation therefore needs a separate argument before it can be applied to a portfolio.
+
+We examine three decisions an engineer can make before running a campaign. First, is the service contract expressed through separately auditable component bounds or only through an average failure probability? Second, can the testing order change in response to observations? Third, can the team transfer unused resources to another request? These choices determine which stopping rules are valid and which comparisons are informative.
+
+This paper makes four contributions.
+\begin{enumerate}
+\item We characterize exactly which histories still permit qualification under a specified rule with integer test costs. A dynamic program provides a test for arbitrary future allocations. A simpler test applies when the order is fixed.
+\item We derive the limiting cost ratio between joint and budget-aware marginal screening. It can grow linearly with the number of actions. We also give an upper bound on the value of continuing and a condition for portfolio protection against an unscreened baseline.
+\item We compare screening with known-law optimal policies, direct testing of the deployment mixture and adaptive test selection. A paired queue experiment follows every request through the same finite budget, including failures and missed opportunities.
+\item We evaluate two executable software services and quantify the effects of evidence renewal, decision overhead and tail expenditure. We separately reanalyse earlier network and code-generation measurements.
+\end{enumerate}
+
+Our main empirical question concerns qualification yield under a common resource limit. The most useful comparison depends on the release contract. An order-specific rule can exploit a constraint that the general joint rule deliberately leaves open. Direct testing goes further by changing which statistical evidence is required.
+
+\input{related}
+\input{theory}
+\input{evaluation}
+\input{discussion}
+\FloatBarrier
+\input{references}
+\end{document}

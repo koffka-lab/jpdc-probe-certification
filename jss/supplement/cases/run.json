@@ -1,0 +1,18 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "zlib": "1.4",
+  "sqlite": "3.55.0",
+  "timer": "namespace(implementation='clock_gettime(CLOCK_MONOTONIC)', monotonic=True, adjustable=False, resolution=1e-09)",
+  "cpu": [
+    8
+  ],
+  "script_sha256": "e0592012d7a8472f5d0da5fab5dde32017c4ae922687478b4fdbfc5ade98637d",
+  "seed": "qualification-v1-7126441",
+  "requests_per_context": 4096,
+  "functional_sha256": "152396abc47d4cfb07433abd8091099d7d16ccd8fe0acfec2e4fb6fe0be18ecf",
+  "files": {
+    "observations.csv": "4acf0be6e3c457f51e43260d8f8ec33c19c81854f2cce3073d169d9fa25607db",
+    "fallback.csv": "500de1c5c9bdf9563295592da16d1972c7c4283cb6d168c7999b9779399e8f62"
+  }
+}

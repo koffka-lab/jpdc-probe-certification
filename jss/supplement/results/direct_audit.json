@@ -1,0 +1,69 @@
+{
+  "method": "Independent action draws by inverse CDF, SciPy beta roots, integer boundary checks and suffix maxima over affordable batches",
+  "portfolios": {
+    "setting": "Cold start, 40 cheapest batches per request, 50% shared budget",
+    "blocks": 300,
+    "requests": 3600,
+    "action_draws_checked": 4608000,
+    "fields": [
+      "tokens_spent",
+      "batches_tested",
+      "qualified",
+      "token_allowance"
+    ],
+    "trace_values_checked": 28800,
+    "trace_discrepancies": 0,
+    "mean_passes_per_block": {
+      "direct": 5.633333333333334,
+      "direct_order": 6.543333333333333
+    },
+    "mean_tokens_per_block": {
+      "direct": 3674.38,
+      "direct_order": 3007.85
+    },
+    "secondary_direct_order_minus_direct": 0.91,
+    "paired_student_95_descriptive": [
+      0.7808104381079821,
+      1.039189561892018
+    ],
+    "block_difference_counts": {
+      "0": 146,
+      "1": 82,
+      "2": 40,
+      "3": 17,
+      "4": 15
+    }
+  },
+  "software": {
+    "settings": 152,
+    "action_draws_checked": 16384,
+    "functional_rows_checked": 49152,
+    "context_rows": 608,
+    "service_rows": 304,
+    "calls_and_pass_discrepancies": 0,
+    "descriptive_grid_totals": {
+      "compression/direct": {
+        "cells": 76,
+        "sum_calls": 40304,
+        "passing_cells": 49
+      },
+      "compression/direct_order": {
+        "cells": 76,
+        "sum_calls": 23264,
+        "passing_cells": 49
+      },
+      "retrieval/direct": {
+        "cells": 76,
+        "sum_calls": 20144,
+        "passing_cells": 58
+      },
+      "retrieval/direct_order": {
+        "cells": 76,
+        "sum_calls": 14224,
+        "passing_cells": 58
+      }
+    }
+  },
+  "distinct_failure_cutoffs_verified": 3679,
+  "scope": "Replays the specified seeded schedules and recorded outcomes. Grid settings reuse measurements. Raw simulation action IDs are regenerated from seeds and checked against NumPy choice, not an archived action log."
+}

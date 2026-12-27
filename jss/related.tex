@@ -1,0 +1,133 @@
+\section{Related work}\label{sec:related}
+
+\subsection{Release decisions and adaptive service testing}
+
+A release engineer can save money by ending a test campaign even when the
+candidate's reliability remains uncertain. The engineer needs to know whether
+further tests could still justify replacing the fallback. Okumoto and
+Goel~\cite{okumoto} derived a release rule based on expected cost under a
+software reliability growth model. Weitzman's search problem~\cite{weitzman}
+gives a related argument for stopping inspection when the best available
+alternative is sufficiently attractive. In service qualification, repeated
+calls provide noisy evidence about a fixed candidate. Keeping the fallback ends
+the investigation without establishing that the candidate violates its
+requirement.
+
+The cost of a test campaign depends on both the tests requested and the
+resources reserved to execute them. Camilli et al.~\cite{camilli} use load
+tests to learn performance models of microservices and verify requirements
+across deployment configurations. The RETORCH* model~\cite{retorch} accounts
+separately for test execution and unused cloud infrastructure. This distinction
+matters when interpreting a reduction in calls. A test omitted on a metered
+service can save its entire charge. Omitting the same test on a prepaid worker
+may save time while leaving the invoice unchanged. We therefore distinguish the
+cost of qualification from the cost incurred over the subsequent service
+lifetime.
+
+Several methods adapt testing to the evidence already obtained.
+Grunske~\cite{grunske} studies sequential decisions for probabilistic
+quality-of-service properties. Lv et al.~\cite{lv} select tests to improve
+software reliability estimation and interval precision. Tal et al.~\cite{tal}
+use stochastic dynamic programming to maximise the probability of a successful
+reliability demonstration within a fixed period, allowing for analysis and
+repair. A repair changes the object being tested. Our observations refer to a
+fixed version throughout each qualification campaign.
+
+Shen et al.~\cite{adastop} estimate the marginal fault-discovery rate
+to decide when further labels cease to justify their cost. Here several
+failure-free calls can still be worth buying even if they are unlikely to
+expose a fault. Their purpose is to make an uncertainty bound small enough
+to release a version.
+
+The closest comparison in adaptive verification is VERACITY~\cite{veracity}. It
+prioritises component tests according to the sensitivity of predictions from a
+Markov model to each uncertain parameter and the cost of the corresponding
+tests. For a weighted sum of failure probabilities, the sensitivity to each
+probability is simply its weight. Even an accurate ranking of tests by their
+local benefit per unit cost leaves a further question open. Is there any
+affordable allocation of the remaining tests that could bring the weighted
+upper bound down to the release threshold? Our comparisons hold the sampling
+order fixed when measuring the savings from asking this question before paying
+for the next test.
+
+\subsection{When further tests cannot help}
+
+The allocation problem has precedents in reliability demonstration.
+Altinel~\cite{altinel} studies the cost of component test plans under
+system-level acceptance requirements. Li and Luo~\cite{liluo} investigate
+minimum effort for stratified software reliability testing. A fixed test
+plan addresses how many observations to acquire before seeing the results.
+Our bound is recalculated after each observed prefix, allowing a large early
+failure count to change both the minimum effort and the decision to continue.
+Curtailed sampling plans permit an early
+decision once the remaining inspections cannot change the outcome of a
+specified plan~\cite{kundu}. For example, a candidate that still needs five
+successful tests when only four calls remain cannot qualify. With several
+actions, different prices and a weighted risk limit, the number of successes
+required from one action depends on what can be achieved elsewhere. Allowing
+every action to use the full remaining budget in a separate calculation can
+make all the individual targets look attainable even when their combined cost
+exceeds the budget.
+
+With fixed prices, each action has a list of options. For each number of
+additional calls we record their cost and the upper risk bound if all succeed.
+Selecting one entry per list has the structure of multiple-choice
+knapsack~\cite{mckp}. A dynamic program can check this condition at the current
+history. To stop an adaptive campaign on that basis we must also show that no
+sequence of outcomes can improve on the all-success bound for the same final
+call counts. This argument covers selectors that change their decisions after
+every observation. If the future test order is already fixed, one can check
+just the prefixes of that order. This restriction can detect futility earlier.
+It rules out reallocations that a different test selector might still make.
+
+\subsection{Which risk bound must be completed?}
+
+The choice of statistical evidence changes the cost of qualification. The
+binomial limits of Clopper and Pearson~\cite{cp} concern a fixed sample size. A
+campaign that repeatedly checks for release needs control across its inspection
+times. Confidence sequences provide such control under their sampling
+assumptions~\cite{howard}, and betting constructions give time-uniform bounds
+for bounded means~\cite{betting}. Simultaneous bounds for the actions imply a
+weighted upper bound and retain local information for inspection. They can
+incur a substantial cost when only one weighted mean matters.
+
+Karampatziakis et al.~\cite{offpolicy} use off-policy confidence sequences
+to gate software deployment. This prior work also provides a reason to
+evaluate an alternative that uses the same execution log for several traffic
+splits. Spertus et al.~\cite{stratified} test a global mean through a union of
+intersection hypotheses on stratum means. Hait~\cite{hait} compares direct
+sampling of a prespecified target with aggregation of local confidence
+sequences. In the Bernoulli setting, drawing one action per trial independently
+from the deployment mixture gives a binary observation whose mean is the target
+risk in that context. A single confidence sequence can then address the release
+requirement directly. Under this design the next draw may select an expensive
+action even when its risk is already well estimated. The direct comparison in
+our evaluation changes both the sampling scheme and the evidence rule. A cost
+lower bound for a certificate built from separate action bounds need not apply
+to this pooled certificate.
+
+\subsection{Competing uses of a test budget}
+
+Cost-aware best-arm identification allows random sampling
+costs~\cite{kanarios}, and resource-constrained identification allocates
+limited resources among competing alternatives~\cite{li}. Our service mixture
+is fixed before testing. The engineer may allocate extra tests to a cheaper
+action while keeping its deployment probability unchanged. When prices vary,
+the distinction between expected cost and a hard budget matters. A mean price
+alone cannot rule out a sequence of inexpensive calls.
+
+For a single request, our small-instance oracle knows the action risks and can
+weigh the probability of success against the price of further tests. The
+feasibility calculation requires no such knowledge. It can rule out success but
+may leave open a costly continuation with only a small chance of passing.
+
+At portfolio level, budgeted learning~\cite{guha} and stochastic knapsack with
+cancellation~\cite{gupta} study adaptive allocation across competing projects.
+Here a project earns its qualification benefit only when its evidence passes
+the specified rule. Eliminating a project that cannot qualify frees resources
+for other projects. Choosing between two projects that can still qualify
+requires information about their chances of success and the value of using
+those resources elsewhere. Our portfolio experiment holds the request order
+fixed across methods and measures the change in qualification yield when later
+requests can use the saved credits. Optimising the request order is a separate
+problem.

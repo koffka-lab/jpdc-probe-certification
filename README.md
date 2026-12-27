@@ -1,3 +1,13 @@
+# Software service qualification
+
+[Read the revised manuscript](jss/manuscript.pdf) · [Source and highlights](jss/) · [Reproduce the CPU experiments](jss/supplement/README.md)
+
+**When should testing stop? Cost-aware qualification of software service replacements** examines when a release team can end an investigation and transfer unused tests to another candidate. The new study distinguishes release rules that require separate action bounds from those allowing direct testing of one traffic mixture. It reports all methods, including those that outperform joint screening.
+
+The earlier study and its historical evidence remain below. References to the current manuscript in that material describe the December 2 version. The new study is in [jss/](jss/).
+
+---
+
 # Cost-Aware Certificate Completion for Distributed Services
 
 Koffka Khan, The University of the West Indies, St. Augustine. Current manuscript supplement, 2 December 2026. Earlier tagged releases remain available below.

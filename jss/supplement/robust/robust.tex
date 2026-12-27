@@ -1,0 +1,50 @@
+\subsection{Can several deployment mixtures share the same tests?}\label{sec:families}
+
+Direct testing led the single-target comparison. We therefore explored whether
+requiring decisions for several traffic splits would favour separate action
+bounds. In one context we drew 400 independent risk vectors for each
+$K\in\{2,3,5\}$. The four equally likely profiles were constant failure
+probabilities of $0.04$, $0.15$ or $0.25$, and a linear progression from
+$0.02$ to $0.32$. We tested the uniform mixture alone or $M\in\{K,2K,4K\}$
+mixtures formed by moving from uniform towards each action in $M/K$ equal
+steps ending at 70\% of the distance. Budgets were 480, 960 and 3,840 unit-cost
+calls, with checks every four calls. The risk limit was $0.20$.
+
+Independent tests divided the budget equally among mixtures, using either
+Jeffreys bounds or one-sided betting. A third test shared one stream across all
+mixtures. For independent uniform actions $A_t$ and failure indicators $Y_t$,
+$X_t=K w_{A_t}Y_t$ has conditional mean $w^\top p$ given the past.
+With $D=K\max_i w_i$, we averaged the products
+\[
+  \prod_{s\le t}\{1+\lambda(0.20-X_s)\},\qquad
+  \lambda\in\frac{\{0.05,0.20,0.40,0.60,0.80,0.95,0.995\}}{D-0.20}.
+\]
+Each product is nonnegative with conditional expected multiplier at most one
+under $w^\top p\ge 0.20$~\cite{betting}. The independent betting test uses
+$X_t=Y_t$ and $D=1$. To allow individual approvals, each direct test used
+error $0.05/M$, giving a betting boundary of $M/0.05$. The action method used
+round-robin batches and retained upper bounds at $0.05/K$. All methods stopped
+when no further approval was possible even with zero future failures, under
+their respective schedules.
+
+In all 18 settings with $M>K$, action bounds approved a larger fraction than
+either independent method and used more calls. Shared betting approved a
+larger fraction than action bounds in all 27 multi-target settings, using more
+calls in 18. For $K=5$, $M=20$ and 960 calls, independent Jeffreys, independent
+betting, shared betting and action bounds approved 4.94\%, 5.89\%, 40.16\%
+and 29.39\%, respectively. Their mean costs were 220, 216, 690 and 624 calls.
+Shared betting gained 10.78 percentage points over action bounds (paired
+95\% interval 9.16 to 12.39) at a cost of 65.58 additional calls.
+For an all-or-nothing release, a false family approval requires passing any
+one fixed unsafe target, so each direct test can use $0.05$. Shared betting
+again led action bounds in observed family approval in all 27 settings.
+Among the 27 multi-target settings, separate betting recorded a false
+individual approval in one of 400 blocks in each of six settings. Shared
+betting recorded a false family approval in one of 400 blocks in each of
+twelve settings. Removing those false family approvals left its observed
+family yield ahead of action bounds in all 27. The settings reuse blocks,
+so these counts cannot be added to estimate a probability. With a single
+uniform target the coupled betting methods also each had one false approval
+at every budget for five actions. The Jeffreys methods recorded none.
+These correlated, exploratory comparisons show why several known traffic
+splits alone provide little reason to require separate action bounds.

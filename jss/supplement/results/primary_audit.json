@@ -1,0 +1,36 @@
+{
+  "scope": "Cold start, 40 cheapest batches per request, 50% shared budget",
+  "calculation": "Seed replay, independent beta roots, full-spend enumeration, direct marginal search",
+  "comparison": "joint minus budget-aware marginal",
+  "unit": "qualifications per block of 12 requests",
+  "first_seed": 31415900,
+  "last_seed": 31416199,
+  "independent_blocks": 300,
+  "requests": 3600,
+  "max_absolute_parameter_difference": 5.551115123125783e-17,
+  "fields": [
+    "tokens_spent",
+    "batches_tested",
+    "qualified",
+    "token_allowance"
+  ],
+  "trace_values_checked": 28800,
+  "trace_discrepancies": 0,
+  "means": {
+    "budget": 4.1033333333333335,
+    "joint": 4.683333333333334
+  },
+  "mean_difference": 0.58,
+  "paired_sd": 0.7294108127655253,
+  "paired_student_95": [
+    0.4971254576883132,
+    0.6628745423116867
+  ],
+  "block_difference_counts": {
+    "0": 162,
+    "1": 109,
+    "2": 22,
+    "3": 7
+  },
+  "scope_limit": "Reuses PCG64 stream specification. Does not validate other arms, workloads or model assumptions."
+}

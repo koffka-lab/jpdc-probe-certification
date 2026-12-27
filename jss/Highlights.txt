@@ -1,0 +1,5 @@
+- A joint budget test detects when no allocation can qualify a replacement.
+- The gap between joint and marginal budgets grows with the action count.
+- Reusing saved tests yielded 174 extra qualifications in 300 simulated queues.
+- A fixed test order permits a simpler and more economical stopping rule.
+- Direct mixture testing led when a single aggregate risk bound sufficed.
