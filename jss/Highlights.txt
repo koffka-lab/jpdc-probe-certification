@@ -1,5 +1,5 @@
 - A joint budget check identifies when no remaining allocation can qualify.
 - Switching after a required pooled pass minimises calls on successful paths.
-- Tight shared budgets reversed the benefit of switching in SQL queues.
+- At a tight SQL budget, hiding future routes reversed the policy ranking.
 - Interleaving saved 219 calls per WebP queue at the main budget.
 - Persistent errors and stale records led to unsafe approvals.

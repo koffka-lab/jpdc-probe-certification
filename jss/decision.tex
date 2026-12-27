@@ -68,21 +68,35 @@ four alternatives target the largest unresolved upper bound after
 each call. Ties use the first endpoint. Prices measure a second cost
 of actual work. All policies face the same hard limit on billed calls.
 
-The controller commits to routing before seeing the next label. Hence
-a routed observation retains the prespecified mixture law even when
-targeted calls intervene. Those calls update only the local tests.
-The futility check may inspect future labels solely to censor an
-otherwise fixed policy. At a batch boundary any feasible continuation
+\paragraph{Who can see the route?}
+Consider a test harness that draws the routing sequence in advance.
+The allocator chooses a routed or targeted batch from the observed
+history. A separate module counts future labels and may veto the
+batch. A veto ends the investigation. Otherwise the harness must
+execute the chosen action, revealing each label only when it consumes
+that routed call. It cannot retry the check or discard a label.
+Targeted calls update only local tests and leave the route untouched.
+
+Without the veto each routed draw retains the mixture law, even
+when targeted calls intervene. Conditioning on permission to continue
+can change that law. Validity follows because every inspected prefix
+also occurs in the uncensored procedure on the same sequences.
+Coverage averages over the original random route and applies to
+one prespecified policy and proposal. Selecting among five policies on
+the same data or protecting a whole queue requires separate accounting.
+
+At a batch boundary any feasible continuation
 needs at least $s$ routed calls and at least $d_i$ calls on endpoint $i$.
 Given $t\ge s$ routed calls its total length is at least
 $t+\sum_i(d_i-X_i(t))_+$, nondecreasing in $t$. Thus
 \eqref{eq:hybrid} remains a safe lower bound with interleaving. A
 prescribed pilot can require more calls. Direct uses the stronger
-fixed-order check. Since censoring can only suppress later tests,
-the anytime coverage event for each uncensored policy suffices. The
-guarantee is per proposal and policy, averaged over random routing.
-It does not control selection among all five policies on the same
-observations or simultaneous error across the queue.
+fixed-order check. In a live stream with no advance labels, stop
+if the balance is below $\max\{s,\sum_i d_i\}$. A routed call can
+also supply local evidence. For example, with 32 calls left, $s=32$
+and eight calls still needed on C alone, the test permits continuation.
+If a known route contains only three C labels in those 32 calls,
+qualification is already impossible.
 
 \begin{table}[tbp]\centering\small
 \caption{Means per 16 proposals at 6,144 billed calls. $Q$ counts
@@ -115,7 +129,7 @@ are pointwise across policies and budgets. An independent Python
 implementation checked the decisions, calls and charges for all
 122,880 proposal records, including unstarted proposals.
 
-On SQL, switching gained 268 eligible approvals and displaced 70 direct
+With presampled routes on SQL, switching gained 268 eligible approvals and displaced 70 direct
 approvals across the main queues (Table~\ref{tab:budgets}). This is a
 mean gain of 0.773 per queue, interval $[0.653,0.894]$. Theorem~\ref{th:switch}
 protects a candidate given the same allowance. Later proposals can
@@ -129,7 +143,7 @@ on SQL and from 4.238 to 2.922 on WebP.
 \begin{figure}[tbp]\centering
 \includegraphics[width=\linewidth]{figures/decision.pdf}
 \caption{Paired changes in eligible approvals per queue. Whiskers show
-pointwise 95\% intervals. Values above zero favour the first policy in
+pointwise 95\% intervals for presampled routes. Values above zero favour the first policy in
 each comparison. The SQL reversal occurs when earlier investigations
 consume credits that later releases need.}\label{fig:budgets}
 \end{figure}
@@ -195,8 +209,24 @@ proposals per method. It had risk 26.73\% on C. The experiment
 therefore also includes an actual false qualification under independent
 sampling.
 
+\paragraph{What changes without advance labels?}
+In an exploratory replay we hid all future labels from the veto,
+keeping requests, outcomes and routes fixed. With each proposal's
+original allowance, all 122,880 decisions were unchanged, but 20,558
+unsuccessful SQL and 31,028 unsuccessful WebP investigations cost more.
+We then recomputed each remaining balance. At 3,072 SQL calls,
+switching gained 1.215 true approvals per queue $[1.102,1.327]$,
+reversing the comparison with known routes. At 6,144, direct fell
+from 6.031 to 4.340 approvals and switching from 6.805 to 6.570.
+Switching now saved 31 billed calls on SQL and 356 on WebP relative
+to direct. Direct loses more opportunities to abandon failures when
+it cannot count the rare labels left. The main estimates therefore
+apply to scheduled testing. The replay assumes independent draws and
+does not measure live traffic.
+
 \subsection{When is an additional approval worth buying?}
-For benefit $V$ in billed-call units per true approval we report
+For the scheduled queues, let $V$ be the value of a true approval in
+billed-call units. We report
 $VQ-C$. A false approval earns no credit. This calculation excludes
 incident damages, deployment expense and the option of declining all
 tests. On the main SQL queues, the cost per true approval rose from
@@ -212,6 +242,15 @@ $[54,497]$. Both WebP net levels remained negative at that value
 prefer the fallback at those estimates. Inverting the paired $t$ interval
 for $V\Delta Q-\Delta C$ gives exploratory break-even estimates of
 1,600 (1,372 to 1,911) on SQL and 1,291 (1,154 to 1,455) on WebP.
-These estimates compare two policies at the same budget. A real
-deployment should value a particular approval, account for the cost
-of an erroneous one and compare every available policy.
+
+\paragraph{Prepaid capacity.}
+With scheduled routes, the SQL switch gains $(268-70)/256$
+true approvals per queue. At 1,500 units each, the extra benefit
+is 1,160.16 units. The 70 displaced approvals already enter this calculation.
+Metering each billed call at one unit costs an extra 1,237.75, leaving
+a net change of $-77.59$. If a team prepays all 6,144 slots
+and unused credits expire after the queue, the invoice is
+unchanged and the gain is 1,160.16. If a leftover credit can instead
+fund outside work worth half a unit, the gain falls to 541.28.
+These scenarios assume equal overheads and hold the queue decisions
+fixed. A transferable credit has value even when no cash is refunded.

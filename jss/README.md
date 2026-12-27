@@ -8,7 +8,9 @@ This research article was prepared for consideration by the *Journal of Systems 
 
 ## Should a team redirect tests?
 
-For a common budget of 3,072 billed calls per 16 SQL proposals, switching lost 0.465 true approvals per queue on average. With 6,144 calls, it gained 0.773 at an incremental cost of about 1,600 calls per extra true approval. In the WebP study, interleaving saved 219 calls over switching at the main budget. Its small yield gain was sensitive to the mix of configurations. No tested schedule qualified any of 383 eligible WebP proposals near the limit.
+With presampled labels available to the stopping rule and a budget of 3,072 billed calls per 16 SQL proposals, switching lost 0.465 true approvals per queue on average. With 6,144 calls, it gained 0.773 at an incremental cost of about 1,600 calls per extra true approval. An exploratory replay without advance labels gave switching the lead at both budgets. At 3,072 it gained 1.215 approvals. The [routing and valuation checks](supplement/decision/README.md#route-and-price-checks) distinguish metered spending from prepaid capacity.
+
+In the WebP study, interleaving saved 219 calls over switching at the main budget. Its small yield gain was sensitive to the mix of configurations. No tested schedule qualified any of 383 eligible WebP proposals near the limit.
 
 [Five policies and shared budgets](supplement/decision/) · [Three WebP builds](supplement/decision/README_codec.md) · [Exact scheduling benchmark](supplement/flexible/) · [Dependence and drift](supplement/stress/)
 

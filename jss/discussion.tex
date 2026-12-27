@@ -17,9 +17,9 @@ Freeze the pooled pass. Redirect calls to unresolved endpoints. Pay for
 each started batch and check whether the remaining budget can still
 suffice before buying another.\\
 Targeting allowed from the outset &
-Include a pilot and interleaving in validation. Commit to routing
-before the next label is disclosed. Never add targeted outcomes to
-the raw pooled count.\\
+Choose the next batch before the cancellation check. Without
+advance labels, stop if the balance is below $\max\{s,\sum_i d_i\}$.
+Exclude targeted outcomes from the pool.\\
 Several candidates share a balance &
 Estimate the bill for failures and the value of displaced approvals.
 Protect individual allocations for contractual commitments. Compare
@@ -47,8 +47,8 @@ return capacity without reducing a cash charge.
 
 \paragraph{Allocation.}
 Changing which tests are run after a pooled pass produced the 129
-extra SQL approvals. If a team values an approval at 1,500 calls,
-the main SQL estimates give mean net values of 4,267 for direct,
+extra SQL approvals. At 1,500 units per approval, scheduled SQL queues
+with metered calls give mean net values of 4,267 for direct,
 4,189 for switching and 4,284 for interleaving. These small differences
 do not establish a reliable winner. When calls on C are expensive,
 the lower weighted workload of direct routing is relevant.
@@ -91,15 +91,15 @@ satisfy its evidence rule. After a mandatory routed prefix, redirecting
 tests at the first pooled pass minimises the calls needed for successful
 qualification. The same change can keep failed investigations alive and
 displace later releases. In our SQL queues the sign of the yield change
-depended on the shared budget. In the held-out codec study, earlier
+depended on both the shared budget and whether the stopping rule could
+inspect future routing labels. In the held-out codec study, earlier
 interleaving saved billed calls more consistently than it improved
-yield. No schedule resolved
-the eligible near-limit cases. The practical decision requires an
+yield. None of the five schedules resolved the eligible near-limit cases. The practical decision requires an
 explicit contract, a budget for the entire queue and a check that
 the evidence still describes the version being tested.
 
 \section*{Data and code availability}
-The \href{https://github.com/koffka-lab/jpdc-probe-certification/tree/main/jss}{public replication package} includes source code, simulation seeds, per-request results, CPU measurements, checks and instructions. The earlier three archives are linked with their exact hashes in the replication package. The package provides derived trip data and the provenance of 18 external benchmark files. The package identifies the four SQLite builds and three WebP binaries and includes the codec measurements and design record. The offline checks use recorded counters. Live remeasurement requires the corresponding libraries. No private production requests are required.
+The \href{https://github.com/koffka-lab/jpdc-probe-certification/tree/ea3b79a274b6fdcbec90618c139d0d3d7480a63b/jss/supplement}{versioned replication package}~\cite{replication} includes source code, simulation seeds, per-request results, CPU measurements, checks and instructions. The earlier three archives are linked with their exact hashes in the replication package. The package provides derived trip data and the provenance of 18 external benchmark files. The package identifies the four SQLite builds and three WebP binaries and includes the codec measurements and design record. The offline checks use recorded counters. Live remeasurement requires the corresponding libraries. No private production requests are required.
 \section*{Funding}
 This research received no external funding.
 \section*{Declaration of competing interest}

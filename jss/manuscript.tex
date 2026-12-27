@@ -20,12 +20,12 @@
 \vspace{6mm}
 {\raggedright\color{ink}\LARGE\bfseries When should testing stop? Cost-aware qualification of software service replacements\par}
 \vspace{4mm}
-\noindent\textbf{Koffka Khan}\\
-{\small Department of Computing and Information Technology, The University of the West Indies,\\ St.~Augustine, Trinidad and Tobago. \href{mailto:Koffka.Khan@uwi.edu}{Koffka.Khan@uwi.edu}\par}
+\noindent\textbf{Koffka Khan}\textsuperscript{a} \quad{\small Corresponding author}\\
+{\small\textsuperscript{a}Department of Computing and Information Technology, The University of the West Indies,\\ St.~Augustine, Trinidad and Tobago. \href{mailto:Koffka.Khan@uwi.edu}{Koffka.Khan@uwi.edu}\par}
 \vspace{4mm}
 \noindent\textbf{\color{teal}Abstract}\par
 \noindent
-When a replacement service passes an overall reliability check, a rarely used endpoint can still block release. We ask when a test team can stop, redirect tests or fund another candidate. For a weighted sum of separate risk bounds, we characterise the earliest point at which no affordable allocation can pass. When both overall and local checks are mandatory, we prove that switching to unresolved endpoints after the first overall pass minimises calls to successful completion for policies sharing that routed prefix. Earlier targeted tests can improve expected yield outside this class. We tested four SQLite builds and three WebP releases, and replayed two CPython transitions. With a separate 768-call allowance, switching preserved 776 direct SQL approvals and added 129. With a shared budget for 16 candidates, the result reversed. At 3,072 billed calls, switching lost 0.465 approvals per queue on average. At 6,144 calls it gained 0.773 but spent 1,600 calls per extra approval. In a prospectively specified WebP study, interleaving targeted and routed tests saved 219 billed calls per queue over switching at the main budget. Its small yield advantage was sensitive to the configuration mix. No schedule approved any of the 383 eligible proposals near the risk limit. Dependence and incompatible history can invalidate the statistical guarantee. The choice of release rule therefore depends on the evidence required, the cost of failed investigations and which other candidates compete for testing.
+A replacement service can pass an overall reliability check while a rarely used endpoint still blocks release. We ask when to stop testing, redirect calls or fund another candidate. For a weighted sum of separate risk bounds, we identify the earliest point at which no affordable allocation can pass. When both overall and local checks are mandatory, switching to unresolved endpoints at the first overall pass minimises calls to successful completion among policies sharing that routed prefix. Earlier targeting can improve expected yield outside this class. We tested four SQLite builds and three WebP releases and replayed two CPython transitions. At 768 calls per candidate, switching preserved 776 direct SQL approvals and added 129. Across 16-candidate queues with presampled routes available for cancellation, switching lost 0.465 approvals per queue at 3,072 billed calls. At 6,144 it gained 0.773 at a cost of 1,600 calls per extra approval. When future labels were hidden in an exploratory replay, switching gained 1.215 approvals at the tighter budget. In a prospective WebP study, interleaving saved 219 billed calls over switching at the main budget. No tested schedule approved any of 383 eligible near-limit proposals. Dependence and incompatible history can invalidate the statistical guarantee. Release decisions depend on the information available to stop unsuccessful tests and the value of unused capacity.
 \par\medskip
 \noindent\textbf{Keywords}\quad Software testing, service qualification, sequential inference, test budgets, early stopping, release decisions.
 
@@ -85,6 +85,9 @@ experiments, software measurements and complete cost comparisons.
 \input{references}
 \clearpage
 \appendix
+\counterwithin{table}{section}
+\counterwithin{figure}{section}
+\numberwithin{equation}{section}
 \input{additional}
 \input{evaluation}
 \input{costs}
