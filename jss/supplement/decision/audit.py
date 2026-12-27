@@ -61,10 +61,10 @@ def raw(n, f):
     return brentq(test, f/n, math.nextafter(1., 0.), xtol=1.e-15)
 
 
-def oracle(bits, route):
+def oracle(bits, route, scheduled=True):
     """Return a replay function shared by all budgets for one proposal."""
     tape = route.tolist()
-    counts = np.vstack(([0, 0, 0], np.cumsum(route[:, None] == np.arange(3), axis=0))).tolist()
+    counts = np.vstack(([0, 0, 0], np.cumsum(route[:, None] == np.arange(3), axis=0))).tolist() if scheduled else None
     cumulative = np.pad(np.cumsum(bits, axis=1), ((0, 0), (1, 0))).tolist()
     hit = [next((i for i, f in enumerate(row) if i >= LOCAL[f]), LIMIT+1)
            for row in cumulative]
@@ -91,9 +91,12 @@ def oracle(bits, route):
             prefix = 0 if passed else POOL[fails]-pooled
             if prefix > left:
                 break
-            end = left if method == 0 else prefix
-            supply = [b-a for a, b in zip(counts[used], counts[used+end])]
-            if sum(max(d, x) for d, x in zip(need, supply)) > left:
+            if scheduled:
+                end = left if method == 0 else prefix
+                supply = [b-a for a, b in zip(counts[used], counts[used+end])]
+                if sum(max(d, x) for d, x in zip(need, supply)) > left:
+                    break
+            elif sum(need)>left:  # the prefix comparison is already complete
                 break
 
             # While local gates remain unresolved, interleaving follows

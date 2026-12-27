@@ -5,7 +5,7 @@ Koffka Khan · The University of the West Indies, St. Augustine
 
 ## Main comparisons
 
-* [Shared budgets, matched policies and WebP](decision/README.md) contains the prospective design, 122,880 audited proposal records, layout omissions, policy comparisons, net values and a power calculation.
+* [Shared budgets, matched policies and WebP](decision/README.md) contains the prospective design, 122,880 audited proposal records, a second 122,880-record replay without future routing information, prepaid and metered examples, layout omissions, policy comparisons, net values and a power calculation.
 * [Targeting before a pooled pass](flexible/README.md) compares exact decisions on 40 two-endpoint designs and derives an exploratory counterexample.
 * [Reliability of the evidence](stress/README.md) measures simultaneous coverage, cost and unsafe qualifications in 16 known-risk scenarios.
 

@@ -85,6 +85,7 @@ with TemporaryDirectory() as tmp:
     cmd('stress/stress.py')
     cmd('decision/queues.py')
     cmd('decision/audit.py',*(() if args.quick else ('--all',)))
+    cmd('decision/practice.py',*(['--quick'] if args.quick else []))
     cmd('decision/robustness.py')
     cmd('decision/economics.py')
     cmd('decision/pairs.py')

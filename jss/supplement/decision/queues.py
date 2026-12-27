@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import t
 P=Path(__file__).resolve().parent
-sys.path.insert(0,str(P.parent/'releases'))
+sys.path.insert(1,str(P.parent/'releases'))
 from evaluate import population,indices
 METHODS=['direct','switch','pilot','interleave','price']
 BUDGETS=[3072,6144,12288]
