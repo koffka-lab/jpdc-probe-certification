@@ -1,0 +1,47 @@
+\subsection{An illustrative lifetime calculation}
+We explored the number of post-release calls needed to amortise validation using the same local measurements. For each configuration we charge the elapsed time of its selected validation calls. Retrieval adds a full reference scan on every test. This timing covers query execution and excludes ancillary scoring. We estimate the per-request saving $d$ over the reference by averaging paired differences between its time and the weighted candidate times on the last 1,024 inputs of each context. These indices are disjoint from every release replay. Contexts receive equal weight. The calculation assumes stable rates, accepts the permitted quality loss and ignores network time. It is a retrospective sensitivity check.
+
+If validation costs $T$ microseconds, start-up and controller charges sum to $F$, and $d>0$, then the smallest number of future calls needed to recover expenditure is $\lceil(T+F)/d\rceil$. At 1,536 calls and risk limit $.20$, both retrieval methods passed. The estimated saving was $459.51$ microseconds per call. Joint screening consumed $829.20$ milliseconds and direct stopping $573.50$ milliseconds. The break-even counts were 1,805 and 1,249 at $F=0$, rising to 1,827 and 1,270 at $F=10$ milliseconds. The telemetry candidate incurred an extra $326.64$ microseconds per request on this measure. A case for its deployment would need to value the frames saved. The script checks the two adjacent integers around each finite break-even point.
+
+\section{Cost, uncertainty and external evidence}\label{sec:econ}
+\subsection{Charging for renewal and controller time}
+Let $C$ be mean new test expenditure, $Y$ the mean number qualified, $V$ the expected incremental value per qualification over its useful lifetime, $H$ a separate controller charge and $R$ the cost of renewing the entire initial record. Suppose a fraction $\rho$ of that cost must be charged to make a complete compatible record available. Comparing warm ($w$) and cold ($c$) investigation at identical additional caps gives
+\begin{equation}\label{eq:renewal}
+ \rho^*=\frac{C_c-C_w+V(Y_w-Y_c)-(H_w-H_c)}{R}.
+\end{equation}
+Reuse has a positive mean net advantage precisely when $\rho<\rho^*$ for $R>0$. Values outside $[0,1]$ mean that the sign cannot switch in the interior. This is an accounting identity. If renewal competes for the same hard allowance, the allocations must also be recomputed.
+
+For joint screening with $b=40$ and full funding, $R=1,152$ tokens per queue, $C_c-C_w=528.43$ and $Y_w-Y_c=0.137$. At equal controller charges the threshold is 45.87\% when comparing expenditure alone and 51.80\% when each qualification is worth 500 tokens. At the latter value, charging half the renewal bill leaves a gain of 20.76 tokens and charging three quarters gives a loss of 267.24. Figure~\ref{fig:econ} also shows expenditure concentration. With no initial tests and full funding, the 95th percentile fell from 5,312 tokens for the budget-aware marginal rule to 4,480 for joint screening. The corresponding means of the most expensive 5\% fell from 5,502 to 4,623. With half funding the common cap compresses the tail. The corresponding tail means are 3,840 and 3,831 even though mean costs differ by 351.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=.99\linewidth]{figures/economics.pdf}
+\caption{Full funding at the 40-batch-equivalent cap. Left, net gain from one prior batch per action as the renewal fraction increases. Dots indicate break-even values at three assumed benefits. Right, the empirical upper tail of cold-start expenditure.}\label{fig:econ}
+\end{figure}
+
+We timed seven randomised sweeps of the 3,600 cold-start jobs at $b=40$ after warming the endpoint cache. Median elapsed time per job for the all-allowances calculation was 27.87 microseconds for uninterrupted testing, 86.20 for budget marginal, 86.16 for joint, 32.82 for order-specific and 29.88 for direct stopping. These times include the Python interface and filling a table of alternative allowances. They exclude generator and service time. Across sweeps the joint and marginal ranges overlapped. We cannot infer a timing ordering between them.
+
+A charge of $r$ tokens per microsecond changes each queue cost by $12r$ times its mean microseconds per job. For joint versus uninterrupted testing under full funding, identical approvals leave a saving of about 2,250 tokens and a timing penalty of about 699 microseconds. The break-even rate is about 3.22 tokens per microsecond using the medians. The sensitivity grid confirms the change of sign between one and ten. These are explicit conversion assumptions, with no market price attached.
+
+\subsection{Numerical reliability and a random-price check}
+Across 600 small states with two through six actions, exhaustive enumeration of 43,372 allocations agreed with the joint recurrence. The order of the zero-floor, budget-aware and joint lower bounds held in every state. For 16,272 interior endpoints the maximum absolute difference from a separately solved beta root was below $6\cdot10^{-15}$. A second implementation reproduced all 28,800 recorded fields of the two primary policies and an additional 28,800 fields for the two direct policies. Independent verification of the direct software replay recovered the approval and call counts for both direct policies on all 152 configurations. These checks exercise computation under the specified laws.
+
+We tested the price inequality separately on 20,000 paths of 200 steps. A call cost $1+4Z$ with Bernoulli parameter $.15$, $.45$ or $.80$. At step $t$ the low-price distribution was used if previous cumulative cost exceeded $3t$ and the high-price distribution if it was below $2t$. The middle price applied otherwise. We took $v_i(\lambda)=-\log\E[\exp(-\lambda X_i)]/\lambda$ with $\Lambda=\{.025,.05,.10,.20,.40\}$ and $\delta=.01$. At 200 steps the average lower bound on cumulative cost before minimising over allocations was 455.32, against 555.61 realised. The simultaneous inequality was crossed on 46 paths (0.23\%). This diagnostic tests the price process only. It provides no empirical coverage guarantee for arbitrary adaptive systems.
+
+\subsection{What earlier application records establish}
+Table~\ref{tab:legacy} summarises a separate application study. The earlier two-action study used a distinct controller with pooled stochastic prices. We reanalysed its stored ledgers on CPU separately from the new experiments. The check recomputed 88 paired simulation contrasts, 88 transport contrasts and 18 code-generation contrasts using the archived multiplicity adjustments. No new GPU generations or kernel transfers enter these results.
+
+\begin{table}[tbp]\centering\small
+\caption{Archived two-action comparisons. Savings are relative to the specified control. The simulation and network comparisons use the priced marginal rule. The GPU comparison uses its stronger budget-aware version.}\label{tab:legacy}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Endpoint and setting & Paired units & Saving\\\midrule
+New acquisition, constrained feasible simulation &160&22.56\%\\
+Expected lifecycle cost, complete simulation &640&0.016\%\\
+Acquisition time with renewal, four paths, allowance 96 &40&5.33\%\\
+Acquisition time with renewal, four paths, allowance 6,144 &40&$-0.28$\%\\
+Code-generation testing with renewal, 256 optional calls &16&1.66\%\\\bottomrule
+\end{tabularx}
+\end{table}
+
+None of the 160 constrained simulation requests led to a replacement. Across 640 contracts, the joint method retained all 320 reference replacements. The full simulation included 1,024 contexts and 3,200 workflow records. Deployment and existing evidence dominated its total expected cost. In the four-path Linux Multipath TCP test on virtual links sharing one host, both methods returned the fallback at the lower allowance and replaced on every block at the larger allowance. At the latter allowance the adjusted acquisition-time difference was $0.143$ seconds with interval $[-1.352,1.638]$.
+
+For GPU code generation the mean attributed cost fell from 416.40 to 409.48 seconds at risk cap $.35$. The paired difference was $-6.93$ seconds with adjusted interval $[-12.97,-0.89]$. Both policies made two replacements in 16 blocks and passed 382 of 512 validation requests. The saving missed the earlier protocol's thresholds of both 5\% and ten seconds. These were charges attributed to prefixes of a shared execution stream. An inference about independently timed production jobs would require a different study. The 194 reconstructed comparisons establish arithmetic agreement with the records, without validating every premise of the earlier design.

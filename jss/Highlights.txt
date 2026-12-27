@@ -1,5 +1,5 @@
-- Joint testing costs can exceed marginal estimates by a factor growing with K.
-- Redirecting calls after an aggregate pass preserves every direct approval.
-- Sixteen of 32 SQL configurations passed overall while failing locally.
-- Switching added 129 approvals in 2,048 paired replays at a 768-call cap.
-- The cost of failed investigations can reverse the ordering of mean bills.
+- A joint budget check identifies when no remaining allocation can qualify.
+- Switching after a required pooled pass minimises calls on successful paths.
+- Tight shared budgets reversed the benefit of switching in SQL queues.
+- Interleaving saved 219 calls per WebP queue at the main budget.
+- Persistent errors and stale records led to unsafe approvals.

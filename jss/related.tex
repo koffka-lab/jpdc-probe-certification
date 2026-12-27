@@ -58,7 +58,10 @@ local benefit per unit cost leaves a further question open. Is there any
 affordable allocation of the remaining tests that could bring the weighted
 upper bound down to the release threshold? Our comparisons hold the sampling
 order fixed when measuring the savings from asking this question before paying
-for the next test.
+for the next test. The price-sensitive comparator in
+Section~\ref{sec:decision} uses local deficits and a common evidence
+rule. It is a heuristic for this service model, without the transition
+model required by VERACITY.
 
 \subsection{When further tests cannot help}
 
@@ -125,7 +128,10 @@ When a team requires a pooled decision and local bounds simultaneously,
 it can reuse routed observations for both. The distinction between local
 and aggregate inference is already central to Hait~\cite{hait}, who also studies allocation rates. Our
 additional question concerns what happens after the pooled decision.
-We quantify the precise remaining test burden on each realised path
+Adaptive enrichment designs also redirect sampling after an interim
+analysis~\cite{wassmer}. Those designs may select which subpopulations
+to test. Here every local constraint remains mandatory, even after
+sampling changes. We quantify the precise remaining test burden on each realised path
 and give a stopping test while the time of that decision is still unknown.
 
 \subsection{Competing uses of a test budget}

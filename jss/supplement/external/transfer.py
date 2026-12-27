@@ -102,11 +102,12 @@ def run(y, a, occ, cap, mode, first, pooled):
             f[i] += bit
             step += 1
             u[i] = min(u[i], upper(n[i], f[i], A/K))
-            if routed:
+            if routed and not aggregate:
                 failures += bit
-            elif max(u) <= TAU:
+            # With a retained pool pass, either mode can finish mid-batch.
+            if aggregate and max(u) <= TAU:
                 break
-        if routed and upper(step, failures, A) <= EPS:
+        if routed and not aggregate and upper(step, failures, A) <= EPS:
             aggregate = True
     ok = int(aggregate and max(u) <= TAU)
     return ok, bill(step), step, *n
@@ -136,8 +137,8 @@ def sample(pop):
                     n = direct if m == 0 else switch
                     assert bool(z[0]) == (n <= cap) and z[1] <= cap and sum(z[3:]) == z[2]
                     if z[0]:
-                        assert z[1] == bill(n)
-                        assert np.array_equal(z[3:], occ[bill(n)] if m == 0 else np.maximum(occ[P],L))
+                        assert z[1] == H*math.ceil(n/H) and z[2] == n
+                        assert np.array_equal(z[3:], occ[n] if m == 0 else np.maximum(occ[P],L))
                     elif m == 0:
                         # A failed direct path stops at the first boundary when
                         # extending with successes to the full cap cannot suffice.

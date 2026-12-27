@@ -101,26 +101,14 @@ For a marginal trial balance $z L_\epsilon$ with $z>A$, all the other actions to
 
 The limit compares optimistic investigation costs. Actual runtime depends on the observed failures and the test order. For example, with five equally weighted unit-price actions, $\alpha=.05$ split equally and $\epsilon=.01$, the first possible budgets are 4,254 and 1,499 calls. The ratio is 2.84 against a limit of 2.78. The supplement checks 20 symmetric instances by verifying discrete convexity over the feasible count range and balancing integer counts by pairwise exchange.
 
-\subsection{Random prices}
-A lower bound on mean expenditure alone cannot justify a hard stop. Suppose that after the current history a predictable test type $I_t$ incurs nonnegative price $X_t$, and that conditional on the pre-test information $\mathcal F_{t-1}$,
-\[
- \E[e^{-\lambda X_t}\mid\mathcal F_{t-1}]
- \leq e^{-\lambda v_{I_t}(\lambda)}
-\]
-for each $\lambda$ in a finite positive set $\Lambda$ and fixed nonnegative price bounds $v_i$. For $0<\delta<1$ and a specified nonanticipating continuation, multiplying the factors $\exp\{\lambda(v_{I_t}(\lambda)-X_t)\}$ gives a nonnegative supermartingale. Ville's inequality and a union bound show that, except on a conditional event of probability at most $\delta$, \emph{every} passing prefix costs at least
-\begin{equation}\label{eq:price}
- \max\left(0,\ \max_{\lambda\in\Lambda}
- \left\{\sum_d J_d(v(\lambda))-\frac{\log(|\Lambda|/\delta)}{\lambda}\right\}\right).
-\end{equation}
-Here $J_d(v)$ is the infimum of~\eqref{eq:joint} at those real prices. Rounding prices down to a grid preserves a conservative lower bound. A rounded zero price requires separate treatment, for instance by giving its action the optimistic risk floor zero before running the positive-price recurrence. Repeated fresh applications from different start times need an error allocation across starts, such as $\delta_t=\delta/[(t+1)(t+2)]$ for $t\ge0$. The event controls the specified continuation, with a separate allowance for false qualification. It does not cover all unrealised policies simultaneously. The principal experiments use known prices.
-
 \section{When overall and local checks must both pass}\label{sec:local}
 \input{supplement/releases/spare}
 \input{supplement/releases/switch}
+\input{supplement/flexible/results}
 
 \section{From a single investigation to a queue}
 \subsection{Economic optimality and its limits}
-Return to deterministic prices. Take a remaining budget $b$, nonnegative incremental test costs, no reward for fallback and known gross benefit $V\geq0$ on approval. Past expenditure is sunk. If $J>b$, stopping is optimal for every law. If $J\geq V$, stopping is also weakly optimal. Indeed a successful path must pay at least $J$ and every unsuccessful path has nonpositive net payoff. At any unsuccessful state the net value of an optimal policy, allowing immediate abandonment, is therefore bounded above by $\ind\{J\le b\}(V-J)_+$ for finite $J$, and zero when $J=\infty$. The bound is sharp as a supremum over laws. When proceeding is profitable, follow a minimum-cost plan and let all fixed failure probabilities tend to zero through positive values. Any finite observed history remains possible and the conditional probability of a failure-free continuation tends to one. For a failure-free history, zero rates attain the bound. For any feasible continuation with expected net payoff $v$, the same expression minus $v$ bounds its regret. It can be loose when successes are unlikely. We use the resource-only rule in the main experiment and separately price the resulting decisions. A cost already sunk must be included when reporting lifetime returns even though it should not influence the incremental choice.
+Take a remaining budget $b$, nonnegative incremental test costs, no reward for fallback and known gross benefit $V\geq0$ on approval. Past expenditure is sunk. If $J>b$, stopping is optimal for every law. If $J\geq V$, stopping is also weakly optimal. Indeed a successful path must pay at least $J$ and every unsuccessful path has nonpositive net payoff. At any unsuccessful state the net value of an optimal policy, allowing immediate abandonment, is therefore bounded above by $\ind\{J\le b\}(V-J)_+$ for finite $J$, and zero when $J=\infty$. The bound is sharp as a supremum over laws. When proceeding is profitable, follow a minimum-cost plan and let all fixed failure probabilities tend to zero through positive values. Any finite observed history remains possible and the conditional probability of a failure-free continuation tends to one. For a failure-free history, zero rates attain the bound. For any feasible continuation with expected net payoff $v$, the same expression minus $v$ bounds its regret. It can be loose when successes are unlikely. We use the resource-only rule in the main experiment and separately price the resulting decisions. A cost already sunk must be included when reporting lifetime returns even though it should not influence the incremental choice.
 
 \subsection{When can a team guarantee that a later release is preserved?}
 Requests arrive in a fixed order. Let $R$ be the unspent shared credit and $B_j$ the individual ceiling. Give request $j$ an allowance $\min(R,B_j)$ and deduct only the cost incurred. All methods see the same indexed potential observations for a given action. A selector is \emph{prefix consistent} here if it follows the same sequence on the same observations until the next test no longer fits. In particular it does not change test order just because the allowance grows.
@@ -132,5 +120,3 @@ Suppose a reference runs without futility checks until acceptance or until its n
 Until the reference encounters a failed request whose shared balance was strictly below its ceiling, the screened system starts each request with at least the reference balance. A reference acceptance is reached on the identical prefix at identical cost. A failed request funded up to its ceiling has the same allowance in both systems and screening can only save tests. At the first failure with a binding shared balance, the reference leaves less than $q$ available because its next test is unaffordable. Thereafter it can only obtain immediate acceptances, which the screened version also checks first. If there is no such failure, the induction continues to the end.
 \end{proof}
 The condition holds in the cold-start simulation because the cheapest possible approval requires 80, 160 or 256 tokens for two, three or five actions, and a batch costs at most 48. A screened comparator can leave a substantial balance even on failure. The proof then breaks down. Section~\ref{sec:port} gives a measured reversal.
-
-\input{supplement/oracle/oracle}

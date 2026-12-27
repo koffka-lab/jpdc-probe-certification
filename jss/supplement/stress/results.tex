@@ -1,0 +1,56 @@
+\subsection{How fragile is the evidence to changing risks?}\label{sec:stress}
+We simulated 4,096 paired tests per law under 16 specified laws, with
+weights $(.6,.3,.1)$, limits $.15$ overall and $.25$ locally and
+768 new calls. Both policies check local evidence after each call and
+freeze the pool at its first pass on the 16-call grid. They use error
+$.025$ for the pool and $.025/3$ per endpoint. We count a coverage
+failure if any retained bound ever falls below its marginal risk through
+stopping. These risks describe a random call under the specified law.
+They can differ from the next call's risk given the observed history.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Known-risk simulations. Each pair gives direct then switched
+results. Coverage is simultaneous across all four bounds (\%).
+Approvals are counts out of 4,096. Asterisks indicate unsafe laws, so
+every approval in those rows is erroneous. Bills include unsuccessful tests.}
+\label{tab:stress}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Law & Coverage & Approvals & Mean bill (calls)\\
+\midrule
+Independent, mean $.149$ & 99.46 / 99.44 & 0 / 4 & 336.7 / 515.2\\
+Independent, mean $.151^*$ & 99.44 / 99.32 & 0 / 0 & 311.7 / 504.9\\
+Independent, $p_C=.249$ & 99.93 / 99.90 & 6 / 9 & 278.1 / 606.6\\
+Independent, $p_C=.251^*$ & 99.85 / 99.80 & 6 / 8 & 275.2 / 601.6\\
+Persistent, $p_C=.251^*$ & 49.41 / 32.47 & 1960 / 2698 & 255.3 / 306.8\\
+Incident marginals, independent$^*$ & 99.44 / 99.37 & 0 / 0 & 255.5 / 458.8\\
+Common incidents$^*$ & 42.31 / 34.59 & 27 / 605 & 271.1 / 461.8\\
+Obsolete evidence$^*$ & 0 / 0 & 1442 / 1442 & 196.2 / 308.0\\
+Reset on the same new version$^*$ & 99.02 / 98.95 & 0 / 0 & 217.2 / 373.6\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Independent tests rarely approved even safe profiles near either limit
+(Table~\ref{tab:stress}). At $(.03,.05,.251)$, copying each endpoint's
+last outcome with probability $.90$ and otherwise redrawing from its
+stationary law raised the switched unsafe approval rate from $0.20\%$
+to $65.87\%$ (pointwise exact 95\% interval $64.39$--$67.32\%$).
+The endpoint sequences still match between policies, so the pathwise
+ordering survives this loss of coverage.
+
+A common incident instead forced failure at all endpoints, with
+stationary probability $.12$ and state copying probability $.95$
+per global call. Outside incidents the rates were $(.03,.05,.17)$.
+Switching gained 586 approvals and lost eight. The same endpoint's
+$k$th test can occur at different incident states, violating the common
+sequence premise of Theorem~\ref{th:switch}.
+
+Carrying 256 observations from $(.01,.02,.03)$ into a release with
+risks $(.18,.21,.32)$ produced 1,442 erroneous approvals
+per policy, of which 1,108 required no new calls. Resetting eliminated unsafe approvals on the same
+new streams (upper endpoint of the two-sided 95\% interval, $0.09\%$).
+Discard obsolete evidence at a version change. Reset alone gives no
+protection against ongoing dependence. These constructed laws illustrate
+failure mechanisms and do not estimate their prevalence in deployments.

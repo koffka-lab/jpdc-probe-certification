@@ -1,0 +1,74 @@
+\subsection{What does the routing restriction cost?}\label{sec:flexible}
+
+We solved a two-endpoint control problem with known failure probabilities
+$p_A,p_B$. Both controllers can abandon, and both may direct tests after
+the pool passes. Only the flexible controller may target either endpoint
+before that pass. Choosing the pool commits the controller to a fresh
+random label with probabilities $(w_A,1-w_A)$. Every observation advances
+its local test. Only routed observations advance the pool. Conditional on
+the past, the next routed failure probability is still $w_Ap_A+(1-w_A)p_B$.
+Hence predictable interleaving preserves the three time-uniform tests.
+
+The state $s$ records counts and failures for each unpassed test and
+absorbing flags for passes. With $r$ calls left and reward 100, the net
+value on an unfinished state is
+\[
+ V_r(s)=\max\{0,\max_a[-1+\textstyle\sum_{s'}K_a(s,s')V_{r-1}(s')]\}.
+\]
+Here $K_a$ draws a Bernoulli outcome for a target or a label and its
+outcome for a routed call. Completed states earn 100 even at expiry.
+Unfinished states earn zero at expiry. Removing the charge and setting
+reward to one gives maximum qualification probability. We checked both
+solutions by exact forward propagation. The controller cannot see future
+routing labels. Unlike the queue calculation in Section~\ref{sec:decision},
+each call is charged separately, and any qualification earns the reward,
+even in the two ineligible laws. This benchmark measures the value of
+obtaining evidence under an assumed law.
+
+We conditioned on 32 routed successes, 16 per endpoint. The error bound
+applies over the full experiment including this history. It need not
+hold conditional on that record. We used limits $(.15,.25,.25)$,
+errors $(.025,.0125,.0125)$, pool spacing $h=1,16$, additional caps
+$16,20,26,28$ and five $(w_A,p_A,p_B)$ triples
+$(.5,.05,.10)$, $(.75,.01,.20)$, $(.75,.02,.30)$, $(.5,.15,.15)$,
+$(.25,.02,.20)$. Switching attained maximum qualification in all 40
+cells. Flexibility increased optimal expected net value in 24, by up
+to 2.524 units. The largest increase came from an ineligible law.
+Among the three eligible laws (first, second and fourth) flexibility
+improved net value in 12 of 24 cells, by up to 2.089 units. Table~\ref{tab:flexible} shows how early screening of
+a riskier endpoint can save work while sacrificing approvals.
+
+\begin{table}[htbp]\centering\small
+\caption{Second law, $h=16$, 20 further calls. $Q$ denotes qualification
+probability and $C$ mean additional calls. A pilot tests B once first.
+Alternation starts with B and inserts a B test between routed calls while
+B remains unresolved. Both switch after the pool passes.}
+\label{tab:flexible}
+\begin{tabular}{lrrr}\toprule
+Policy & $Q$ & $C$ & $100Q-C$\\\midrule
+Direct & .03938 & 11.124 & $-7.187$\\
+Switch & .14880 & 11.172 & 3.708\\
+Pilot & .14601 & 9.803 & 4.798\\
+Alternate & .00507 & 5.357 & $-4.850$\\
+Prefix, maximum $Q$ & .14880 & 11.172 & 3.708\\
+Flexible, maximum $Q$ & .14880 & 11.041 & 3.839\\
+Prefix, maximum net & .14704 & 10.938 & 3.766\\
+Flexible, maximum net & .13903 & 8.636 & 5.267\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{A strict gap in qualification probability.}
+A separate, post hoc search placed A one success from passing.
+After 37 routed successes (22 A, 15 B), take $h=1$, $w_A=.5$,
+$(p_A,p_B)=(.02,.01)$ and 22 remaining calls. One A test followed
+by routing and switching raises qualification from the best prefix
+value .974798 to .976130, attaining the flexible optimum. Mean calls
+rise from 9.934 to 10.513. A failed pilot leaves the pooled count
+unchanged, so one further routed success can still establish the
+overall bound. This also gives a strict increase from empty histories
+at cap 59. Follow the prefix switch except on this event at call 37,
+before any possible pooled pass. Its probability is
+$\binom{37}{22}2^{-37}(.98)^{22}(.99)^{15}=.037572$ (rounded).
+Using the pilot only then increases unconditional qualification by
+$0.00005005$ above the prefix optimum. This small gain establishes
+existence. It does not justify routine pretesting.

@@ -11,7 +11,9 @@ ap.add_argument('--out',type=Path,help='new, non-existing folder outside this st
 ap.add_argument('--quick',action='store_true',help='verify saved blocks instead of rerunning all generators')
 ap.add_argument('--libraries',nargs=4,type=Path,help='optional original SQLite 3.36.0, 3.46.1, 3.47.2 and 3.51.2 libraries in that order')
 ap.add_argument('--cpython-raw',type=Path,help='optional directory of 18 pinned upstream JSON files')
+ap.add_argument('--webp',nargs='*',type=Path,help='remeasure WebP using default locations or the three specified libraries in version order')
 args=ap.parse_args()
+if args.webp is not None and len(args.webp) not in (0,3):ap.error('--webp expects zero or three paths')
 env=os.environ.copy()
 env.update(OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1',PYTHONDONTWRITEBYTECODE='1')
 def check(ok,where):
@@ -74,6 +76,24 @@ with TemporaryDirectory() as tmp:
                  'risk.csv','time_summary.csv','switch_summary.csv','switch_contrasts.csv','switch_layouts.csv',
                  'switch_time.csv','paths.csv','case_mix.csv']:
         compare('releases/'+name)
+    if args.webp is not None:
+        cmd('decision/measure.py','--check',*(['--libraries',*[p.resolve() for p in args.webp]] if args.webp else []))
+    cmd('decision/audit_codec.py')
+    cmd('decision/sensitivity.py','--check')
+    cmd('flexible/study.py','--check')
+    cmd('flexible/witness.py','--check')
+    cmd('stress/stress.py')
+    cmd('decision/queues.py')
+    cmd('decision/audit.py',*(() if args.quick else ('--all',)))
+    cmd('decision/robustness.py')
+    cmd('decision/economics.py')
+    cmd('decision/pairs.py')
+    cmd('decision/power.py')
+    compare('decision/pairwise.csv')
+    compare('decision/power.csv')
+    for name in ('sql.npz','webp.npz','sql_summary.csv','webp_summary.csv','sql_paired.csv','webp_paired.csv',
+                 'robustness.npz','robustness.csv','incremental.csv','boundary.csv'):
+        compare('decision/'+name)
     cmd('cases/verify.py',*(() if args.quick else ('--replay',)))
     if not args.quick:
         for name in ('results','oracle/oracle.csv','robust/blocks.npz','robust/summary.csv','robust/differences.csv'):

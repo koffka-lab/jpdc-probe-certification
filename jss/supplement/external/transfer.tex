@@ -8,11 +8,15 @@ pairs. The thresholds were 0.15 overall and 0.25 locally, with error shares
 0.025 and $0.025/6$ per configuration, respectively. Both populations meet
 both criteria. This replay measures qualification effort conditional on the
 recorded labels. It includes no unsafe candidate and no new interpreter runs.
+Both policies check the pool every 16 calls until it passes, check local
+bounds after each call and stop immediately upon joint approval. Each
+started batch costs 16 calls, even if the last lookups are unused.
 
 With 768 calls available, switching qualified all 256 blocks for each
 transition. Continued direct routing qualified 255 for 3.13.0 to 3.13.1
 and 224 for 3.13.1 to 3.13.2. Mean billed calls fell from 383.06 to 230.81
-and from 480.81 to 260.50, respectively. The switch cost less in every
+and from 480.81 to 260.50, respectively. Mean executed lookups fell from
+376.24 to 223.75 and from 474.67 to 253.10. The switch cost less in every
 paired block at this allowance. At 384 calls, switching still qualified
 all blocks while direct routing qualified 151 and 89. On the second transition
 the switch cost slightly more on average (260.50 against 259.69).
@@ -25,7 +29,7 @@ An exhaustive census could determine these empirical risks exactly.
 The replay charges repeated draws to match the independent sampling
 model. In a separate cache calculation we held decisions and call caps
 fixed and charged only the first visit to each configuration--workload
-pair. At 768 calls the mean distinct pairs fell from 277.02 to 182.21
-and from 321.82 to 196.70, with fewer in every paired block. This
+pair. At 768 calls the mean distinct pairs fell from 273.30 to 182.21
+and from 318.88 to 196.70, with fewer in every paired block. This
 repricing does not simulate sampling without replacement and gives
 no estimate of time saved in live benchmarking.

@@ -1,0 +1,217 @@
+\FloatBarrier
+\section{Which policy earns more approvals from the same budget?}\label{sec:decision}
+We recorded the
+\href{https://github.com/koffka-lab/jpdc-probe-certification/blob/27f013deea264f6113a69b4f3b2c902895a279a4/jss/supplement/decision/PLAN.md}{workload, policies, budgets and comparisons}
+before measuring the codec or simulating these queues. The SQL and
+interpreter results were already known. This sequence lets us test the
+same decision on a different application with previously unseen outcomes.
+The design record fixes the analysis choices described there, without
+external registration or a frozen implementation.
+
+\subsection{A held-out software release study}
+We tested a thumbnail service using three independently distributed
+libwebp versions (0.6.1, 1.5.0 and 1.6.0). The service returns RGB
+images at 16, 32 or 64 pixels per side, with the SQL traffic weights
+and risk limits. Each endpoint independently uses quality 25, 40, 50
+or 65, giving 64 configurations per build. We used the 1,797
+eight-by-eight digit images in the scikit-learn copy of the UCI
+test set~\cite{digits,skdigits}. The client scales intensities to
+integers in $[0,255]$, repeats pixels and copies the channel three
+times. It measures the sum of squared differences over all channels
+and pixels after encoding and decoding on the same build~\cite{webp}.
+
+For the first 600 inputs on version 1.5.0 at quality 40, the respective
+90th, 82nd and 77th percentiles were 24,340, 210,225 and 35,174.
+We chose the percentiles to exercise uneven risks close to the
+contract. They have no perceptual interpretation. We froze the limits
+before measuring the remaining 1,197 inputs. A codec error or a strict
+excess counts as failure. The CPU run evaluated $3\times4\times3
+\times1,197=43,092$ distinct build--quality--endpoint--input combinations
+and reused the scores across configurations. A second execution reproduced
+all scores. All observed failures were distortion violations.
+
+Of 192 configurations, 72 met the contract. The aggregate limit excluded
+90. The three local limits excluded 48, 48 and 64, with overlap. A
+further 30 passed the aggregate but failed locally. For the nine
+triples with A and B quality at least 40 and C quality 40, C's risk
+fell from $320/1,197$ (26.73\%) on 0.6.1 to $298/1,197$ (24.90\%)
+on 1.5.0. All nine became eligible. This change accounts for the
+increase from 18 to 27 eligible configurations per build. The last two
+builds produced identical scores. There were 96 distinct vectors of
+failure indicators, of which 30 were eligible. Version labels and
+configuration counts cannot be treated as independent replications.
+
+\subsection{Common budgets and alternative schedules}
+We generated 256 independent queues of 16 proposals per application,
+using two random permutations of the eight SQL layouts per queue and
+independent uniform draws from the 192 WebP configurations. The policies
+share each proposal's three independent streams of input indices, drawn
+uniformly with replacement, and its independent sequence of routing
+labels. A proposal receives the smaller of 768 and the unspent balance.
+We rerun the stopping rule at that allowance. Unspent credit remains
+available to later proposals, which retain their original order.
+We use 6,144 billed calls per queue as the primary budget and 3,072 and
+12,288 for sensitivity. Each begun batch costs 16 calls, with the last
+batch ending on the first joint pass.
+
+All five policies require the same four bounds at the same error levels
+and inspection times as the per-call comparison in
+Section~\ref{sec:sqldirect}. \emph{Direct} follows the route throughout.
+\emph{Switch} follows it to the first pooled pass. \emph{Pilot} first
+tests one batch each of A, B and C, in that order. \emph{Interleave}
+inserts one targeted batch after each two routed batches while both
+pooled and local work remain, choosing the largest unresolved upper
+bound. \emph{Price} does the same using the largest local deficit
+$d_i/c_i$ at assumed prices $(1,2,4)$. Targeted batches before a pooled
+pass keep their chosen endpoint for all 16 calls. After that pass all
+four alternatives target the largest unresolved upper bound after
+each call. Ties use the first endpoint. Prices measure a second cost
+of actual work. All policies face the same hard limit on billed calls.
+
+The controller commits to routing before seeing the next label. Hence
+a routed observation retains the prespecified mixture law even when
+targeted calls intervene. Those calls update only the local tests.
+The futility check may inspect future labels solely to censor an
+otherwise fixed policy. At a batch boundary any feasible continuation
+needs at least $s$ routed calls and at least $d_i$ calls on endpoint $i$.
+Given $t\ge s$ routed calls its total length is at least
+$t+\sum_i(d_i-X_i(t))_+$, nondecreasing in $t$. Thus
+\eqref{eq:hybrid} remains a safe lower bound with interleaving. A
+prescribed pilot can require more calls. Direct uses the stronger
+fixed-order check. Since censoring can only suppress later tests,
+the anytime coverage event for each uncensored policy suffices. The
+guarantee is per proposal and policy, averaged over random routing.
+It does not control selection among all five policies on the same
+observations or simultaneous error across the queue.
+
+\begin{table}[tbp]\centering\small
+\caption{Means per 16 proposals at 6,144 billed calls. $Q$ counts
+eligible approvals, $G$ and $L$ count approvals gained and lost
+against direct on the same proposals. $F$ counts started investigations
+ending without approval, $C_F$ their charges. $C$ includes all charges.
+$W$ is price-weighted executed work. Values are rounded.}\label{tab:budgets}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Policy & $Q$ & $G$ & $L$ & $F$ & $C_F$ & $C$ & $W$\\\midrule
+\multicolumn{8}{@{}l}{\emph{SQLite}}\\
+Direct &6.031&0&0&9.97&2,637&4,780&7,584\\
+Switch &6.805&1.047&.273&8.97&4,257&6,018&11,747\\
+Pilot &6.504&.957&.484&9.11&4,239&6,058&11,816\\
+Interleave &6.758&1.102&.375&9.22&4,095&5,853&13,166\\
+Price &6.613&1.062&.480&9.24&4,233&5,985&12,599\\\midrule
+\multicolumn{8}{@{}l}{\emph{WebP}}\\
+Direct &1.613&0&0&14.39&3,039&3,593&5,737\\
+Switch &2.930&1.352&.035&13.00&4,391&5,292&11,586\\
+Pilot &2.918&1.340&.035&13.01&4,507&5,461&12,003\\
+Interleave &2.984&1.387&.016&12.99&4,123&5,073&12,057\\
+Price &2.918&1.328&.023&13.04&4,267&5,190&11,699\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Approvals gained and displaced}
+We estimated differences from 256 paired queue means, with descriptive
+two-sided 95\% Student intervals. The queue is the independent unit.
+Intervals quantify sampling variation under these input laws. They
+are pointwise across policies and budgets. An independent Python
+implementation checked the decisions, calls and charges for all
+122,880 proposal records, including unstarted proposals.
+
+On SQL, switching gained 268 eligible approvals and displaced 70 direct
+approvals across the main queues (Table~\ref{tab:budgets}). This is a
+mean gain of 0.773 per queue, interval $[0.653,0.894]$. Theorem~\ref{th:switch}
+protects a candidate given the same allowance. Later proposals can
+receive smaller allowances. Under the tight budget the switch spent
+56.75 more calls and \emph{lost} 0.465 approvals per queue on average,
+interval $[-0.605,-0.324]$ (Figure~\ref{fig:budgets}). With full
+funding it gained 1.125 and displaced none. The number of eligible
+candidates missed at the main budget fell from 1.969 to 1.195 per queue
+on SQL and from 4.238 to 2.922 on WebP.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{figures/decision.pdf}
+\caption{Paired changes in eligible approvals per queue. Whiskers show
+pointwise 95\% intervals. Values above zero favour the first policy in
+each comparison. The SQL reversal occurs when earlier investigations
+consume credits that later releases need.}\label{fig:budgets}
+\end{figure}
+
+On WebP the switch gained 1.316 approvals per queue at the primary
+budget, interval $[1.185,1.448]$. Interleaving improved on switching by
+0.055 $[0.014,0.095]$ and reduced charges by 219 $[193,245]$ calls.
+On SQL the analogous yield difference was $-0.047$ $[-0.151,0.058]$
+with 165 fewer calls. Pricing actual endpoint work changes this comparison.
+Interleaving increased $W$ on both applications. The price heuristic
+reduced $W$ relative to interleaving, yet switching still had smaller
+$W$. Maximising the optimistic deficit per unit price gives no
+optimality guarantee.
+
+The 14 extra WebP approvals from interleaving arose across 21 queues
+with gains and seven with losses. The remaining 228 tied. As a
+post hoc check, we used Bonferroni intervals across the ten pairs
+of methods in both applications at the main budget, separately for
+yield and charges. The yield interval for interleaving against
+switching widened to $[-0.008,0.117]$. Its saving remained positive
+(178 to 260 calls). The corresponding adjusted yield intervals for
+switching against direct were $[0.587,0.960]$ on SQL and
+$[1.112,1.520]$ on WebP.
+
+\paragraph{Which releases benefit?}
+Define the signed excess as the maximum of the aggregate excess and
+the three local excesses. Twenty-seven WebP configurations were within
+$.025$ of zero, including 18 eligible ones. The primary queues
+contained 383 such eligible proposals. No policy approved any. The
+switch spent 224,384 calls on them against 107,008 for direct. Every
+gain came from the other eligible cases. None of the five policies
+approved an ineligible proposal on the planned queues at any budget.
+
+An exploratory power calculation explains the near-limit result.
+Every eligible near case had $p_C=298/1,197$. Let $L_i$ be the
+first local passage on the complete stream as in
+Theorem~\ref{th:switch}. Any schedule with these tests and at most
+$b$ calls satisfies
+\[
+  \Pr(\text{qualification})\leq
+  \Pr\left(\sum_i L_i\le b\right)\leq \Pr(L_C\le b).
+\]
+Starting with unit mass at zero failures, propagate surviving mass
+from $f$ to $f$ and $f+1$ with probabilities $1-p_i$ and $p_i$ at each
+step. Absorb mass on the first passage of~\eqref{eq:mix} below or
+at the local ceiling. Convolution of the independent first-passage
+distributions gives the middle term. At 768 calls it ranges from
+0.065\% to 0.228\% over the 18 eligible near configurations. Even
+testing only C gives it a 0.229\% chance of passing. Changing the
+allocation alone cannot provide high power at this budget.
+
+As an exploratory check we repeated the primary comparison on fresh
+queues, giving the 96 distinct profiles equal probability. The gain
+from switching was 1.184 $[1.055,1.313]$. Holding qualities and draws
+fixed across separate build panels gave gains of 1.273 on 0.6.1
+and 1.293 on each newer build. The interleaving advantage over
+switching in eligible approvals changed to $-0.016$ with equal
+profile weights, zero on 0.6.1 and $0.008$ on each newer build.
+Mean savings persisted at 196, 258 and 235 billed calls, respectively.
+All five methods approved the same
+ineligible 0.6.1 proposal, qualities $(65,65,40)$, once in 4,096
+proposals per method. It had risk 26.73\% on C. The experiment
+therefore also includes an actual false qualification under independent
+sampling.
+
+\subsection{When is an additional approval worth buying?}
+For benefit $V$ in billed-call units per true approval we report
+$VQ-C$. A false approval earns no credit. This calculation excludes
+incident damages, deployment expense and the option of declining all
+tests. On the main SQL queues, the cost per true approval rose from
+793 to 884 with switching. Its additional 1,237.75 calls per queue
+buy 0.773 approvals. For WebP, cost per approval fell from 2,227 to
+1,806 even though spending rose by 1,698.94 calls.
+
+For $V$ equal to 500, 1,500 and 3,000 the changes in mean net value from switching
+were respectively $-851,-78,+1,083$ on SQL and $-1,041,+276,+2,250$
+on WebP. At 1,500 the paired intervals were $[-269,114]$ and
+$[54,497]$. Both WebP net levels remained negative at that value
+($-1,173$ direct and $-898$ switched). A team free to abstain would
+prefer the fallback at those estimates. Inverting the paired $t$ interval
+for $V\Delta Q-\Delta C$ gives exploratory break-even estimates of
+1,600 (1,372 to 1,911) on SQL and 1,291 (1,154 to 1,455) on WebP.
+These estimates compare two policies at the same budget. A real
+deployment should value a particular approval, account for the cost
+of an erroneous one and compare every available policy.

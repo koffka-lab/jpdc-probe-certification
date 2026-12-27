@@ -16,6 +16,13 @@ def compute():
             hist=np.zeros(1537,int)
             hist[first+1]=1
             unique[b]+=hist.cumsum()[trace[b,:,:,:,3+i]]
+        # Recount from sets over the exact executed prefixes, never the bill.
+        for j,k,m in np.ndindex(2,3,3):
+            used=trace[b,j,k,m]
+            assert used[2] == sum(map(int,used[3:]))
+            assert used[1] == 16*((int(used[2])+15)//16)
+            pairs={(i,int(x)) for i,n in enumerate(used[3:]) for x in idx[i,:n]}
+            assert len(pairs) == unique[b,j,k,m]
     assert np.all(unique<=594) and np.all(unique<=trace[:,:,:,:,2])
     assert np.array_equal(unique[:,:,:,1],unique[:,:,:,2])
     s=io.StringIO()

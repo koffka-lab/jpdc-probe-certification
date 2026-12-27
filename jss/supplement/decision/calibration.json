@@ -1,0 +1,51 @@
+{
+  "builds": [
+    {
+      "encoder": "0.6.1",
+      "decoder": "0.6.1",
+      "sha256": "743847c1b1b47713c416cbaa93f12b9a89bd6e7eea872779cb913d69e2c99dd2"
+    },
+    {
+      "encoder": "1.5.0",
+      "decoder": "1.5.0",
+      "sha256": "5f547b804f9c8f70aa2d64a70d49eb406ec4e295fa0772ebcadfba719f8c8668"
+    },
+    {
+      "encoder": "1.6.0",
+      "decoder": "1.6.0",
+      "sha256": "6a97159a7c36acacb112618eb74720c97bbab4ecc499a8bfeb495dd726285259"
+    }
+  ],
+  "calibration_build": "1.5.0",
+  "calibration_quality": 40,
+  "calibration_size": 600,
+  "test_size": 1197,
+  "corpus_sha256_uint8": "8f26b2bd9d135c256808f68f14fdabddde6d9c7f869ae419704b051f0f14b3b3",
+  "factors": [
+    2,
+    4,
+    8
+  ],
+  "percentiles": [
+    90,
+    82,
+    77
+  ],
+  "ranks": [
+    540,
+    492,
+    462
+  ],
+  "limits": [
+    24340,
+    210225,
+    35174
+  ],
+  "qualities": [
+    25,
+    40,
+    50,
+    65
+  ],
+  "plan_sha256": "8260c2ed08b57a1677d5e4924cc87582e26c3f7f32608c0aa5f0cc54acde0955"
+}

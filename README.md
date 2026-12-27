@@ -4,7 +4,9 @@
 
 **When should testing stop? Cost-aware qualification of software service replacements** examines when a release team can end an investigation and transfer unused tests to another candidate. The new study distinguishes release rules that require separate action bounds from those allowing direct testing of one traffic mixture. It reports all methods, including those that outperform joint screening.
 
-The versioned study includes [four SQLite application builds](jss/supplement/releases/), [unrestricted query planning](jss/supplement/planner/) and [two transitions across three CPython releases](jss/supplement/external/). A joint rule for overall and local requirements allows the team to freeze aggregate evidence and redirect subsequent tests. The results include extra costs on unsuccessful investigations.
+The [common-budget study](jss/supplement/decision/) compares five release policies on SQL and three builds of WebP. It includes the [prospective protocol](https://github.com/koffka-lab/jpdc-probe-certification/blob/27f013deea264f6113a69b4f3b2c902895a279a4/jss/supplement/decision/PLAN.md), [exact scheduling comparisons](jss/supplement/flexible/) and [stress tests](jss/supplement/stress/). Tightening a shared budget can reverse the effect of redirecting tests on SQL approval counts.
+
+The versioned study also includes [four SQLite application builds](jss/supplement/releases/), [unrestricted query planning](jss/supplement/planner/) and [two transitions across three CPython releases](jss/supplement/external/). A joint rule for overall and local requirements allows the team to freeze aggregate evidence and redirect subsequent tests. The results include extra costs on unsuccessful investigations.
 
 The earlier study and its historical evidence remain below. References to the current manuscript in that material describe the December 2 version. The new study is in [jss/](jss/).
 

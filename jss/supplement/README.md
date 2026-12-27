@@ -3,6 +3,14 @@
 **When should testing stop? Cost-aware qualification of software service replacements**  
 Koffka Khan · The University of the West Indies, St. Augustine
 
+## Main comparisons
+
+* [Shared budgets, matched policies and WebP](decision/README.md) contains the prospective design, 122,880 audited proposal records, layout omissions, policy comparisons, net values and a power calculation.
+* [Targeting before a pooled pass](flexible/README.md) compares exact decisions on 40 two-endpoint designs and derives an exploratory counterexample.
+* [Reliability of the evidence](stress/README.md) measures simultaneous coverage, cost and unsafe qualifications in 16 known-risk scenarios.
+
+The default command replays the empirical study from the recorded populations. For a fresh WebP measurement, install scikit-learn 1.8.0 and add --webp followed by the three library paths listed in [the codec guide](decision/README_codec.md). Omitting paths after --webp uses the locations in the measurement environment. Use only trusted copies of the listed dependencies. The live check validates hashes and compares every score. The optional live checks can be combined in one run.
+
 ## Versioned release studies
 
 * [Application releases](releases/README.md) covers four SQLite builds, eight index layouts, the matched control that reserves local test minima, all fixed allocations, and the switch from pooled to targeted testing.

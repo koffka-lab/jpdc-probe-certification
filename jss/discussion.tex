@@ -1,108 +1,105 @@
-\subsection{An illustrative lifetime calculation}
-We explored the number of post-release calls needed to amortise validation using the same local measurements. For each configuration we charge the elapsed time of its selected validation calls. Retrieval adds a full reference scan on every test. This timing covers query execution and excludes ancillary scoring. We estimate the per-request saving $d$ over the reference by averaging paired differences between its time and the weighted candidate times on the last 1,024 inputs of each context. These indices are disjoint from every release replay. Contexts receive equal weight. The calculation assumes stable rates, accepts the permitted quality loss and ignores network time. It is a retrospective sensitivity check.
-
-If validation costs $T$ microseconds, start-up and controller charges sum to $F$, and $d>0$, then the smallest number of future calls needed to recover expenditure is $\lceil(T+F)/d\rceil$. At 1,536 calls and risk limit $.20$, both retrieval methods passed. The estimated saving was $459.51$ microseconds per call. Joint screening consumed $829.20$ milliseconds and direct stopping $573.50$ milliseconds. The break-even counts were 1,805 and 1,249 at $F=0$, rising to 1,827 and 1,270 at $F=10$ milliseconds. The telemetry candidate incurred an extra $326.64$ microseconds per request on this measure. A case for its deployment would need to value the frames saved. The script checks the two adjacent integers around each finite break-even point.
-
-\input{releases}
-
-\section{Cost, uncertainty and external evidence}\label{sec:econ}
-\subsection{Charging for renewal and controller time}
-Let $C$ be mean new test expenditure, $Y$ the mean number qualified, $V$ the expected incremental value per qualification over its useful lifetime, $H$ a separate controller charge and $R$ the cost of renewing the entire initial record. Suppose a fraction $\rho$ of that cost must be charged to make a complete compatible record available. Comparing warm ($w$) and cold ($c$) investigation at identical additional caps gives
-\begin{equation}\label{eq:renewal}
- \rho^*=\frac{C_c-C_w+V(Y_w-Y_c)-(H_w-H_c)}{R}.
-\end{equation}
-Reuse has a positive mean net advantage precisely when $\rho<\rho^*$ for $R>0$. Values outside $[0,1]$ mean that the sign cannot switch in the interior. This is an accounting identity. If renewal competes for the same hard allowance, the allocations must also be recomputed.
-
-For joint screening with $b=40$ and full funding, $R=1,152$ tokens per queue, $C_c-C_w=528.43$ and $Y_w-Y_c=0.137$. At equal controller charges the threshold is 45.87\% when comparing expenditure alone and 51.80\% when each qualification is worth 500 tokens. At the latter value, charging half the renewal bill leaves a gain of 20.76 tokens and charging three quarters gives a loss of 267.24. Figure~\ref{fig:econ} also shows expenditure concentration. With no initial tests and full funding, the 95th percentile fell from 5,312 tokens for the budget-aware marginal rule to 4,480 for joint screening. The corresponding means of the most expensive 5\% fell from 5,502 to 4,623. With half funding the common cap compresses the tail. The corresponding tail means are 3,840 and 3,831 even though mean costs differ by 351.
-
-\begin{figure}[tbp]\centering
-\includegraphics[width=.99\linewidth]{figures/economics.pdf}
-\caption{Full funding at the 40-batch-equivalent cap. Left, net gain from one prior batch per action as the renewal fraction increases. Dots indicate break-even values at three assumed benefits. Right, the empirical upper tail of cold-start expenditure.}\label{fig:econ}
-\end{figure}
-
-We timed seven randomised sweeps of the 3,600 cold-start jobs at $b=40$ after warming the endpoint cache. Median elapsed time per job for the all-allowances calculation was 27.87 microseconds for uninterrupted testing, 86.20 for budget marginal, 86.16 for joint, 32.82 for order-specific and 29.88 for direct stopping. These times include the Python interface and filling a table of alternative allowances. They exclude generator and service time. Across sweeps the joint and marginal ranges overlapped. We cannot infer a timing ordering between them.
-
-A charge of $r$ tokens per microsecond changes each queue cost by $12r$ times its mean microseconds per job. For joint versus uninterrupted testing under full funding, identical approvals leave a saving of about 2,250 tokens and a timing penalty of about 699 microseconds. The break-even rate is about 3.22 tokens per microsecond using the medians. The sensitivity grid confirms the change of sign between one and ten. These are explicit conversion assumptions, with no market price attached.
-
-\subsection{Numerical reliability and a random-price check}
-Across 600 small states with two through six actions, exhaustive enumeration of 43,372 allocations agreed with the joint recurrence. The order of the zero-floor, budget-aware and joint lower bounds held in every state. For 16,272 interior endpoints the maximum absolute difference from a separately solved beta root was below $6\cdot10^{-15}$. A second implementation reproduced all 28,800 recorded fields of the two primary policies and an additional 28,800 fields for the two direct policies. Independent verification of the direct software replay recovered the approval and call counts for both direct policies on all 152 configurations. These checks exercise computation under the specified laws.
-
-We tested the price inequality separately on 20,000 paths of 200 steps. A call cost $1+4Z$ with Bernoulli parameter $.15$, $.45$ or $.80$. At step $t$ the low-price distribution was used if previous cumulative cost exceeded $3t$ and the high-price distribution if it was below $2t$. The middle price applied otherwise. We took $v_i(\lambda)=-\log\E[\exp(-\lambda X_i)]/\lambda$ with $\Lambda=\{.025,.05,.10,.20,.40\}$ and $\delta=.01$. At 200 steps the average lower bound on cumulative cost before minimising over allocations was 455.32, against 555.61 realised. The simultaneous inequality was crossed on 46 paths (0.23\%). This diagnostic tests the price process only. It provides no empirical coverage guarantee for arbitrary adaptive systems.
-
-\subsection{What earlier application records establish}
-Table~\ref{tab:legacy} summarises a separate application study. The earlier two-action study used a distinct controller with pooled stochastic prices. We reanalysed its stored ledgers on CPU separately from the new experiments. The check recomputed 88 paired simulation contrasts, 88 transport contrasts and 18 code-generation contrasts using the archived multiplicity adjustments. No new GPU generations or kernel transfers enter these results.
-
-\begin{table}[tbp]\centering\small
-\caption{Archived two-action comparisons. Savings are relative to the specified control. The simulation and network comparisons use the priced marginal rule. The GPU comparison uses its stronger budget-aware version.}\label{tab:legacy}
-\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
-Endpoint and setting & Paired units & Saving\\\midrule
-New acquisition, constrained feasible simulation &160&22.56\%\\
-Expected lifecycle cost, complete simulation &640&0.016\%\\
-Acquisition time with renewal, four paths, allowance 96 &40&5.33\%\\
-Acquisition time with renewal, four paths, allowance 6,144 &40&$-0.28$\%\\
-Code-generation testing with renewal, 256 optional calls &16&1.66\%\\\bottomrule
+\FloatBarrier
+\subsection{A decision procedure for a release team}
+\begin{table}[htbp]\centering\small
+\caption{Choices to record before testing a version. Each row adds
+a condition to the decision.}\label{tab:rulebook}
+\begin{tabularx}{\linewidth}{@{}p{.31\linewidth}X@{}}\toprule
+Operating condition & Action and evidence to retain\\\midrule
+One fixed mixture, only its mean required &
+Test random draws from that mixture. Record the split and the overall
+bound. No local guarantee follows.\\
+Component bounds must support later reweighting &
+Keep simultaneous endpoint bounds. Recompute their weighted sum at the
+new split if conditional risks remain stable. Use the fixed-order screen
+for a locked plan or the joint allocation test when redirection is allowed.\\
+Overall and local tests required, initial routing fixed &
+Freeze the pooled pass. Redirect calls to unresolved endpoints. Pay for
+each started batch and check whether the remaining budget can still
+suffice before buying another.\\
+Targeting allowed from the outset &
+Include a pilot and interleaving in validation. Commit to routing
+before the next label is disclosed. Never add targeted outcomes to
+the raw pooled count.\\
+Several candidates share a balance &
+Estimate the bill for failures and the value of displaced approvals.
+Protect individual allocations for contractual commitments. Compare
+net value with retaining the fallback.\\
+Version, workload or dependence structure changes &
+Suspend qualification until the sampling law is justified. Reset
+incompatible evidence. A fresh record still needs a valid model for
+dependence.\\\bottomrule
 \end{tabularx}
 \end{table}
 
-None of the 160 constrained simulation requests led to a replacement. Across 640 contracts, the joint method retained all 320 reference replacements. The full simulation included 1,024 contexts and 3,200 workflow records. Deployment and existing evidence dominated its total expected cost. In the four-path Linux Multipath TCP test on virtual links sharing one host, both methods returned the fallback at the lower allowance and replaced on every block at the larger allowance. At the latter allowance the adjusted acquisition-time difference was $0.143$ seconds with interval $[-1.352,1.638]$.
+A release record should store the build and configuration, input
+law, error allocation, choice of routed or targeted work, actual
+endpoint, outcome, inspection time and billed batch. This lets the
+team audit what changed in a decision (Table~\ref{tab:rulebook}).
+Three comparisons illustrate how to use the record.
 
-For GPU code generation the mean attributed cost fell from 416.40 to 409.48 seconds at risk cap $.35$. The paired difference was $-6.93$ seconds with adjusted interval $[-12.97,-0.89]$. Both policies made two replacements in 16 blocks and passed 382 of 512 validation requests. The saving missed the earlier protocol's thresholds of both 5\% and ten seconds. These were charges attributed to prefixes of a shared execution stream. An inference about independently timed production jobs would require a different study. The 194 reconstructed comparisons establish arithmetic agreement with the records, without validating every premise of the earlier design.
+\paragraph{Stopping.}
+Holding the allocation and acceptance rule fixed, the SQL screen
+saved 26.41\% against the unscreened switch with identical approvals.
+In a separate simulation, replacing the marginal screen by the joint
+one enabled 174 further approvals over 300 queues by freeing credits
+for later candidates (Appendix~\ref{sec:port}). A prepaid worker may
+return capacity without reducing a cash charge.
 
-\section{Implications for software testing}
-\paragraph{Choose the release evidence first.}
-A service owner who needs only the failure rate of one fixed traffic mix can usually test that mix directly when independent random routing is feasible. Reusing logged observations can also serve several specified targets. If approval requires local uncertainty bounds for inspection, or if the traffic mix can be chosen after examining the evidence, simultaneously valid action bounds have a distinct use. For example, on their joint coverage event the inequalities $p_i\leq u_i$ imply $w^\top p\leq w^\top u$ for every vector of nonnegative weights summing to one. Selecting the weights after observing separate uncorrected target tests has no comparable automatic guarantee.
+\paragraph{Allocation.}
+Changing which tests are run after a pooled pass produced the 129
+extra SQL approvals. If a team values an approval at 1,500 calls,
+the main SQL estimates give mean net values of 4,267 for direct,
+4,189 for switching and 4,284 for interleaving. These small differences
+do not establish a reliable winner. When calls on C are expensive,
+the lower weighted workload of direct routing is relevant.
 
-An operator may require a test log for each shortlist size because clients can shift traffic between configurations after rollout. During validation, a team may still choose the next configuration according to the width of its interval. A scalar bound for the original traffic mix cannot be substituted in these logs without changing what the team certifies. When mixtures can change, the team should re-evaluate the weighted bound for each new split and route to the fallback if it fails. This requires the conditional action risks to stay stable across those shifts. Our stopping guarantee addresses the mixture specified for the current investigation. A separate pre-emptive rejection rule for all possible future mixtures would require another feasibility problem.
-
-\paragraph{When each endpoint must pass.}
-The service contract determines what can be frozen. If the overall
-decision is for a prespecified split, record the successful pooled
-prefix unchanged. Log every targeted test against its own endpoint.
-Include a version identifier, index definition, test input, time of
-inspection and error allocation in the release record. A change of
-version invalidates the example's earlier evidence. For a different
-traffic split, recompute from simultaneous component bounds or perform a
-new target test. A pooled pass alone cannot justify that change.
-
-The switch is attractive when the team puts substantial value on an
-additional approval or expects most candidates to meet the local
-requirements. A team with many failing candidates should also estimate
-the cost of exploring possibilities that fixed routing would foreclose.
-The SQL and CPython results illustrate opposite effects on the mean bill.
-
-\paragraph{Use the information available about the test plan.}
-An immutable queue of pending tests permits the inexpensive order-specific check. When the allocator may switch tests, pricing a single favourable sequence can rule out other successful orders incorrectly. The unrestricted joint test is appropriate when every next action must remain available. The empirical results give little reason to pay for that generality in a locked pipeline.
-
-\paragraph{Distinguish a credit saving from a release benefit.}
-A team that purchases unused capacity in advance may save no cash. It can still benefit by returning tests to a queue. If particular downstream releases are contractual commitments, give them protected allocations. Our reversal shows why a higher average qualification count cannot guarantee the identity of the releases.
+\paragraph{Evidence.}
+A pooled-only decision appeared much more productive on SQL but
+approved 640 locally ineligible cases. Testing each constraint at
+the full error level can support a single conjunction decision,
+while simultaneous reporting of all the bounds requires its own
+error accounting. Teams should specify the reporting obligation
+before comparing approval rates.
 
 \subsection{Threats to validity}
-The assumed test streams are stationary within a fixed version. Temporal dependence, distribution shifts, shared incidents and interference between testing and live service can invalidate a Bernoulli certificate. Reusing an incompatible baseline makes a smaller apparent bill misleading. We have no observed field distribution of evidence lifetimes or renewal rates. The workload timings are local and host dependent. The telemetry case changes the framing allowance and the retrieval reference is correct by construction. The SQL comparison executes four engine builds on one host. The trip
-sample determines the data, but the release limits, input law, endpoint
-mix and index changes are constructed. The CPython analysis uses external
-measurements, with possible confounding by platform changes. The outcomes
-are observed on finite populations. Resampling cannot establish field
-incidence or the monetary value of an approval. The switching comparison
-was formulated after seeing the results for simultaneous direct testing.
-A prospective deployment with independently operated services and observed
-release commitments would test whether the savings transfer.
+Our estimates concern finite workloads under controlled resampling.
+The SQL layouts and WebP quality choices are experimental. The
+codec percentiles deliberately created uneven risks and reflect
+a distortion contract on small digit images. They say little about
+user satisfaction with general photographs. The measured build contrast
+also includes packaging and compiler differences. The CPython data
+come from independent operators, but both transitions are eligible
+and platforms changed. Only the codec panel and common-budget design
+were specified prospectively relative to the new application. The
+initial SQL switching analysis was exploratory. Single-host execution
+and archived durations cannot establish a production latency saving.
 
-The primary evidence covers a finite set of mixtures, prices and synthetic risk laws. The tests share pseudorandom streams and repeated inputs. The primary interval treats independent portfolios as replicates. Many alternative schedules, statistical tests and queue policies remain possible. The exact policies are deliberately small and have information unavailable to a live service. We do not estimate an optimal fleet-wide policy. The implementation's integer recurrence can become expensive with many fine-grained price units. A test's consumptive effects on the service itself would require a state-dependent model.
+The additive bill omits startup, network traffic, operator time and
+the cost of a mistaken release. Appendix~\ref{sec:econ} explores renewal
+and overhead under separate assumptions. The fixed-order queue
+ignores differences in priority and value among candidates. We use
+illustrative prices, a prespecified error split and three shared budgets.
+Other confidence sequences or allocation rules can change the ranking.
+The exact controllers know the risks and solve small conditional
+problems. Optimising a production queue under unknown risks remains
+open. The stress tests describe possible failures of the sampling
+assumptions without estimating their frequency in operational services.
 
 \section{Conclusion}
-When separate bounds must meet a weighted threshold, a joint cost
-calculation detects exactly when no affordable allocation can succeed.
-The saved effort enabled 174 additional qualifications in 300 queues.
-For a single aggregate claim, direct sampling was often cheaper.
-When both the mixture and its components must pass, freezing the first
-successful pooled decision and redirecting calls to unresolved components
-minimises successful completion time in calls under the specified routing
-constraint. The cost of a failed release can reverse the ordering of the
-mean bills. A release team therefore needs both the value of an additional
-approval and the likely cost of investigating candidates that will fail.
+A release team can stop as soon as no affordable continuation can
+satisfy its evidence rule. After a mandatory routed prefix, redirecting
+tests at the first pooled pass minimises the calls needed for successful
+qualification. The same change can keep failed investigations alive and
+displace later releases. In our SQL queues the sign of the yield change
+depended on the shared budget. In the held-out codec study, earlier
+interleaving saved billed calls more consistently than it improved
+yield. No schedule resolved
+the eligible near-limit cases. The practical decision requires an
+explicit contract, a budget for the entire queue and a check that
+the evidence still describes the version being tested.
 
 \section*{Data and code availability}
-The \href{https://github.com/koffka-lab/jpdc-probe-certification/tree/main/jss}{public replication package} includes source code, simulation seeds, per-request results, CPU measurements, checks and instructions. The earlier three archives are linked with their exact hashes in the replication package. The package provides derived trip data and the provenance of 18 external benchmark files. Binary hashes and build options identify the four SQLite libraries. The offline checks use recorded counters. Repeating the SQL executions requires the corresponding libraries. No private production requests are required.
+The \href{https://github.com/koffka-lab/jpdc-probe-certification/tree/main/jss}{public replication package} includes source code, simulation seeds, per-request results, CPU measurements, checks and instructions. The earlier three archives are linked with their exact hashes in the replication package. The package provides derived trip data and the provenance of 18 external benchmark files. The package identifies the four SQLite builds and three WebP binaries and includes the codec measurements and design record. The offline checks use recorded counters. Live remeasurement requires the corresponding libraries. No private production requests are required.
 \section*{Funding}
 This research received no external funding.
 \section*{Declaration of competing interest}

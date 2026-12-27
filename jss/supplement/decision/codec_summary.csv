@@ -1,0 +1,5 @@
+build,configurations,profiles,eligible_profiles,eligible,violates_pool,violates_A,violates_B,violates_C,near,near_eligible
+0.6.1,64,48,12,18,30,16,16,32,9,0
+1.5.0,64,48,18,27,30,16,16,16,9,9
+1.6.0,64,48,18,27,30,16,16,16,9,9
+all,192,96,30,72,90,48,48,64,27,18

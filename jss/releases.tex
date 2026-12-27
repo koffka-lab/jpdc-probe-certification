@@ -159,7 +159,11 @@ direct policy continued routing, using the known label sequence to check
 futility. The alternative froze the pooled result on its first success,
 selected the largest unresolved upper bound after each call and applied
 \eqref{eq:hybrid} at batch boundaries. Both paid for each started batch
-of 16. Neither used the evaluation census to make a decision.
+of 16 and stopped on the first joint pass, including within a paid
+batch. Direct executed 295.65 calls per investigation and the screened
+switch 394.77. Completing every paid batch would have executed 5,151
+extra direct calls across 667 successful investigations with no change
+in the bill. Neither used the evaluation census to make a decision.
 
 \begin{figure}[tbp]\centering
 \includegraphics[width=.98\linewidth]{figures/release.pdf}
@@ -172,7 +176,7 @@ investigations outweighed the savings on successful ones.}\label{fig:switch}
 At 768 calls the switch preserved all 776 direct approvals and added
 129. The gain was 6.30 percentage points (descriptive paired 95\%
 interval 5.29 to 7.31). Layout 5 accounted for 106 extra approvals and layout 4 for 23.
-No local violations occurred under either policy.
+Neither policy approved a locally ineligible configuration.
 The 776 direct approvals differ from the 776 under adaptive joint
 screening with separate bounds. Each method had 106 exclusive approvals.
 Compared with that component policy the switch gained 130 and lost one.
@@ -182,8 +186,10 @@ The preservation guarantee applies only to the matched routed comparator. On the
 99.53 calls per investigation. If every extra release has the same
 benefit and calls cost one unit, the switch breaks even at about 1,580
 units per additional qualification. When replaying measured query costs
-instead, mean query and controller time rose from 2.62 to 5.58
-milliseconds. On all 3,104 direct successes across the four builds, the
+instead, mean query and controller time rose from 2.60 to 5.58
+milliseconds. We added the median controller time in seven fresh
+CPU sweeps (16.02 and 6.34 microseconds) to recorded mean query
+charges (2,586.43 and 5,572.17 microseconds). On all 3,104 direct successes across the four builds, the
 switch never increased the sum of the measured query times for the
 same indexed calls. Relative to switching without screening, the joint check
 saved 26.41\% of the billed calls with identical decisions. Allocation
@@ -204,5 +210,6 @@ within-class mix. They are illustrative break-even calculations for
 the recorded service, with no estimate of how often new releases
 will be ineligible.
 
+\input{supplement/decision/sensitivity}
 \input{supplement/external/results}
 \input{supplement/external/transfer}

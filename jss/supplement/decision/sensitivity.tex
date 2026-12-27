@@ -1,0 +1,31 @@
+\paragraph{Dependence on individual layouts.}
+We omitted each layout in turn and reweighted the 256 paired blocks.
+With equal weights on the remaining seven, removing layout 5 reduced the
+gain at 768 calls to 1.28 percentage points and raised the incremental
+price to 11,135 billed calls per additional true approval
+(Table~\ref{tab:omission}). To separate layout selection from the
+eligible share, we repeated every omission at eligible shares
+$.10,.25,.50,.75,.90$ with uniform weights within each class.
+At a fixed share of $.50$, omitting layout 5 gave a gain of
+1.50 percentage points at 7,561 calls per extra approval.
+At a fixed share of $.75$ and a cap of 768, changing the omission moved
+the extra bill from $-37.83$ to $+9.26$ calls per candidate.
+At $.90$ it was negative under every omission. These are changes in the
+composition of a finite panel. They do not estimate a distribution over
+new applications.
+
+\begin{table}[htbp]\centering\small
+\caption{Ranges over eight single-layout omissions. Gain in true approvals
+(percentage points), extra billed calls per candidate and their ratio
+(calls per extra approval) use equal remaining weights. The last column
+gives the eligible share at equal expenditure when varying the class mix.
+Each range is taken separately.}
+\label{tab:omission}
+\begin{tabular}{rrrrr}\toprule
+Cap & Gain & Extra calls & Incremental price & Equal bill (\%)\\\midrule
+384 & 1.62--7.76 & 42.54--92.98 & 548--4,120 & 69.8--92.8\\
+768 & 1.28--7.20 & 59.78--142.91 & 830--11,135 & 67.1--77.2\\
+1,536 & 0.73--1.56 & 100.35--245.28 & 6,422--33,810 & 70.2--81.2\\
+\bottomrule
+\end{tabular}
+\end{table}

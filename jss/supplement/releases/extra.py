@@ -23,6 +23,11 @@ def main():
                 for k in range(3):
                     tm=np.pad(times[j,k][idx[:,k,:768]].cumsum(1),((0,0),(1,0)))
                     ns[:,j]+=tm[np.arange(256)[:,None],z[:,j%8,:,2+k]]
+                # Cross-check the cached sums using only executed indices.
+                for b,m in np.ndindex(256,3):
+                    calls=z[b,j%8,m,2:]
+                    direct_sum=sum(int(times[j,k,idx[b,k,:n]].sum()) for k,n in enumerate(calls))
+                    assert ns[b,j,m]==direct_sum
             paired=np.tile(d[:,:,1]>0,(1,4))
             assert int(paired.sum())==3104
             assert np.all(ns[:,:,2][paired]<=ns[:,:,0][paired])

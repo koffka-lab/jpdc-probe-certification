@@ -1,0 +1,16 @@
+\section{Extensions and an additional stopping benchmark}\label{sec:extra}
+\subsection{Random prices}
+A lower bound on mean expenditure alone cannot justify a hard stop. Suppose that after the current history a predictable test type $I_t$ incurs nonnegative price $X_t$, and that conditional on the pre-test information $\mathcal F_{t-1}$,
+\[
+ \E[e^{-\lambda X_t}\mid\mathcal F_{t-1}]
+ \leq e^{-\lambda v_{I_t}(\lambda)}
+\]
+for each $\lambda$ in a finite positive set $\Lambda$ and fixed nonnegative price bounds $v_i$. For $0<\delta<1$ and a specified nonanticipating continuation, multiplying the factors $\exp\{\lambda(v_{I_t}(\lambda)-X_t)\}$ gives a nonnegative supermartingale. Ville's inequality and a union bound show that, except on a conditional event of probability at most $\delta$, \emph{every} passing prefix costs at least
+\begin{equation}\label{eq:price}
+ \max\left(0,\ \max_{\lambda\in\Lambda}
+ \left\{\sum_d J_d(v(\lambda))-\frac{\log(|\Lambda|/\delta)}{\lambda}\right\}\right).
+\end{equation}
+Here $J_d(v)$ is the infimum of~\eqref{eq:joint} at those real prices. Rounding prices down to a grid preserves a conservative lower bound. A rounded zero price requires separate treatment, for instance by giving its action the optimistic risk floor zero before running the positive-price recurrence. Repeated fresh applications from different start times need an error allocation across starts, such as $\delta_t=\delta/[(t+1)(t+2)]$ for $t\ge0$. The event controls the specified continuation, with a separate allowance for false qualification. It does not cover all unrealised policies simultaneously. The principal experiments use known prices.
+
+
+\input{supplement/oracle/oracle}

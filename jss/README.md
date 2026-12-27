@@ -6,6 +6,12 @@ Koffka Khan · The University of the West Indies, St. Augustine
 
 This research article was prepared for consideration by the *Journal of Systems and Software*. It develops the earlier certificate completion study using new theory, software measurements and CPU experiments. The original evidence remains in the parent repository. The manuscript was reconstructed using those records and the new analyses. It is a working manuscript.
 
+## Should a team redirect tests?
+
+For a common budget of 3,072 billed calls per 16 SQL proposals, switching lost 0.465 true approvals per queue on average. With 6,144 calls, it gained 0.773 at an incremental cost of about 1,600 calls per extra true approval. In the WebP study, interleaving saved 219 calls over switching at the main budget. Its small yield gain was sensitive to the mix of configurations. No tested schedule qualified any of 383 eligible WebP proposals near the limit.
+
+[Five policies and shared budgets](supplement/decision/) · [Three WebP builds](supplement/decision/README_codec.md) · [Exact scheduling benchmark](supplement/flexible/) · [Dependence and drift](supplement/stress/)
+
 ## Versioned experiments
 
 [SQLite application](supplement/releases/) · [Query plans](supplement/planner/) · [CPython benchmarks](supplement/external/)

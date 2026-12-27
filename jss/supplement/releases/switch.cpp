@@ -19,7 +19,7 @@ struct SwitchState: State{
   int y=failures[j*N+n[j]];
   n[j]++;f[j]+=y;count++;
   u[j]=min(u[j],up(n[j],f[j],2));
-  if(routed){
+  if(routed&&pool>E){
    F+=y;if(count%H==0)pool=min(pool,up(count,F,1));
   }
  }
@@ -41,7 +41,9 @@ void operate(int method,int cap,const uint8_t*f,const uint8_t*a,int*out){
  while(v.count<maxcalls&&!v.done()){
   if(method!=1&&!v.possible(maxcalls,a,method==0))break;
   if(method==0||v.pool>E){
-   for(int k=0;k<H;k++)v.observe(a[v.count],f,true);
+   // Pool checks occur at batch boundaries. A retained pass permits
+   // either policy to stop inside a paid batch on the last local pass.
+   for(int k=0;k<H&&!v.done();k++)v.observe(a[v.count],f,true);
   }else{
    for(int k=0;k<H&&!v.done();k++)v.observe(max_element(v.u,v.u+3)-v.u,f,false);
   }

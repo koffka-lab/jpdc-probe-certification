@@ -169,7 +169,8 @@ def paths(root):
         at_pool = routed[np.minimum(P, N)-1]
         switch_n[b] = np.maximum(at_pool, L)
         switch[b] = P + np.maximum(L-at_pool, 0).sum(axis=1)
-        direct_n[b] = routed[np.minimum(N, BATCH*((direct[b]+BATCH-1)//BATCH))-1]
+        # Counts stop at the exact hit. Only billing rounds to a batch.
+        direct_n[b] = routed[np.minimum(N, direct[b])-1]
         failures[:, b] = failed_paths(routed, bits, routed_failures, L, P, direct[b],
                                       switch[b], local, pool)
     return direct, switch, direct_n, switch_n, failures
@@ -197,6 +198,8 @@ def verify(root):
                   'cap %d method %d approval mismatch' % (cap, m))
             check(np.array_equal(record[:, :, 0][approved], billed[approved]),
                   'cap %d method %d passing cost mismatch' % (cap, m))
+            check(np.array_equal(record[:, :, 2:].sum(-1)[approved], calls[approved]),
+                  'cap %d method %d did not stop at the first joint pass' % (cap, m))
             check(np.array_equal(record[:, :, 2:][approved], counts[approved]),
                   'cap %d method %d passing counts mismatch' % (cap, m))
             actual = record[~approved][:, [0, 2, 3, 4]]
