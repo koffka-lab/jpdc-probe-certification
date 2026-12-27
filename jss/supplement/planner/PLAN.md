@@ -1,0 +1,11 @@
+# Secondary study of unforced query planning on SQLite upgrades
+
+Plan frozen locally before running these three queries on 26 December 2026. This is a secondary diagnostic prompted by the forced-index study. Its measurements are separate from the primary comparison. The timestamp and hash are local records, not an external registration.
+
+Use the four exact CPU builds and the taxi input table of the companion study. Make the schema and input order identical in all builds. Let the SQLite defaults choose plans. Use no index hints, plan or materialization directives, ANALYZE, or parameter tuning. All windows are half-open with the current pickup time as the excluded upper endpoint. Retain every fourth pickup in chronological order, ties by source order, starting at the first eligible row separately in each period. Every input row remains in the database.
+
+1. Count distinct fare values in the last day on a two-column fare history (pickup, fare) indexed by (fare, pickup). This is a projection of all trips. Its covering index and table have the same two fields.
+2. Count unordered trip pairs in the previous six hours with matching colour and whole-dollar fare bucket. Use a common table expression referenced twice, joining by colour and bucket with ascending trip identifiers. The trip table has the three covering indexes from the main study.
+3. Sum the top three fares per colour in the preceding day, ranking with a row-number window and breaking ties by trip identifier on that same table.
+
+Verify every integer result using separate Python set, frequency and sorting operations. Record EXPLAIN QUERY PLAN detail and SQLITE_STMTSTATUS_VM_STEP after each execution. Use March 2–14 on 3.36.0 to define the nearest-rank 95th percentile work threshold per endpoint. Retain all March 15–31 sampled pickups on all versions. Compare mean work by endpoint and the weighted sum of means using the prior shares (0.60, 0.30, 0.10). Calculate each endpoint's fraction above its threshold or with wrong answers. Contrast the weighted fraction at 0.15 against the additional endpoint limits of 0.25. Report all outcomes, differences from the oldest build, and any unchanged results. No confidence claims or new online testing policies. Build settings may differ. Plan strings and opcode counts can change independently of latency.

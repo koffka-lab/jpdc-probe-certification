@@ -33,6 +33,16 @@ reliability demonstration within a fixed period, allowing for analysis and
 repair. A repair changes the object being tested. Our observations refer to a
 fixed version throughout each qualification campaign.
 
+Zarzour and Rekab~\cite{zarzour} show how sequential allocation among
+software partitions can improve on a fixed allocation for Bayesian
+reliability estimation. Our comparison concerns the chance of passing
+a specified release rule by a deadline. Lindon et al.~\cite{lindon}
+monitor software deployments with sequential tests for regressions.
+Chen et al.~\cite{chen} stop microbenchmarking when the estimated effort
+to detect a specified change exceeds the available budget. Their estimate
+depends on observed variability. We ask whether even an entirely
+successful continuation could satisfy the current release checks.
+
 Shen et al.~\cite{adastop} estimate the marginal fault-discovery rate
 to decide when further labels cease to justify their cost. Here several
 failure-free calls can still be worth buying even if they are unlikely to
@@ -55,10 +65,15 @@ for the next test.
 The allocation problem has precedents in reliability demonstration.
 Altinel~\cite{altinel} studies the cost of component test plans under
 system-level acceptance requirements. Li and Luo~\cite{liluo} investigate
-minimum effort for stratified software reliability testing. A fixed test
+minimum effort for stratified software reliability testing. Bishop and Povyakalo~\cite{bishop}
+optimise a conservative reliability bound under an overall limit on
+failure-free component tests. This is close to the initial allocation
+problem here. In our test a failure-free suffix is an optimistic
+continuation of an observed history that can already include failures.
+We retain earlier upper bounds and ask for the first prefix at which
+success becomes impossible for all remaining allocations. A fixed test
 plan addresses how many observations to acquire before seeing the results.
-Our bound is recalculated after each observed prefix, allowing a large early
-failure count to change both the minimum effort and the decision to continue.
+Earlier failures can change both the minimum effort and the decision to continue.
 Curtailed sampling plans permit an early
 decision once the remaining inspections cannot change the outcome of a
 specified plan~\cite{kundu}. For example, a candidate that still needs five
@@ -105,6 +120,13 @@ action even when its risk is already well estimated. The direct comparison in
 our evaluation changes both the sampling scheme and the evidence rule. A cost
 lower bound for a certificate built from separate action bounds need not apply
 to this pooled certificate.
+
+When a team requires a pooled decision and local bounds simultaneously,
+it can reuse routed observations for both. The distinction between local
+and aggregate inference is already central to Hait~\cite{hait}, who also studies allocation rates. Our
+additional question concerns what happens after the pooled decision.
+We quantify the precise remaining test burden on each realised path
+and give a stopping test while the time of that decision is still unknown.
 
 \subsection{Competing uses of a test budget}
 

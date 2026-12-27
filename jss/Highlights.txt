@@ -1,5 +1,5 @@
-- A joint budget test detects when no allocation can qualify a replacement.
-- The gap between joint and marginal budgets grows with the action count.
-- Reusing saved tests yielded 174 extra qualifications in 300 simulated queues.
-- A fixed test order permits a simpler and more economical stopping rule.
-- Direct mixture testing led when a single aggregate risk bound sufficed.
+- Joint testing costs can exceed marginal estimates by a factor growing with K.
+- Redirecting calls after an aggregate pass preserves every direct approval.
+- Sixteen of 32 SQL configurations passed overall while failing locally.
+- Switching added 129 approvals in 2,048 paired replays at a 768-call cap.
+- The cost of failed investigations can reverse the ordering of mean bills.

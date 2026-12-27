@@ -1,0 +1,19 @@
+\subsection{Can an aggregate hide a problem on one platform?}\label{sec:external}
+We checked this premise against independent measurements from the
+\href{https://github.com/faster-cpython/benchmarking-public/tree/4f8f80bf1d1905412375263501921b977c225001/results}{Faster CPython benchmark archive}.
+Its first three stable 3.13 releases share 99 named workloads across six runner
+configurations on five recorded hosts. All 18 files use the same benchmark
+suite revision. For each workload and configuration we divided mean runtime
+in the newer release by that in the preceding release, excluding warm-ups.
+We counted ratios above 1.05 and gave each pair equal weight.
+
+From 3.13.0 to 3.13.1, 14 of 594 pairs exceeded this threshold, including
+5 of 99 on Linux AArch64. From 3.13.1 to 3.13.2, the geometric mean runtime
+ratio was 0.9974, yet 18 of 594 pairs (3.03\%) exceeded the threshold and
+8 of 99 (8.08\%) did so on 32-bit Windows. Using medians gave 16 of 594 and
+7 of 99, respectively. Five pairs exceeded 1.10 on mean runtime in this second
+comparison. All five involved changes in the reported operating system version.
+Restricting it to unchanged platform strings left 4 of 198 pairs above 1.05
+and none above 1.10. These descriptive comparisons illustrate why an operator
+may want separate platform checks. They cannot isolate interpreter effects
+or measure savings from the stopping rules.

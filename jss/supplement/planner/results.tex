@@ -1,0 +1,20 @@
+\paragraph{Unrestricted query planning across builds.}
+A separate diagnostic used three different queries without index directives and held the schema fixed across builds. We
+retained every fourth pickup in time order within each period, yielding
+699 calibration and 849 evaluation times. We counted distinct fares over
+one day, counted pairs of trips sharing a colour and whole-dollar fare
+bucket over six hours, and summed the three highest fares per colour over
+one day. Separate Python calculations agreed with all 12,285 SQL results,
+including calibration. A repeat run reproduced all recorded step counts.
+
+SQLite 3.36.0 used a temporary tree for distinct fares. The three newer
+builds scanned a covering index, consistent with the
+\href{https://sqlite.org/releaselog/3_46_0.html}{3.46.0 planner change}.
+Mean steps fell by 0.236\% on this query. The pair counts required
+identical work on every build. On 3.51.2 the ranking query took 2.36\%
+more steps on average than on 3.36.0, and two additional inputs exceeded
+its calibrated work limit. Yet mean work weighted by $(.60,.30,.10)$
+fell by 0.060\%. All four builds met the aggregate and local risk limits
+on these sampled inputs. Here a local increase was hidden in the overall
+mean without changing eligibility. The builds also differ in compilation
+options, and a step need not take the same time across versions.

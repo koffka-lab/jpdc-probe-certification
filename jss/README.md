@@ -6,6 +6,12 @@ Koffka Khan · The University of the West Indies, St. Augustine
 
 This research article was prepared for consideration by the *Journal of Systems and Software*. It develops the earlier certificate completion study using new theory, software measurements and CPU experiments. The original evidence remains in the parent repository. The manuscript was reconstructed using those records and the new analyses. It is a working manuscript.
 
+## Versioned experiments
+
+[SQLite application](supplement/releases/) · [Query plans](supplement/planner/) · [CPython benchmarks](supplement/external/)
+
+When an aggregate check passes, redirecting the remaining calls to unresolved endpoints preserves all approvals of continued direct testing under the same mandatory routing prefix. At 768 calls it added 129 approvals in 2,048 paired SQL replays. The larger cost of unsuccessful investigations increased mean spending overall. The same policy cost less on the two eligible CPython panels at that cap. The paper gives a conditional cost crossover for the SQL layouts and an explicit example showing the boundary of the theorem.
+
 ## Choosing a release rule
 
 * For a fixed traffic split with a single risk requirement, first consider direct sampling of that split.
@@ -16,8 +22,8 @@ In 300 primary queues, the joint calculation qualified 1,405 of 3,600 candidates
 
 ## Building the article
 
-From this directory run `pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex` three times with a standard TeX Live installation. References are included. Leave the figures, section files and supplement directories together. The oracle and multiple-mixture subsections are read directly from the supplement. The article can be typeset without executing the experiments.
+From this directory run `pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex` three times with a standard TeX Live installation. References are included. Leave the figures, section files and supplement directories together. The article reads several theory and experimental subsections directly from the supplement. The article can be typeset without executing the experiments.
 
 ## Running the study
 
-Follow the [replication guide](supplement/README.md) for dependencies and commands. The primary and secondary experiments use generated requests and controlled service measurements. The earlier simulation, network and code-generation studies are separate [checks of archived records](supplement/legacy/README.md). The experimental results do not establish a production field effect.
+Follow the [replication guide](supplement/README.md) for dependencies and commands. The studies use generated requests, controlled service measurements, recorded trip data and independent benchmark summaries. The earlier simulation, network and code-generation studies are separate [checks of archived records](supplement/legacy/README.md). The experimental results do not establish a production field effect.

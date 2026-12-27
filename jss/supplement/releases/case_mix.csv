@@ -1,0 +1,4 @@
+cap,change_bad,change_good,break_even_fraction,lower,upper,value,switch_gains_vs_component,switch_losses_vs_component,direct_gains_vs_component,direct_losses_vs_component,additional_layout_0,additional_layout_1,additional_layout_2,additional_layout_3,additional_layout_4,additional_layout_5,additional_layout_6,additional_layout_7
+24,172.78125,-50.15625,0.224978973928,0.200412406179,0.247496111818,903.366906475,163,3,118,97,0,0,0,0,9,110,10,10
+48,321.109375,-122.046875,0.275403709188,0.261597997453,0.288978509924,1580.15503876,130,1,106,106,0,0,0,0,23,106,0,0
+96,519.140625,-188.203125,0.266070245195,0.253316358283,0.279054192309,12102.8571429,137,0,124,15,0,0,0,0,13,15,0,0

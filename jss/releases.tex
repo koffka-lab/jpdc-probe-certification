@@ -1,0 +1,208 @@
+\FloatBarrier
+\section{Do separate checks matter in versioned software?}\label{sec:sql}
+
+\subsection{A service migration with a mandatory endpoint check}
+A service can spend very little time on a rarely called operation while
+making that operation much slower. SQLite requires tests across platforms
+and compilation options before release~\cite{sqltest}. Other validation
+systems expose thresholds for individual data slices~\cite{tfma}. These
+practices motivate separately inspectable results. The following limits
+are our application requirements. They have no official standing in either
+project.
+
+We recorded a \href{https://github.com/koffka-lab/jpdc-probe-certification/blob/cd24c9c99b916fedbceb9f14367b6585c0e1186b/jss/supplement/releases/PLAN.md}{design note}
+before executing the new SQL study. We crossed four independently released
+SQLite versions (3.36.0, 3.46.1, 3.47.2 and 3.51.2) with eight choices
+of covering indexes in a trip reporting service. Each release starts
+without previous evidence. A three-bit layout number records whether
+each endpoint has a covering index, beginning with the least significant
+bit. A narrow index contains the search keys. A covering index adds the
+summed column. In this experiment each query names its index to isolate
+the effect of migration. A separate study below allows the planner to
+choose.
+
+All 6,433 rows of the public \emph{taxis} sample~\cite{taxis} form the
+database. At each pickup time the service sums fares on pickups in the
+preceding hour (A), total charges on dropoffs in the preceding six hours
+(B), and distances for the same taxi colour on pickups in the preceding
+day (C). The ranges exclude the query time. The trip records are real
+inputs. The query templates and traffic shares are experimental choices.
+We counted SQLite virtual machine operations per statement, a proxy for
+work~\cite{sqlsteps}. We separately measured elapsed time on a single
+CPU host.
+
+Using the oldest build with all three covering indexes, 2,796 pickup
+records from 2--14 March 2019 gave nearest-rank 95th percentiles of 94, 390
+and 896 operations. We froze these limits. A query fails if its answer is
+incorrect or it exceeds its work limit. On 15--31 March we evaluated all
+3,395 pickup records, all three queries and all 32 configurations. The
+325,920 answers agreed with independent range sums. A second execution
+reproduced every work count and error indicator. The test law draws
+uniformly with replacement from these records separately for each endpoint.
+Repeated timestamps retain their multiplicity.
+The resulting finite-population failure rates are known to the evaluator
+and hidden from the policies.
+
+We require aggregate risk at most $.15$ for shares $(.6,.3,.1)$, and
+risk at most $.25$ for \emph{each} endpoint. The aggregate rates ranged
+from 1.37\% to 14.51\%. Every configuration met the aggregate limit.
+Sixteen failed locally. For example, in layout 3 the aggregate rate
+was 5.61\%, yet C exceeded its work limit on 42.65\% of inputs.
+Including distance in C's index reduced that fraction to 0.27\%.
+Each layout produced identical failure indicators across all four builds.
+The variation in eligibility came from the schema. There are eight
+distinct outcome patterns, and the analysis gives them equal weight.
+
+\input{supplement/planner/results}
+
+\subsection{Screening and allocation under the same requirements}
+We used 256 independent blocks of query indices and routing labels, shared
+across policies and layouts. The primary allowance was 48 batches of 16
+calls, with 24 and 96 batches as sensitivities. Each release has error
+allowance $.05$. For separate bounds we use $.05/3$ per endpoint. At
+each batch boundary the adaptive allocator chooses the greatest retained
+upper bound among endpoints still above $.25$. Once all local checks
+pass, it maximises $w_i (u_i-f_i/n_i)_+/(n_i/16)$, a weighted uncertainty
+measure per completed batch. Ties go to the lowest index. This specifies a
+heuristic. The optimality result in Proposition~\ref{prop:spare} concerns
+its own regime.
+
+We strengthened the marginal comparator by first reserving for every
+endpoint the fewest failure-free batches that could meet its local
+ceiling. If the reservations fit, each marginal calculation lets every
+other endpoint independently spend the \emph{residual} balance beyond its
+reservation. We then sum the required additional expenditures. This
+avoids attributing a saving to overlooking mandatory tests.
+
+\begin{table}[tbp]\centering\small
+\caption{Versioned SQL study at 768 calls. Each row covers 256 blocks
+on the eight distinct layouts. Charges are calls per investigation.
+The last three rows use local checks after every call. Other rows inspect
+at batch boundaries. The aggregate-only and decision-only rows answer
+weaker reporting requirements.}\label{tab:sql}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Policy & Qualified / 2,048 & Mean charge & 95th percentile\\\midrule
+Adaptive, no screening &776&592.61&768\\
+Adaptive, reserved marginal &776&360.00&704\\
+Adaptive, joint &776&352.30&672\\
+Fixed square-root allocation &698&322.08&688\\
+Fixed cyclic allocation &691&360.43&688\\
+Routed, separate bounds &686&309.92&688\\
+Routed, pooled and local &772&300.15&720\\
+Aggregate only &1,584&320.13&736\\
+Decision only &851&285.34&688\\\midrule
+Direct, local check per call &776&298.16&720\\
+Switch, no screening &905&540.41&768\\
+Switch, joint screening &905&397.70&688\\\bottomrule
+\end{tabular}
+\end{table}
+
+The primary difference was 7.70 fewer calls (2.14\%) for joint screening
+than for the reserved marginal rule, with identical approvals
+(Table~\ref{tab:sql}). The paired 95\% Student interval is 7.12 to 8.29.
+It uses 256 block means, each averaged across the configurations, and
+describes sampling uncertainty on these fixed inputs. Layout 4 supplied
+50.875 of the 61.625 calls saved on average across the eight layouts
+combined. Mean savings per investigation fell from 8.61 at 384 calls to
+3.64 at 1,536. The median controller charges after warming the endpoint
+cache were 8.86 and 8.97 microseconds per investigation for reserved
+marginal and joint screening. Charging the observed query times of the
+selected calls plus these medians gave 7.66 and 7.56 milliseconds.
+These are replay charges, excluding database setup and transport.
+
+\paragraph{How much can a better fixed plan recover?}
+Monotone retained bounds mean that, for approval, it suffices to
+enumerate final counts at the full cap. All 1,225 triples at 48 batches
+gave a total of 768 approvals when choosing the best triple separately
+for each layout after seeing the results. The adaptive method obtained
+776. It gained nine on layout 5 and lost one on layout 4.
+
+Because this difference was small, we specified a
+\href{https://github.com/koffka-lab/jpdc-probe-certification/blob/a664e80f60d1743bead09bf10d07409ad046223c/jss/supplement/releases/CONFIRM.md}{secondary simulation}
+using 100,000 fresh independent draws of complete batch histories per
+layout. We drew independent binomial counts at the measured risks. For
+each triple we formed lower and upper one-sided exact binomial
+bounds~\cite{cp} for the adaptive-only and fixed-only probabilities,
+respectively. Each tail received $.05/(2\cdot 8\cdot 1225)$. Subtracting
+the bounds, minimising over triples within each layout and averaging
+gives a simultaneous lower bound against the best fixed allocation for
+each layout. The estimated average advantage was 0.404 percentage points
+(38.087\% versus 37.683\%), with 95\% lower bound 0.331 points.
+Layout 6 slightly favoured the best fixed plan in the simulation.
+The 800,000 draws refine the comparison under the observed laws.
+They add no new deployments. The comparison fixes the separate-bound
+release rule throughout. It does not constrain the performance of a
+procedure using a different aggregate test.
+
+\subsection{Direct testing with simultaneous local evidence}\label{sec:sqldirect}
+Direct aggregate testing qualified 1,584 investigations, of which 640
+violated a local requirement. All were acceptable under the scalar
+criterion. Sampling the same routes and constructing only the labelled
+endpoint bounds gave 686 qualifications. A stronger alternative uses the
+same log for a pooled test at $.025$ and three local tests at $.025/3$ each.
+It needs the pooled and all local checks to pass. It qualifies 772 cases
+with a mean charge of 300.15. The difference of 0.20 percentage points in
+favour of adaptive joint screening has a descriptive paired 95\% interval
+of $[-1.21,1.60]$ points. At both other allowances this simultaneous
+alternative qualified more cases for fewer calls. A team requiring only a
+single all-or-nothing decision could test each condition at $.05$ because
+any approval of a violating release must pass at least one fixed violated
+condition. The resulting 851 approvals do not carry joint 95\% coverage
+of all the reported endpoints.
+
+\paragraph{Switching after aggregate qualification.}
+We then specified an
+\href{https://github.com/koffka-lab/jpdc-probe-certification/blob/a49adbc075e80b9e54e7248cedbb9a6e1b92ba96/jss/supplement/releases/SWITCH.md}{exploratory comparison}
+of Theorem~\ref{th:switch} on the same blocks. Both methods retained the
+same error split and checked the local bounds after every call. The
+direct policy continued routing, using the known label sequence to check
+futility. The alternative froze the pooled result on its first success,
+selected the largest unresolved upper bound after each call and applied
+\eqref{eq:hybrid} at batch boundaries. Both paid for each started batch
+of 16. Neither used the evaluation census to make a decision.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=.98\linewidth]{figures/release.pdf}
+\caption{Matched simultaneous evidence on the eight SQL layouts. Left,
+the proportion qualified over the three allowances. Right, costs grouped
+by the observed decisions. The increased spending on unsuccessful
+investigations outweighed the savings on successful ones.}\label{fig:switch}
+\end{figure}
+
+At 768 calls the switch preserved all 776 direct approvals and added
+129. The gain was 6.30 percentage points (descriptive paired 95\%
+interval 5.29 to 7.31). Layout 5 accounted for 106 extra approvals and layout 4 for 23.
+No local violations occurred under either policy.
+The 776 direct approvals differ from the 776 under adaptive joint
+screening with separate bounds. Each method had 106 exclusive approvals.
+Compared with that component policy the switch gained 130 and lost one.
+The preservation guarantee applies only to the matched routed comparator. On their common approvals the average bill fell from 350.49 to
+210.04. On the 1,143 investigations where both failed, it rose from
+220.77 to 512.29 (Figure~\ref{fig:switch}). The overall increase was
+99.53 calls per investigation. If every extra release has the same
+benefit and calls cost one unit, the switch breaks even at about 1,580
+units per additional qualification. When replaying measured query costs
+instead, mean query and controller time rose from 2.62 to 5.58
+milliseconds. On all 3,104 direct successes across the four builds, the
+switch never increased the sum of the measured query times for the
+same indexed calls. Relative to switching without screening, the joint check
+saved 26.41\% of the billed calls with identical decisions. Allocation
+explains the increase in approvals. Screening explains the saving within
+the switched policy.
+
+\paragraph{When does the overall cost ordering reverse?}
+In a post hoc sensitivity calculation let $x$ be the share of candidates
+that violate the local requirement. Give the four layouts in each class
+equal conditional weight. At 768 calls, switching saved 122.05 calls
+on average for eligible layouts and cost 321.11 extra for ineligible
+ones. The estimated change in the bill is
+$321.11x-122.05(1-x)$ calls. It changes sign at $x=27.54\%$
+(95\% percentile interval 26.16--28.90\%, resampling the 256 paired
+blocks 10,000 times). The analogous thresholds were 22.50\% and
+26.61\% at 384 and 1,536 calls. These quantities depend on the
+within-class mix. They are illustrative break-even calculations for
+the recorded service, with no estimate of how often new releases
+will be ineligible.
+
+\input{supplement/external/results}
+\input{supplement/external/transfer}

@@ -3,6 +3,8 @@ We explored the number of post-release calls needed to amortise validation using
 
 If validation costs $T$ microseconds, start-up and controller charges sum to $F$, and $d>0$, then the smallest number of future calls needed to recover expenditure is $\lceil(T+F)/d\rceil$. At 1,536 calls and risk limit $.20$, both retrieval methods passed. The estimated saving was $459.51$ microseconds per call. Joint screening consumed $829.20$ milliseconds and direct stopping $573.50$ milliseconds. The break-even counts were 1,805 and 1,249 at $F=0$, rising to 1,827 and 1,270 at $F=10$ milliseconds. The telemetry candidate incurred an extra $326.64$ microseconds per request on this measure. A case for its deployment would need to value the frames saved. The script checks the two adjacent integers around each finite break-even point.
 
+\input{releases}
+
 \section{Cost, uncertainty and external evidence}\label{sec:econ}
 \subsection{Charging for renewal and controller time}
 Let $C$ be mean new test expenditure, $Y$ the mean number qualified, $V$ the expected incremental value per qualification over its useful lifetime, $H$ a separate controller charge and $R$ the cost of renewing the entire initial record. Suppose a fraction $\rho$ of that cost must be charged to make a complete compatible record available. Comparing warm ($w$) and cold ($c$) investigation at identical additional caps gives
@@ -52,6 +54,22 @@ A service owner who needs only the failure rate of one fixed traffic mix can usu
 
 An operator may require a test log for each shortlist size because clients can shift traffic between configurations after rollout. During validation, a team may still choose the next configuration according to the width of its interval. A scalar bound for the original traffic mix cannot be substituted in these logs without changing what the team certifies. When mixtures can change, the team should re-evaluate the weighted bound for each new split and route to the fallback if it fails. This requires the conditional action risks to stay stable across those shifts. Our stopping guarantee addresses the mixture specified for the current investigation. A separate pre-emptive rejection rule for all possible future mixtures would require another feasibility problem.
 
+\paragraph{When each endpoint must pass.}
+The service contract determines what can be frozen. If the overall
+decision is for a prespecified split, record the successful pooled
+prefix unchanged. Log every targeted test against its own endpoint.
+Include a version identifier, index definition, test input, time of
+inspection and error allocation in the release record. A change of
+version invalidates the example's earlier evidence. For a different
+traffic split, recompute from simultaneous component bounds or perform a
+new target test. A pooled pass alone cannot justify that change.
+
+The switch is attractive when the team puts substantial value on an
+additional approval or expects most candidates to meet the local
+requirements. A team with many failing candidates should also estimate
+the cost of exploring possibilities that fixed routing would foreclose.
+The SQL and CPython results illustrate opposite effects on the mean bill.
+
 \paragraph{Use the information available about the test plan.}
 An immutable queue of pending tests permits the inexpensive order-specific check. When the allocator may switch tests, pricing a single favourable sequence can rule out other successful orders incorrectly. The unrestricted joint test is appropriate when every next action must remain available. The empirical results give little reason to pay for that generality in a locked pipeline.
 
@@ -59,15 +77,32 @@ An immutable queue of pending tests permits the inexpensive order-specific check
 A team that purchases unused capacity in advance may save no cash. It can still benefit by returning tests to a queue. If particular downstream releases are contractual commitments, give them protected allocations. Our reversal shows why a higher average qualification count cannot guarantee the identity of the releases.
 
 \subsection{Threats to validity}
-The assumed test streams are stationary within a fixed version. Temporal dependence, distribution shifts, shared incidents and interference between testing and live service can invalidate a Bernoulli certificate. Reusing an incompatible baseline makes a smaller apparent bill misleading. We have no observed field distribution of evidence lifetimes or renewal rates. The workload timings are local and host dependent. The telemetry case changes the framing allowance and the retrieval reference is correct by construction. A future study could compare versioned service releases under real arrival and expiry traces, with independent environments and actual user costs.
+The assumed test streams are stationary within a fixed version. Temporal dependence, distribution shifts, shared incidents and interference between testing and live service can invalidate a Bernoulli certificate. Reusing an incompatible baseline makes a smaller apparent bill misleading. We have no observed field distribution of evidence lifetimes or renewal rates. The workload timings are local and host dependent. The telemetry case changes the framing allowance and the retrieval reference is correct by construction. The SQL comparison executes four engine builds on one host. The trip
+sample determines the data, but the release limits, input law, endpoint
+mix and index changes are constructed. The CPython analysis uses external
+measurements, with possible confounding by platform changes. The outcomes
+are observed on finite populations. Resampling cannot establish field
+incidence or the monetary value of an approval. The switching comparison
+was formulated after seeing the results for simultaneous direct testing.
+A prospective deployment with independently operated services and observed
+release commitments would test whether the savings transfer.
 
 The primary evidence covers a finite set of mixtures, prices and synthetic risk laws. The tests share pseudorandom streams and repeated inputs. The primary interval treats independent portfolios as replicates. Many alternative schedules, statistical tests and queue policies remain possible. The exact policies are deliberately small and have information unavailable to a live service. We do not estimate an optimal fleet-wide policy. The implementation's integer recurrence can become expensive with many fine-grained price units. A test's consumptive effects on the service itself would require a state-dependent model.
 
 \section{Conclusion}
-A joint cost calculation answers a specific question about release testing. When separate action bounds must meet a weighted threshold, it detects exactly when no affordable allocation can succeed. Allowing every action to use the same balance independently can underestimate the required budget by a factor that grows with the number of actions. The saved effort produced 174 additional qualifications across the 300 primary queues. A fixed order or a direct test of the deployment mixture offers further savings under different constraints. Deciding what the release team needs to prove is therefore the first design choice.
+When separate bounds must meet a weighted threshold, a joint cost
+calculation detects exactly when no affordable allocation can succeed.
+The saved effort enabled 174 additional qualifications in 300 queues.
+For a single aggregate claim, direct sampling was often cheaper.
+When both the mixture and its components must pass, freezing the first
+successful pooled decision and redirecting calls to unresolved components
+minimises successful completion time in calls under the specified routing
+constraint. The cost of a failed release can reverse the ordering of the
+mean bills. A release team therefore needs both the value of an additional
+approval and the likely cost of investigating candidates that will fail.
 
 \section*{Data and code availability}
-The \href{https://github.com/koffka-lab/jpdc-probe-certification/tree/main/jss}{public replication package} includes source code, simulation seeds, per-request results, CPU measurements, checks and instructions. The earlier three archives are linked with their exact hashes in the replication package. The data are generated workloads and benchmark records. No private production requests are required.
+The \href{https://github.com/koffka-lab/jpdc-probe-certification/tree/main/jss}{public replication package} includes source code, simulation seeds, per-request results, CPU measurements, checks and instructions. The earlier three archives are linked with their exact hashes in the replication package. The package provides derived trip data and the provenance of 18 external benchmark files. Binary hashes and build options identify the four SQLite libraries. The offline checks use recorded counters. Repeating the SQL executions requires the corresponding libraries. No private production requests are required.
 \section*{Funding}
 This research received no external funding.
 \section*{Declaration of competing interest}

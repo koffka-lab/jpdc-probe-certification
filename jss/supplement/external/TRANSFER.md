@@ -1,0 +1,11 @@
+# Transfer study design · 26 December 2026
+
+This is a secondary CPU resampling study. The CPython summaries and version differences are already known. This note precedes the first execution of the stopping comparison on those data. No tuning, exclusion of failed decisions or inference to live traffic. The local digest records the contents and carries no independent timestamp.
+
+Take the 99 workloads observed for all six configurations across CPython 3.13.0, 3.13.1 and 3.13.2. Use both consecutive transitions. A workload fails for a configuration if its mean time exceeds 1.05 times the preceding version's mean time. These are fixed labels. The archive provenance is in sources.csv. No new CPython benchmark runs enter the study.
+
+For each of 256 paired blocks use NumPy PCG64 with seed 93172000 plus the zero-based block number. Draw uniform independent benchmark indices with replacement as a 6 by 1536 int32 array and then a length-1536 int32 route drawn uniformly from the six configurations. Sort configurations and common benchmark names lexicographically. Share each block's random inputs across transitions, policies and budgets. Every visit uses the next indexed draw within its own configuration. Each transition has its own observed outcomes and is assessed separately.
+
+Use the matched rules of ../releases/SWITCH.md. For Jeffreys upper bounds require pooled risk at most 0.15 at 16-call checkpoints with error share 0.025 and all six local risks at most 0.25 with error 0.025/6 per configuration. Retain local minima at every call. Compare continued routing with exact futility, switched targeting with exact futility, and switched targeting without futility. After pooled approval the switched policy freezes it and selects the largest unresolved upper endpoint, breaking ties by index. Check futility at batch boundaries. Charge 16 calls per started batch. Test budgets 384, 768 and 1536 calls.
+
+Report all qualified counts, billed means and totals, high-cost tails, paired changes, costs on failed decisions and any reversals. Check qualification and successful bills by a second pathwise hitting-time calculation and check the costs on failures against feasibility. The primary unit is the block, with the two transitions reported separately. The design is descriptive and conditional on this fixed empirical population.

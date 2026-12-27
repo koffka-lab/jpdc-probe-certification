@@ -1,0 +1,86 @@
+\subsection{When can a team stop drawing from the traffic mixture?}\label{sec:switch}
+
+Suppose a release needs both an overall bound and bounds for each endpoint.
+A team can draw from the deployment mixture until it has established the
+overall bound. It may then freeze that decision and direct further tests
+to unresolved endpoints. We give an exact result for this two-stage rule.
+The team never adds a targeted response to the pooled sample.
+
+Consider one context with unit call costs. Draw a sequence of independent
+endpoint labels from $w$ in advance, independently of the outcome streams.
+The pooled observations follow those labels until the first successful
+aggregate check, at call $P$, with checks every $h$ calls. The pooled upper
+endpoint uses~\eqref{eq:mix} with error $a_0$. Each call also updates the
+selected endpoint's retained upper bound at error $a_i$. The team inspects
+these local bounds after \emph{each call}, including in the second stage.
+It can redirect each subsequent call. Require
+$a_0+\sum_i a_i\le\alpha$. The unmodified routed sequence has the target
+Bernoulli law. Its time-uniform guarantee and those of the individual
+streams hold jointly by a union bound. Their dependence is allowed.
+The pooled guarantee averages over the routing sequence.
+
+Let $N_i(t)$ count labels $i$ among the first $t$ routed calls. Let $L_i$
+be the first number of calls on stream $i$ that brings its retained endpoint
+to at most $\tau_i$. Use infinity for a missing crossing and set $F(\infty)=\infty$.
+\begin{theorem}[Direct testing followed by local completion]\label{th:switch}
+Fix the routing sequence and all endpoint outcome streams. Among policies
+that follow the routed stream through $P$ and retain the same evidence
+requirements, the earliest possible approval is at
+\[
+ F(P),\qquad F(t)=t+\sum_i(L_i-N_i(t))_+ .
+\]
+Immediate redirection to any unresolved endpoint after $P$ attains it.
+Consequently this policy preserves every approval of continued direct
+sampling at any call cap and spends no more on those successful paths.
+The comparison holds after rounding up to whole billing batches.
+\end{theorem}
+\begin{proof}
+If any required crossing is infinite, no policy in the class can qualify.
+Otherwise, at $P$ at least $(L_i-N_i(P))_+$ more observations of each
+endpoint are necessary. Calls to unresolved endpoints each remove one
+unit of this deficit. Delaying the switch until $t\ge P$ can only waste
+calls. Indeed, for next label $j$,
+$F(t+1)-F(t)=\mathbf{1}\{N_j(t)\ge L_j\}$.
+This also proves the claim for a random delay on each realised path.
+\end{proof}
+
+\paragraph{Earliest stopping for an unsuccessful investigation.}
+At a checkpoint let $s$ be the earliest additional routed length to a
+pooled crossing if all remaining observations succeed, or zero if the pool
+has passed. Let $d_i$ be the local additional calls required under the
+same favourable outcomes and $X_i(s)$ the number of labels $i$ in that
+routed suffix. The minimum possible additional cost is
+\begin{equation}\label{eq:hybrid}
+ s+\sum_i(d_i-X_i(s))_+ .
+\end{equation}
+By Lemma~\ref{lem:mon}, no actual crossing can precede its optimistic counterpart. The same increment calculation as in Theorem~\ref{th:switch} shows
+that a later pooled crossing cannot lower this cost. An all-success
+continuation attains it. A missing affordable crossing permits immediate
+abandonment. If the remaining direct order is compulsory throughout,
+each deficit must instead fit the corresponding label count in the
+entire affordable suffix.
+
+\paragraph{Unequal charges.}
+For a deterministic nonnegative charge on each indexed call, write
+$C_i(k)$ for the cumulative cost of the first $k$ calls on stream $i$.
+Among successful paths the minimum additive bill is
+$\sum_i C_i(\max\{N_i(P),L_i\})$. The same prefix argument proves this
+because every successful policy must pay for at least those observations.
+For constant endpoint prices $c_i$, the optimistic additional bill in
+\eqref{eq:hybrid} becomes $\sum_i c_i\max\{X_i(s),d_i\}$. A replay
+with indexed times can check the successful-path inequality. Future
+times unknown to the controller cannot be used as known prices for
+abandonment. Nonadditive fees or delayed redirection require separate
+analysis. An unsuccessful investigation may last longer precisely
+because the switch leaves possible routes to approval.
+
+\paragraph{Why the initial routing requirement matters.}
+Take two equally likely endpoints, an alternating routed sequence,
+$h=16$, $\epsilon=.15$, $\tau_i=.25$, $a_0=.025$ and $a_i=.0125$.
+Only the first A call fails. The local crossing counts are 35 and 23.
+The routed test first passes at 64 calls, giving $F(64)=67$.
+If a team instead budgets one predetermined local A test \emph{before}
+starting a fresh routed sequence, the failure stays outside the pool.
+The next 48 routed calls pass the pooled check. Ten further A calls
+suffice, for 59 calls in all. The supplement verifies both crossings.
+This example rules out an unrestricted optimality claim.

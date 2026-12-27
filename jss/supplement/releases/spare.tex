@@ -1,0 +1,55 @@
+\subsection{When is the freedom to reallocate valuable?}\label{sec:spare}
+Suppose the release also requires $u_i\leq\tau_i$ for each configuration.
+The same simultaneous coverage event protects these decisions. In~\eqref{eq:dp}
+omit options with $g_i(r)>w_i\tau_i$ and take an empty minimum as $+\infty$.
+Lemma~\ref{lem:mon} still applies because every constraint improves when an
+endpoint decreases.
+
+\begin{proposition}[One spare batch]\label{prop:spare}
+Consider one context with $K$ equally weighted actions, independent streams,
+no initial observations, common endpoint level $a$, batch size $h$ and unit
+batch prices. Allow $Km+1$ batches, $m\geq 2$. Write $u_0=U_a(mh,0)$ and assume
+\[
+ u_0\leq\epsilon<\tau_i<\min\{U_a((m-1)h,0),U_a(mh,1)\}
+ \qquad\text{for all }i.
+\]
+Let $s_i$ be the probability of no failures in the first $m$ batches of action
+$i$. Let $d_i$ be the probability of at least one such failure \emph{and}
+a retained endpoint at batch $m+1$ of at most
+$\min\{\tau_i,K\epsilon-(K-1)u_0\}$. Put $r_i=d_i\prod_{j\ne i}s_j$.
+The maximum qualification probabilities under adaptive and fixed orders are
+\[
+ P_A=\prod_i s_i+\sum_i r_i,\qquad
+ P_F=\prod_i s_i+\max_i r_i.
+\]
+Thus $P_A>P_F$ exactly when at least two $r_i$ are positive.
+\end{proposition}
+\begin{proof}
+Every action needs at least $m$ batches, and after $m$ only a failure-free
+action passes locally. Either all are failure-free, giving immediate approval,
+or exactly one deficient action can be rescued. Assigning the spare batch
+to that action succeeds on every feasible path. The recovery events are
+disjoint and have probabilities $r_i$. A fixed order can give the spare
+batch to only one designated action. Choosing the largest $r_i$ is optimal,
+even allowing randomisation independent of the observations.
+\end{proof}
+
+For $K=m=2$, $h=16$, $a=.025$, $\epsilon=.19$, $\tau_i=.23$ and
+$p_i=.02$, recovery requires one failure in the first 32 calls and none in
+the next 16. Hence $s_i=.98^{32}$ and $d_i=32(.02)(.98)^{47}$.
+Both constraints matter. Endpoints $(.245608,.121162)$ pass only the mean
+test, whereas $(.170920,.214549)$ pass only the local tests.
+Adaptive allocation reaches $53.39\%$ against $40.42\%$ for the best fixed
+order. This gain comes from allocating tests. Screening can save the cost
+of exploring unsuccessful paths.
+
+\paragraph{Why a single optimistic trajectory can mislead.}
+Consider four batches with weights $(.3,.7)$ for actions $A,B$,
+$\epsilon=.20$, $\tau_i=.25$ and the same $a,h$. Select the greatest
+weighted interval width, retaining the smallest upper and largest lower
+endpoint, with raw lower endpoint $1-U_a(n,n-f)$.
+With no failures the order $BABB$ ends at $(.297745,.121162)$ and fails
+locally. A single failure in batch two changes the order to $BABA$, giving
+$(.245608,.170920)$ and mean $.193326$. Both checks now pass.
+Extrapolating only the failure-free branch of this selector would discard a
+possible approval. The supplement checks both examples by rational arithmetic.

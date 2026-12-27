@@ -3,6 +3,16 @@
 **When should testing stop? Cost-aware qualification of software service replacements**  
 Koffka Khan · The University of the West Indies, St. Augustine
 
+## Versioned release studies
+
+* [Application releases](releases/README.md) covers four SQLite builds, eight index layouts, the matched control that reserves local test minima, all fixed allocations, and the switch from pooled to targeted testing.
+* [Query planner](planner/README.md) compares three further SQL operations under unrestricted query planning.
+* [External benchmark panel](external/README.md) documents the CPython measurements, conditional simulation and caching sensitivity. Direct tests and switched tests use identical error budgets and local inspection times.
+
+The default pipeline rebuilds and checks the versioned statistical experiments against stored observations. It independently verifies the SQL work and answers, the original and switched gate results, and the external timing summaries. The 800,000 additional simulated histories use probabilities from eight measured layouts. They supply no new field observations.
+
+To run the database queries against the four original SQLite builds, add --libraries followed by their four local paths in the order listed in releases/README.md. For the optional re-extraction of 18 external JSON files use --cpython-raw followed by their folder. Both options can be combined with --legacy. The standard run requires no special database libraries or external files. Fresh controller timings are written to the output root. Stored timings are used for exact reproduction of the reported cost conversions.
+
 ## CPU reproduction
 
 Use Linux, Python 3.12 and a C++17 compiler called g++. A Python requirements file records the tested versions. The software runs locally without a network connection after dependencies and the desired archives are present. The main run checks the saved inputs, executes both services in a temporary directory, rebuilds the code, regenerates the simulation grids and runs the independent checks. No GPU, generated model code or privileged network setup is used. By default five processes simulate queues. Set JSS_PROCESSES=1 for a serial run. Do not use optimized Python mode, which disables assertions.
@@ -12,7 +22,7 @@ python3 -m pip install -r requirements.txt
 python3 reproduce.py --out /tmp/jss-fresh-run
 ```
 
-Run from the supplement directory. Choose a new path outside this directory, or omit --out to discard the new run after comparison. The script copies the source to the new location and works there. A faster `python3 reproduce.py --quick` checks the saved results and independent reconstructions without regenerating all workloads. Both commands check the reference hashes first when SHA256SUMS is present.
+Run from the supplement directory. Choose a new path outside this directory, or omit --out to discard the new run after comparison. The script copies the source to the new location and works there. A shorter `python3 reproduce.py --quick` checks the saved results and independent reconstructions and regenerates the release studies while skipping the earlier workload generators. Both commands check the reference hashes first when SHA256SUMS is present.
 
 For the **additional historical comparison**, download the three ZIPs linked in [legacy/README.md](legacy/README.md) into one folder. Then run the following command with that folder's actual path.
 
